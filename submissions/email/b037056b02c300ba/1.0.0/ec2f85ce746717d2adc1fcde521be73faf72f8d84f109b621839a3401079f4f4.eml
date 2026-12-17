@@ -1,0 +1,358 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 34.136.48.218) smtp.mailfrom=laredo.edu; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=laredo.edu;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:CBEA9718D0F21B06D31C7BCBE2513F907A0ECF3684C3B4398D007E6D7CE39374;UpperCasedChecksum:91B45A99BCEE16832544E2EC0FE484BBA474947AC7DB7EAD01EDFCE176B5044E;SizeAsReceived:831;Count:19
+From: Cloud Storage Helpdesk <support@laredo.edu>
+To: <redacted@redacted.com>
+Subject: Account Notice: Review Your Current Storage Usage
+Date: Mon, 7 Dec 2026 14:22:36 +0000
+Message-ID: <129fba632be2453d8f27b29fa182a11d-c90f0d72@laredo.edu>
+Reply-To: support@laredo.edu
+Content-Type: text/html; charset="utf-8"
+Precedence: bulk
+Auto-Submitted: auto-generated (bulk)
+List-Unsubscribe: <https://laredo.edu/unsubscribe>,
+ <mailto:unsubscribe@laredo.edu?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: campaign2568:laredo.edu
+X-Report-Abuse: Please report abuse to abuse@laredo.edu
+X-Report-Abuse-To: abuse@laredo.edu
+X-Auto-Response-Suppress: OOF, AutoReply
+X-Entity-Ref-ID: 29407c6734ee4ca9
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 19
+X-MS-Exchange-Organization-ExpirationStartTime: 07 Dec 2026 14:22:36.9222
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 9738ea4e-337a-4976-95e2-08df546d8af2
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ PH4PEPF0000B610:EE_|PH0P220MB0489:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ PH4PEPF0000B610.namprd21.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/7/2026 7:16:56 AM
+X-MS-Office365-Filtering-Correlation-Id: 9738ea4e-337a-4976-95e2-08df546d8af2
+X-Sender-IP: 34.136.48.218
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|11001999021|5301999021|6401999021|8301999021|6019299003|3069299007|9400799043|260928210016899003|3025599003|54080799006|34130799006|1290799033|32020799003|970799063|260925184616899003|261105174916899003|260826003000599003|60050799012|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 07 Dec 2026 14:22:36.7632
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 9738ea4e-337a-4976-95e2-08df546d8af2
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ PH4PEPF0000B610.namprd21.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH0P220MB0489
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.6741316
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0688.013
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "hxxp://www[=
+.]w3[.]org/TR/xhtml1/DTD/xhtml1-transitional[.]dtd"><html xmlns=3D"hxxp://w=
+ww[.]w3[.]org/1999/xhtml" lang=3D"en"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>Cloud Storage Alert</title>
+    <style type=3D"text/css">
+        body, table, td, a {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        table, td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        img {
+            -ms-interpolation-mode: bicubic;
+            border: 0;
+            outline: none;
+            text-decoration: none;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Rob=
+oto, Helvetica, Arial, sans-serif;
+            background-color: #EEF4FF;
+            margin: 0;
+            padding: 0;
+            color: #0F172A;
+            -webkit-font-smoothing: antialiased;
+        }
+        @media only screen and (max-width: 620px) {
+            .email-wrapper {
+                width: 100% !important;
+                border-radius: 0 !important;
+            }
+            .outer-pad {
+                padding: 12px 6px !important;
+            }
+            .card-pad {
+                padding: 32px 22px !important;
+            }
+            .h1 {
+                font-size: 24px !important;
+                line-height: 1.25 !important;
+            }
+            .btn-cta {
+                width: 100% !important;
+                box-sizing: border-box !important;
+                text-align: center !important;
+                padding: 15px 24px !important;
+            }
+        }
+    </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #EEF4FF; -webkit-fo=
+nt-smoothing: antialiased;">
+
+    <!-- Hidden Preheader -->
+    <div style=3D"display: none; font-size: 1px; color: #EEF4FF; line-heigh=
+t: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-=
+hide: all;">
+        Your 250 GB Storage Plan status update: review billing details and =
+keep your cloud files accessible.
+        \u034f \u200c &nbsp; \u2007 =EF=BF=BD \u034f \u200c &nbsp; \u2007 =
+=EF=BF=BD \u034f \u200c &nbsp; \u2007 =EF=BF=BD
+    </div>
+
+    <table role=3D"presentation" width=3D"100%" cellpadding=3D"0" cellspaci=
+ng=3D"0" border=3D"0" style=3D"background-color: #EEF4FF;">
+        <tbody>
+            <tr>
+                <td class=3D"outer-pad" align=3D"center" style=3D"padding: =
+32px 12px;">
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    <table align=3D"center" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0" width=3D"520">
+                    <tr>
+                    <td align=3D"center" valign=3D"top" width=3D"520">
+                    <![endif]-->
+
+                    <table class=3D"email-wrapper" role=3D"presentation" wi=
+dth=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"max-=
+width: 520px; background-color: #FFFFFF; border: 1px solid #DBEAFE; border-=
+radius: 20px; overflow: hidden; box-shadow: 0 16px 38px rgba(37, 99, 235, 0=
+.12);">
+                        <tbody>
+
+                            <!-- Top Bright Accent Bar -->
+                            <tr>
+                                <td style=3D"background-color: #2563EB; bac=
+kground-image: linear-gradient(90deg, #2563EB 0%, #0EA5E9 55%, #0D9488 100%=
+); height: 6px; line-height: 6px; font-size: 0;">&nbsp;</td>
+                            </tr>
+
+                            <!-- Header Bar -->
+                            <tr>
+                                <td style=3D"padding: 18px 28px; background=
+-color: #F8FAFC; border-bottom: 1px solid #E2E8F0;">
+                                    <table role=3D"presentation" width=3D"1=
+00%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"left" valign=
+=3D"middle">
+                                                    <span style=3D"display:=
+ inline-block; background-color: #EFF6FF; color: #1D4ED8; border: 1px solid=
+ #BFDBFE; font-size: 10px; font-weight: 800; letter-spacing: 1.2px; text-tr=
+ansform: uppercase; padding: 4px 10px; border-radius: 999px;">
+                                                        STORAGE NOTICE
+                                                    </span>
+                                                </td>
+                                                <td align=3D"right" valign=
+=3D"middle" style=3D"font-size: 13px; color: #0284C7; font-weight: 700; let=
+ter-spacing: 0.3px;">
+                                                    Cloud Services
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Main Card Body -->
+                            <tr>
+                                <td class=3D"card-pad" align=3D"center" sty=
+le=3D"padding: 40px 36px 36px 36px; background-color: #FFFFFF;">
+
+                                    <!-- App Icon Badge -->
+                                    <table role=3D"presentation" cellpaddin=
+g=3D"0" cellspacing=3D"0" border=3D"0" style=3D"margin: 0 auto 22px auto;">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" valign=
+=3D"middle" style=3D"width: 74px; height: 74px; border-radius: 18px; backgr=
+ound-color: #2563EB; background-image: linear-gradient(135deg, #38BDF8 0%, =
+#2563EB 60%, #1D4ED8 100%); box-shadow: 0 10px 22px rgba(37, 99, 235, 0.28)=
+; color: #FFFFFF; font-size: 36px; line-height: 74px;">
+                                                    \u2601\ufe0f
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h1 class=3D"h1" style=3D"font-size: 26=
+px; font-weight: 700; margin: 0 0 12px 0; color: #0F172A; letter-spacing: -=
+0.02em; line-height: 1.25;">
+                                        Subscription Expired
+                                    </h1>
+
+                                    <p style=3D"font-size: 16px; line-heigh=
+t: 1.6; color: #475569; margin: 0 0 26px 0; font-weight: 400;">
+                                        Your <strong style=3D"color: #0F172=
+A;">250 GB Storage Plan</strong> has expired and automatic renewal was not =
+successful.
+                                    </p>
+
+                                    <!-- Summary Info Table -->
+                                    <table role=3D"presentation" width=3D"1=
+00%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"background-c=
+olor: #F0F9FF; border: 1px solid #BAE6FD; border-radius: 14px; margin: 0 0 =
+28px 0; text-align: left;">
+                                        <tbody>
+                                            <tr>
+                                                <td style=3D"padding: 15px =
+18px; border-bottom: 1px solid #E0F2FE; font-size: 14.5px;">
+                                                    <table role=3D"presenta=
+tion" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+                                                        <tr>
+                                                            <td align=3D"le=
+ft" style=3D"color: #0F172A; font-weight: 600;">Plan</td>
+                                                            <td align=3D"ri=
+ght" style=3D"color: #475569; font-weight: 500;">250 GB Cloud Storage</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style=3D"padding: 15px =
+18px; border-bottom: 1px solid #E0F2FE; font-size: 14.5px;">
+                                                    <table role=3D"presenta=
+tion" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+                                                        <tr>
+                                                            <td align=3D"le=
+ft" style=3D"color: #0F172A; font-weight: 600;">Status</td>
+                                                            <td align=3D"ri=
+ght">
+                                                                <span style=
+=3D"display: inline-block; background-color: #FEF2F2; color: #DC2626; borde=
+r: 1px solid #FECACA; font-size: 12px; font-weight: 700; padding: 3px 10px;=
+ border-radius: 999px;">
+                                                                    Inactiv=
+e
+                                                                </span>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style=3D"padding: 15px =
+18px; font-size: 14.5px;">
+                                                    <table role=3D"presenta=
+tion" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" border=3D"0">
+                                                        <tr>
+                                                            <td align=3D"le=
+ft" style=3D"color: #0F172A; font-weight: 600;">Total Due</td>
+                                                            <td align=3D"ri=
+ght" style=3D"color: #0284C7; font-weight: 700; font-size: 15px;">$2.99</td=
+>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                    <!-- Primary CTA Button -->
+                                    <table role=3D"presentation" cellpaddin=
+g=3D"0" cellspacing=3D"0" border=3D"0" style=3D"margin: 0 auto;">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" style=
+=3D"background-color: #2563EB; background-image: linear-gradient(90deg, #25=
+63EB 0%, #0EA5E9 100%); border-radius: 999px; box-shadow: 0 8px 20px rgba(3=
+7, 99, 235, 0.28);">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/lwaliddd/1[.]html" target=3D"_blank" class=3D"btn-ct=
+a" style=3D"display: inline-block; color: #FFFFFF; text-decoration: none; p=
+adding: 14px 36px; border-radius: 999px; font-size: 15px; font-weight: 700;=
+ letter-spacing: 0.2px;">
+                                                        Renew Subscription
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                    <p style=3D"font-size: 12px; color: #64=
+748B; margin: 24px auto 0 auto; line-height: 1.5; max-width: 92%;">
+                                        To prevent data loss, please update=
+ your billing information. Inactive accounts may be subject to deletion aft=
+er 30 days.
+                                    </p>
+
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    </tr>
+                    </table>
+                    <![endif]-->
+
+                    <!-- Footer -->
+                    <table role=3D"presentation" width=3D"100%" cellpadding=
+=3D"0" cellspacing=3D"0" border=3D"0" style=3D"max-width: 520px; margin-top=
+: 22px;">
+                        <tbody>
+                            <tr>
+                                <td align=3D"center" style=3D"font-size: 11=
+.5px; color: #64748B; line-height: 1.65;">
+                                    Sent by Cloud Services Inc.<br>
+                                    4563 Cloud Way, Server City, CA.<br>
+                                    <div style=3D"margin-top: 10px;">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/lwalidsa/1[.]html" target=3D"_blank" style=3D"color: #2563EB; te=
+xt-decoration: underline; font-weight: 600;">Unsubscribe</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

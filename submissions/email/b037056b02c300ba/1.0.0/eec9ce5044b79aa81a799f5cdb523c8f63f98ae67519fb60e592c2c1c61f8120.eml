@@ -1,0 +1,225 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 35.237.88.29) smtp.mailfrom=yellow.com; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=quarantine
+ header.from=yellow.com;compauth=fail reason=000
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:AE6A1FD7ED40EDEAA30F8C4A7395A3A134FF63C37D1E118EA5E076247F117662;UpperCasedChecksum:53CECA6C75A600D6AB2F87A316925A9230A017BFF36CF61F62935FFAA4EE875A;SizeAsReceived:281;Count:7
+From: Renewal Center <support@yellow.com>
+To: <redacted@redacted.com>
+Subject: Payment Failed: Subscription Terminated
+Message-ID: <a08ee33435414a569351fcc7f3aa2ff9@yellow.com>
+Date: Mon, 7 Dec 2026 22:39:54 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 07 Dec 2026 22:39:54.7578
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ f441bb35-e1be-460d-fc2a-08df54b303ae
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ DU2PEPF00028D0A:EE_|SA3P220MB523517:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ DU2PEPF00028D0A.eurprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/7/2026 9:10:41 PM
+X-MS-Office365-Filtering-Correlation-Id: f441bb35-e1be-460d-fc2a-08df54b303ae
+X-Sender-IP: 35.237.88.29
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|970799063|32020799003|1290799033|34130799006|2700799033|6019299003|9400799043|3069299007|46110799015|60050799012|5149299006|260826003000599003|260928210016899003|261105174916899003|46080799009|3025599003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 07 Dec 2026 22:39:54.4616
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ f441bb35-e1be-460d-fc2a-08df54b303ae
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ DU2PEPF00028D0A.eurprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: SA3P220MB523517
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.1937012
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0688.013
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ bvuIUWIQ3zTsKbi41uyqS1RdfVcIn2wcpWRgbnG4pDZrYeNxnn7zaPplbeZ8q3qfkVQdI919nmVcvvq4F/LyI5CkPCpstFqhu/4yj93lEfmzSYLyMxduEicrj9UMFvQWFlNxhroPRgq5jb7WlDPXXSROjX2M4ZnKC01thDVZTmfqwU6ocPdGPEGDMjaR6IOgmSvevWj9i/23dt6P1r7Da649Fx8pBi+ehB6Cdq4FtMvnNFCs0dfzbLkzjdZfrEpnC1DtZevVz+8cgCS59mF6NAHME32xSv7n5qeC2bO1Te2q222FFZO6aQ1FRoAfaT1TFGC8vnhT1vsHRxct6+s9wqVxNHcQJrXv6GkV5tXhyz27xRnCVmeAXlc27vjicUKD9rTxM0vJOu17IeuVtbQ6PkbWeKEKhYx+/TOBn0XxrNEOWEv/IoKki/w2Tn3DYRDIhdSVnyfxVMTe6F1Xgf1V8MwquOi8f2kdcqTWtBQZGlq7Rqb5NVMsB0/FP63H7yb7oeXtFAykIOM788SK55oMNXMzDE/rq0ZqPCBORGcPHauPsAeSskDp/+SoOxGeR7660kMH57+zNfNHgUMp66ujK/ghvTq1kg6mdFSG10Avr2U8p4A0tXIlUqXUNxwdFaW69bchpluLSxN46jt/KEE6IsExVjndT7/LWUBcVgH57S79lOLL8vqLQH35FWc9gnYaiMG3Xj5Dud03aCQTWi0SYMB8bBCqOGtet8RXIt1OsdQep1dz60qIgrRNRi7AdzphebbEoHVgARc1Z/TL7N8xr1idhyZrmhjU7Prhjn9C7ikdO3SEOgYjnb8tfSr8pqMW+TIm9lMrTZdnm+h/gtg1et8h6u5oVCUs38iG3PgXlGQo8oHBRMYhvXHunjzx/X5+1kh2TMHcEnaCuJnnqEpp8CvGsGNq5N+3Udo50veiwHxUsKT4Qj0aYsmPeCp1AagmQypCdFIysJePDx2Ib7DWJ6KHd5KlSgRgqAC8xM19FM4CB8G77DH+0V1VYuCktH0V34vKbgGskx8/oTcdnot6CDmW1g8ZEIZL2G/5pnc9uJ1Y9X05xqM+V0xHHpCdvwyAjHNa1Un29yxPJ/HI0Ivv+ovfcvwnLwyg0tpgDjU40HWXhOdCTpRTKqnLfonP10NveBCo48LiKfRZBUYjPLkN/jCXc5Hs78FTbYJHVYh/G2/XBTgWpEqAX2Qg+bW/obRAU3XW1ZfFQgEYOvhAz9xw0JmF0hHy/CsOvkJqLUg24eTUi1wdFr1YWG4HwUJ3wg3lfxMDaSmtjFLSMplfxnA99G1qVdlf2OHKV4Kg1GNcCdTvsi/pBozqx9giCgwrxFr0aPuacwd3h9WVOJudPdd7Ope/rZM72GCPgdL+YxK1gyTmhDw9CbPSDF4fEFerZ2A+V/MD/vsVqiTi7imo/mQv7eDbVffRCQBjPA1uPnmuupEyCcwYfE75hZ5X5AhERj2KXrNQTJztxV2H4DFv2VpwUgmNLSqsE4J3HCujMnsv+mF+AtseYhinc5DPggsBOv9P9uwUKuX9K5POnL9KK7HrZohi3H0EST1LM1/2DVOq6NG9e8wivurUS5t6zKQHWM4p3dKVsVQfa0e1ukAOL+DK8yAeR2pOsC2kMKSL/MdZP29Ew/y37ItVir1Z20c/+sgi/qMQ7S0Dg7EVZ9jLr2BhG2TxFK6RXAmFnGpLSznilVxQwTqR21QD6CJR2JJEHy94vpobsOgKgBz4XE9QUARauGjfGQisVPSpRbmkq145mRHpFQd4h3aMraHpCz3FKuTNg7DjRU5nXxmDv78XuprmencKJdMOFPp8oUmy2USXHdZNFO+vpt9sXpoi+HbEF57jUdhHwp/mw2yUnET1xpYPYSJ6Q5cmBsOjhLQXautjyjk4SjRiDADzNkoeqTeF7NSD6HyUjNGj2GI4h7chZHq+/B1LaAkF0wEcdmoD7UPlmONyojah5k77W3bFW/iaSp0V9utzbhEbwz11N79BmUEtAI01th/aBfUbxfKoxTesQHhG9EMgsX4AXjThIZ2DQPynqOf8H3x9jVSmG7JvcllM9r4ISR+qYK3EOjMaNSHkfG9Dh1QZHd+Mcp2DcmKBue6phXR18CeE9zuowgDeZANSj4BqK4Ovk442aMTa8Im7qxmTllCqiJwZLzDRrcD0eHmg0xzJFdV6NQB6V2x9QuqXzckAXOViiHT2iLfk989+pW0qSjwBRKTYXAM29WmEMUHeQOfKb0GdyGdtDeOWRo58mO6ZciOQdzNq2kjXy4x76NYGNWF1BZuJrsyoluLD926uKByDdtR8Lb7S+tBRPjZgJuoqpWrHQcdRJQesnBUQhsTEn0vDwS1vS6L1biMnyRpKVkYHlbh1ikIOB5+UaMsRIvBGWYLHRCyaZtjt9hlTFW5kP63r1FbwyXewd/viZeU59lPgyxRjlr1srIAOZaOw0W9o+jGW0jUnqLZ8xA/cbHGrwhZQGCsm2iKlsQ+VQHgfiwH2xT6uMtnRfazsMqEKEIBz0mvZ/4jBTdFb0X2pMqcGmURUE87gMJQ7Cqj/S2Ee3LAX8M2oN3k2LNgwkQrCDsjXiM5m8HlHT2LLDXOgMz50MU2Zrnudl4sXKQjooBMlXAsQJCA0dX7GxfOcSqzxgEOTAfajQ2WnPdhQu/gmyZ1jKl7v+GsMNjXjWdI7b8WZJfLAg5jraa1bMIse0loZdmXM4Ty7nmrfFHo4x7aT9j0X0TT9CjdABiMGVUtXX2LbBxmD1rISBIk3T1kIm2NWF+qkxWsWaUDiefZMVEqX5cYVPawqqnRz5rAurON9TDcNwkXZeaeA6P9ibN0u46NOA8wz9zOxOrDXvGmBILTU8f9nbZGw5hn1OquSvEN8VXwhjl/FbKChnsUVAIYQ+KhzXsUSMkozSpqDMBOs4K2MBlnrFpVZUnFsmBpvMGgNe1WlwMF7NZfHiDSM55SNh9eXiRlHGOCl1cCaT4fCkreTOwaIBiVCeuyws2NAm/T0W7bwqnF3r4bQ58+cNhmosbk2pThxBV76EYVS0Wwew0IaEyFERlIeAduoFGL0XcmSnvK0KM5z5a9uB++fvE2qY6J7ZDNflvyx/n7Oj2Os1XqsQJBl1C22NL25bN69NXdv5WSCAowsd437qIlQK+hfz/bmcP/WNyyEoJ1X5SHE3BbvVwNJ6PYCWWnY8XdYfFXaADUHir3SR/l2FBAZ+gLClP2oOIh+WrTYJ7XIpfNJmJoHaAxOUGB/0amfA2Mi9shaiCAk
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Support: Payment Declined</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .email-container {
+            max-width: 550px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            border-top: 6px solid #FF4C4C;
+        }
+
+        .header {
+            text-align: center;
+            padding: 30px 20px 10px;
+        }
+
+        .header-title {
+            color: #FF4C4C;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 26px;
+            color: #111;
+        }
+
+        .content {
+            padding: 20px 40px;
+            color: #444;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .alert-text {
+            background-color: #fff5f5;
+            border-left: 4px solid #FF4C4C;
+            padding: 15px 20px;
+            margin: 20px 0;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .invoice-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+
+        .invoice-table td {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+
+        .invoice-table td:nth-child(2) {
+            text-align: right;
+            font-weight: bold;
+            color: #111;
+        }
+
+        .btn-primary {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: #FF4C4C;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 16px 0;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+        }
+
+        .btn-secondary {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background-color: #f4f4f4;
+            color: #333;
+            text-decoration: none;
+            padding: 16px 0;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            color: #999;
+            background-color: #fafafa;
+            border-top: 1px solid #eee;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="email-container">
+        <div class="header">
+            <div class="header-title">Final Attempt</div>
+            <h1>Your Payment Was Declined.</h1>
+        </div>
+
+        <div class="content">
+            <p>Your antivirus &amp; privacy protection's subscription payment has <strong>FAILED more than 3 times</strong>.
+                We have attempted to renew your annual subscription using your default payment method, but the
+                transaction was unsuccessful.</p>
+
+            <div class="alert-text">
+                <strong>Warning:</strong> Your device is currently exposed to hackers, scammers, data theft, and
+                improper session handling.
+            </div>
+
+            <table class="invoice-table">
+                <tr>
+                    <td>Service</td>
+                    <td>Privacy Protection Pro</td>
+                </tr>
+                <tr>
+                    <td>Status</td>
+                    <td style="color: #FF4C4C;">Declined (3 Attempts)</td>
+                </tr>
+                <tr>
+                    <td>Action Required</td>
+                    <td>Update Billing Info</td>
+                </tr>
+            </table>
+
+            <p style="font-size: 13px; color: #666; text-align: center; margin-bottom: 25px;">
+                Failure to resolve this billing issue will result in a high risk of being hacked, data loss, and money
+                loss.
+            </p>
+
+            <a href="hxxps://storage[.]googleapis[.]com/tsrysdftyuujkyuiyu/lis" class="btn-primary">Secure My Account Now</a>
+            <a href="hxxps://storage[.]googleapis[.]com/tsrysdftyuujkyuiyu/lis" class="btn-secondary">Update Billing</a>
+        </div>
+
+        <div class="footer"><p>Notification from Security Billing Center.<br>
+            <p>You can unsubscribe from such notifications at any time by clicking <a href="hxxps://storage[.]googleapis[.]com/tshdvfsdgfghqsdfgqsdg/lis">here[.]</a></p>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>

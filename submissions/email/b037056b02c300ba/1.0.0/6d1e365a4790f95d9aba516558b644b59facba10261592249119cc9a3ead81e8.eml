@@ -1,0 +1,533 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 35.237.120.147) smtp.mailfrom=esignlive.eu; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=esignlive.eu;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:E0CFF29037AAF362C02EC2D08D16B8CCE7840C597CC4C8F62C2BD62E6FEDC87F;UpperCasedChecksum:187B4C03AC45A22998D52F9045E97F385FEE4A696FE6C7FB4FA97C76888E6E7B;SizeAsReceived:856;Count:20
+From: Cloud Data Journal <support@esignlive.eu>
+To: <redacted@redacted.com>
+Subject: Why many adults prefer targeted gels over daily oral supplements
+Date: Fri, 27 Nov 2026 20:30:21 +0000
+Message-ID: <80102af3ec0a4b529d612f7bed8fc9dd@esignlive.eu>
+Reply-To: support@esignlive.eu
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <mailto:unsubscribe@esignlive.eu?subject=unsubscribe>,
+ <https://esignlive.eu/unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: 54d6f19eef72:esignlive.eu:bulk
+X-Report-Abuse: Please report abuse to abuse@esignlive.eu
+X-Report-Abuse-To: abuse@esignlive.eu
+X-Auto-Response-Suppress: All
+X-Entity-Ref-ID: b41a52131e33420c
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 20
+X-MS-Exchange-Organization-ExpirationStartTime: 27 Nov 2026 20:30:23.4527
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 3b8731ee-a5c9-4d27-6f5f-08df4cc5437e
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ SG1PEPF000082E7:EE_|DM8P220MB0391:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ SG1PEPF000082E7.apcprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/27/2026 5:22:47 PM
+X-MS-Office365-Filtering-Correlation-Id: 3b8731ee-a5c9-4d27-6f5f-08df4cc5437e
+X-Sender-IP: 35.237.120.147
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 8
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|5139299004|6100799021|5099299006|10300799038|9400799043|45200799018|260928210016899003|9000799056|70000799018|2700799033|46080799009|34130799006|970799063|1290799033|32020799003|29130799009|1680799066|261105174916899003|60050799012|260925184616899003|260826003000599003|8011999015|56899033|18021999003|4302099013|440099028|3412199025|1380799030|1370799030|1360799030|1602099012|6022199012|30041999003|2406899039|2006899018|6106899015;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 27 Nov 2026 20:30:22.5340
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 3b8731ee-a5c9-4d27-6f5f-08df4cc5437e
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ SG1PEPF000082E7.apcprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DM8P220MB0391
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.8074720
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0662.001
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9610028)(9525003)(10145025)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinzeno - Massage Gel</title>
+    <link href="hxxps://fonts[.]googleapis[.]com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,300;1,500&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(135deg, #E2F1EC 0%, #D4EAE4 50%, #E8F3F1 100%);
+            font-family: 'Work Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            color: #16302B;
+            padding: 20px 12px;
+        }
+
+        .wrap {
+            max-width: 600px;
+            margin: 0 auto;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 45px rgba(13, 59, 49, 0.14);
+            background: #ffffff;
+        }
+
+        /* Top Accent Bar */
+        .top-bar {
+            height: 6px;
+            background: linear-gradient(90deg, #0D6E5B 0%, #20B296 50%, #FF7A3D 100%);
+        }
+
+        .header {
+            background: #ffffff;
+            padding: 20px 36px;
+            border-bottom: 1px solid #E5F0ED;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-brand img {
+            height: 30px;
+            display: block;
+        }
+
+        .header-cat {
+            font-size: 10px;
+            font-weight: 700;
+            color: #0D6E5B;
+            background: #E6F7F3;
+            padding: 6px 12px;
+            border-radius: 20px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-align: right;
+            line-height: 1.3;
+        }
+
+        /* Hero Section */
+        .hero-split {
+            background: linear-gradient(180deg, #FFFFFF 0%, #F4FBF9 100%);
+            padding: 36px 36px 32px;
+        }
+
+        .kicker {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 700;
+            color: #ffffff;
+            background: linear-gradient(90deg, #0D6E5B, #189A80);
+            padding: 5px 12px;
+            border-radius: 50px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 10px rgba(13, 110, 91, 0.2);
+        }
+
+        .hero-split-inner {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .hero-left {
+            flex: 1;
+        }
+
+        .hero-h1 {
+            font-family: 'Spectral', serif;
+            font-size: 30px;
+            line-height: 1.18;
+            color: #092620;
+            font-weight: 700;
+        }
+
+        .hero-h1 span {
+            color: #0D6E5B;
+            text-decoration: underline;
+            text-decoration-color: #FF8C5A;
+            text-decoration-thickness: 3px;
+            text-underline-offset: 4px;
+        }
+
+        .hero-right {
+            width: 215px;
+            flex-shrink: 0;
+            position: relative;
+        }
+
+        .hero-right a {
+            display: block;
+            background: radial-gradient(circle, #D4F3EB 0%, #F0FAF7 100%);
+            padding: 10px;
+            border-radius: 16px;
+            border: 2px solid #BCE6DC;
+            box-shadow: 0 10px 25px rgba(13, 110, 91, 0.12);
+            transition: transform 0.25s ease;
+        }
+
+        .hero-right a:hover {
+            transform: translateY(-4px);
+        }
+
+        .hero-right img {
+            width: 100%;
+            display: block;
+            border-radius: 10px;
+        }
+
+        .hero-body {
+            font-size: 15px;
+            line-height: 1.75;
+            color: #2C4741;
+            margin-bottom: 14px;
+        }
+
+        .hero-body strong {
+            color: #0D6E5B;
+            font-weight: 600;
+        }
+
+        .hero-note {
+            font-size: 13px;
+            color: #B84A14;
+            background: #FFF3ED;
+            border-left: 3px solid #FF7A3D;
+            padding: 10px 14px;
+            border-radius: 0 8px 8px 0;
+            font-weight: 500;
+        }
+
+        /* Colorful Stats Strip */
+        .stats {
+            background: linear-gradient(90deg, #0B4F41 0%, #116D5A 50%, #0B4F41 100%);
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 8px 0;
+        }
+
+        .stat-cell {
+            padding: 18px 12px;
+            text-align: center;
+        }
+
+        .stat-cell + .stat-cell {
+            border-left: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .stat-n {
+            font-family: 'Spectral', serif;
+            font-size: 30px;
+            color: #FFD166;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 4px;
+        }
+
+        .stat-l {
+            font-size: 10px;
+            font-weight: 600;
+            color: #E0F5F0;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* How It Works Section */
+        .how {
+            background: #F6FBF9;
+            padding: 36px;
+            border-top: 1px solid #E2EFEA;
+        }
+
+        .how-kicker {
+            font-size: 11px;
+            font-weight: 700;
+            color: #FF6B35;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .how-h2 {
+            font-family: 'Spectral', serif;
+            font-size: 24px;
+            color: #092620;
+            margin-bottom: 14px;
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        .how-body {
+            font-size: 14.5px;
+            line-height: 1.75;
+            color: #35524C;
+            margin-bottom: 24px;
+        }
+
+        .steps-inline {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: #ffffff;
+            padding: 18px 20px;
+            border-radius: 14px;
+            border: 1px solid #D5EAE4;
+            box-shadow: 0 6px 18px rgba(13, 110, 91, 0.06);
+        }
+
+        .s-bubble {
+            background: linear-gradient(135deg, #14967C, #0B5D4D);
+            color: #ffffff;
+            border-radius: 50%;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Spectral', serif;
+            font-weight: 700;
+            font-size: 17px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 10px rgba(20, 150, 124, 0.3);
+        }
+
+        .s-text {
+            font-size: 12.5px;
+            color: #16302B;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .s-arrow {
+            color: #FF7A3D;
+            font-size: 18px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* Vibrant CTA Section */
+        .cta-section {
+            background: radial-gradient(circle at top right, #197B67 0%, #09362D 100%);
+            padding: 42px 36px;
+            text-align: center;
+            position: relative;
+        }
+
+        .cta-eyebrow {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 700;
+            color: #09362D;
+            background: #FFD166;
+            padding: 5px 14px;
+            border-radius: 50px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        .cta-h2 {
+            font-family: 'Spectral', serif;
+            font-size: 29px;
+            color: #ffffff;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .cta-sub {
+            font-size: 14px;
+            color: #D2ECE6;
+            margin-bottom: 26px;
+            line-height: 1.65;
+            max-width: 460px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #FF6B35 0%, #FF8E3C 100%);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 16px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 30px rgba(255, 107, 53, 0.55);
+        }
+
+        .cta-guarantee {
+            font-size: 12px;
+            color: #9ED3C7;
+            margin-top: 16px;
+            letter-spacing: 0.04em;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .footer {
+            background: #EEF6F4;
+            padding: 24px 36px;
+            text-align: center;
+            border-top: 1px solid #DCECE7;
+        }
+
+        .footer p {
+            font-size: 11px;
+            color: #5C7A73;
+            line-height: 1.7;
+        }
+
+        .footer a {
+            color: #0D6E5B;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 540px) {
+            .hero-split-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-right {
+                width: 240px;
+                margin: 0 auto;
+            }
+            .steps-inline {
+                flex-direction: column;
+                text-align: center;
+            }
+            .s-arrow {
+                transform: rotate(90deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="top-bar"></div>
+
+        <div class="header">
+            <span class="header-brand">
+                <img src="hxxps://i[.]8upload[.]com/image/4ff40aeeb702cbea/scr-20260717-ofmh[.]png" alt="Kinzeno - Massage Gel">
+            </span>
+            <span class="header-cat">JOINT HEALTH<br>DAILY BRIEF</span>
+        </div>
+
+        <div class="hero-split">
+            <div class="hero-split-inner">
+                <div class="hero-left">
+                    <div class="kicker">SOCIETY &amp; WELLNESS</div>
+                    <h1 class="hero-h1">The <span>&quot;Bubble Massage&quot;</span> Silencing Stiff, Grinding Knees</h1>
+                </div>
+                <div class="hero-right">
+                    <a href="hxxps://storage[.]googleapis[.]com/kgftjfgfkutftyahdaa/li">
+                        <img src="hxxps://get-kinzeno[.]com/assets/theme/kinzeno-massage-roller/product/highlights/product[.]webp?q=80&amp;fm=avif&amp;fit=max&amp;w=1034&amp;s=a306adb4cf71d42a696c63af3456a0fe" alt="Kinzeno - Massage Gel">
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-full-text">
+                <p class="hero-body">
+                    <strong>Kinzeno - Massage Gel</strong> delivers targeted, deep-joint relief without pills or
+                    needles. Using a patented 3-Phase Micro-Bubble Delivery System, it carries active botanical
+                    ingredients like Arnica, Magnesium, and Frankincense directly to the cartilage where inflammation
+                    actually resides.
+                </p>
+                <p class="hero-note">
+                    \u2728 Experience significant joint pain reduction and restored range of motion in just days.
+                </p>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-cell">
+                <div class="stat-n">3cm</div>
+                <div class="stat-l">Penetration Depth</div>
+            </div>
+            <div class="stat-cell">
+                <div class="stat-n">70%</div>
+                <div class="stat-l">Exclusive Savings</div>
+            </div>
+            <div class="stat-cell">
+                <div class="stat-n">60d</div>
+                <div class="stat-l">Risk-Free Trial</div>
+            </div>
+        </div>
+
+        <div class="how">
+            <div class="how-kicker">How It Works</div>
+            <h2 class="how-h2">A Delivery Technology That Matches Cortisone Injections</h2>
+            <p class="how-body">Instead of masking pain with a menthol tingle, Kinzeno's micro-bubbles bypass the dermal
+                barrier to deposit active ingredients directly onto the joint capsule and cartilage. Here is the simple
+                3-step process:</p>
+            <div class="steps-inline">
+                <div class="s-bubble">1</div>
+                <div class="s-text">Apply to achy joint</div>
+                <div class="s-arrow">\u2794</div>
+                <div class="s-bubble">2</div>
+                <div class="s-text">Massage until bubbles absorb</div>
+                <div class="s-arrow">\u2794</div>
+                <div class="s-bubble">3</div>
+                <div class="s-text">Feel deep, lasting relief</div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <div class="cta-eyebrow">\U0001f525 LIMITED STOCK OFFER</div>
+            <h2 class="cta-h2">Quiet Your Joint Pain &amp; Save 70%</h2>
+            <p class="cta-sub">Take advantage of our partner discount. Claim your tubes of Kinzeno today and regain your
+                freedom of movement.</p>
+            <a href="hxxps://storage[.]googleapis[.]com/kgftjfgfkutftyahdaa/li" class="cta-btn">GET KINZENO AT 70% OFF</a>
+            <div class="cta-guarantee">\U0001f6e1\ufe0f Backed by our 60-Day Money-Back Guarantee</div>
+        </div>
+
+        <div class="footer">
+            <p>
+                You are receiving this because you subscribed to health and wellness tips. <br>
+                <a href="hxxps://storage[.]googleapis[.]com/kgftjfgfkutftunsubsdyahdaa/li">Unsubscribe</a>
+            </p>
+        </div>
+
+    </div>
+</body>
+
+</html>

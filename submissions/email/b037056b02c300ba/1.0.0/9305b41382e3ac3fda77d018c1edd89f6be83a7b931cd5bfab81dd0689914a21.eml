@@ -1,0 +1,647 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 34.122.244.242) smtp.mailfrom=silkscreenshirtsinc.com; dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=silkscreenshirtsinc.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:E3E1557D0EB9AC56C574FD3A7D7C78EE810C026022AD30C7BFD727DB6E6E8F5C;UpperCasedChecksum:0F012CCE0453DEA9B02919C6D3DA00BBFFD43C3924E3B462AC7FC95AF2AE83EF;SizeAsReceived:982;Count:21
+From: Neuro Science Wire <support@silkscreenshirtsinc.com>
+To: <redacted@redacted.com>
+Subject: 
+ =?utf-8?q?Stop_feeling_mentally_drained_by_midday=EF=BF=BD=EF=BF=BD=EF=BF=BD?=
+ =?utf-8?q?do_this_instead?=
+Date: Sat, 14 Nov 2026 16:20:58 +0000
+Message-ID: 
+ <0baddb1258b743ac92497dd6af5beeae.2f10e739@silkscreenshirtsinc.com>
+Reply-To: Neuro Science Wire <support@silkscreenshirtsinc.com>
+Content-Type: text/html; charset="utf-8"
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <https://silkscreenshirtsinc.com/unsubscribe>,
+ <mailto:unsubscribe@silkscreenshirtsinc.com?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: campaign7516:silkscreenshirtsinc.com
+X-Report-Abuse: Please report abuse to abuse@silkscreenshirtsinc.com
+X-Report-Abuse-To: abuse@silkscreenshirtsinc.com
+X-Auto-Response-Suppress: OOF
+X-Entity-Ref-ID: 27bf589678c2477b
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 21
+X-MS-Exchange-Organization-ExpirationStartTime: 14 Nov 2026 21:24:46.2731
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ c8b77bc4-bb72-4e79-d444-08df426b4447
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ PH5PEPF0000002E:EE_|PH7P220MB1878:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ PH5PEPF0000002E.namprd04.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/14/2026 2:53:54 PM
+X-MS-Office365-Filtering-Correlation-Id: c8b77bc4-bb72-4e79-d444-08df426b4447
+X-Sender-IP: 34.122.244.242
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 8
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|9400799043|10300799038|970799063|3069299007|5149299006|260804220100599006|11119299006|32020799003|34130799006|9000799056|32080799009|1290799033|260928210016899003|260826003000599003|58200799025|60050799012|47200799027|260925184616899003|2700799033|1680799066|6100799021|5139299004|261105174916899003|29130799009|6022199012|1602099012|30041999003|18021999003|56899033|440099028|4302099013|3412199025|1370799030|1360799030|1380799030|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 14 Nov 2026 16:20:58.2367
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ c8b77bc4-bb72-4e79-d444-08df426b4447
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ PH5PEPF0000002E.namprd04.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH7P220MB1878
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.6679780
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0615.005
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9610028)(9525003)(10145025)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html lang=3D"en" xmlns=3D"hxxp://www[.]w3[.]org/1999/xhtml"=
+ xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft=
+-com:office:office"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <title>VapoCept \u2013 Unlock Your Sharpest Focus</title>
+    <!--[if gte mso 9]>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:AllowPNG/>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+    <style type=3D"text/css">
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-=
+adjust: 100%; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        img { -ms-interpolation-mode: bicubic; border: 0; height: auto; lin=
+e-height: 100%; outline: none; text-decoration: none; }
+        table { border-collapse: collapse !important; }
+        body { height: 100% !important; margin: 0 !important; padding: 0 !i=
+mportant; width: 100% !important; background-color: #090d16; font-family: -=
+apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, 'Helvetica Neu=
+e', Helvetica, sans-serif; color: #1e293b; }
+
+        @media screen and (max-width: 600px) {
+            .email-container { width: 100% !important; padding: 10px !impor=
+tant; }
+            .fluid { max-width: 100% !important; height: auto !important; }
+            .stack-column { display: block !important; width: 100% !importa=
+nt; max-width: 100% !important; direction: ltr !important; }
+            .mobile-padding { padding: 20px !important; }
+            .mobile-btn { display: block !important; width: 100% !important=
+; box-sizing: border-box !important; text-align: center !important; padding=
+: 16px 20px !important; }
+            .hero-title { font-size: 21px !important; line-height: 29px !im=
+portant; }
+            .main-header-title { font-size: 23px !important; line-height: 3=
+1px !important; text-align: center !important; }
+            .quote-box-pad { padding: 25px 20px 20px 20px !important; }
+            .quote-border-right { border-right: none !important; border-bot=
+tom: 1px solid #e2e8f0 !important; padding-right: 0 !important; padding-bot=
+tom: 20px !important; margin-bottom: 20px !important; }
+            .side-col { width: 100% !important; display: block !important; =
+text-align: center !important; }
+            .side-col-pad { padding: 0 0 15px 0 !important; }
+        }
+    </style>
+</head>
+<body style=3D"margin: 0; padding: 0; background-color: #090d16; word-spaci=
+ng: normal;">
+
+    <!-- Hidden Preheader -->
+    <div style=3D"display:none; font-size:1px; color:#090d16; line-height:1=
+px; max-height:0px; max-width:0px; opacity:0; overflow:hidden; mso-hide:all=
+;">
+        Your order is protected by our risk-free 100% money-back guarantee.=
+ Test-drive VapoCept risk-free for 60 days!
+    </div>
+
+    <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%" style=3D"background-color: #090d16;">
+        <tr>
+            <td align=3D"center" style=3D"padding: 40px 15px;">
+               =20
+                <!--[if (gte mso 9)|(IE)]>
+                <table align=3D"center" border=3D"0" cellspacing=3D"0" cell=
+padding=3D"0" width=3D"600">
+                <tr>
+                <td align=3D"center" valign=3D"top" width=3D"600">
+                <![endif]-->
+
+                <table role=3D"presentation" border=3D"0" cellpadding=3D"0"=
+ cellspacing=3D"0" width=3D"100%" style=3D"max-width: 600px; background-col=
+or: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 20px 40px=
+ rgba(0,0,0,0.3);" class=3D"email-container">
+                   =20
+                    <!-- TOP HERO BANNER (Rich Deep Emerald & Teal Gradient=
+) -->
+                    <tr>
+                        <td align=3D"center" style=3D"background-color: #06=
+4e3b; background: linear-gradient(135deg, #065f46 0%, #042f2e 60%, #022c22 =
+100%); padding: 38px 25px 35px 25px;">
+                            <table role=3D"presentation" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%">
+                                <tr>
+                                    <!-- Main Header at the Very Top -->
+                                    <td align=3D"center" style=3D"padding: =
+0 10px 24px 10px;">
+                                        <span style=3D"display: inline-bloc=
+k; background-color: rgba(20, 184, 166, 0.22); border: 1px solid rgba(94, 2=
+34, 212, 0.45); border-radius: 20px; padding: 5px 14px; font-size: 11px; fo=
+nt-weight: 800; color: #5eead4; text-transform: uppercase; letter-spacing: =
+1px; margin-bottom: 14px;">
+                                            VapoCept \u2022 Cognitive Vital=
+ity Formula
+                                        </span>
+                                        <h1 class=3D"main-header-title" sty=
+le=3D"margin: 0 0 12px 0; font-size: 25px; line-height: 33px; color: #fffff=
+f; font-weight: 800;">
+                                            Struggling with brain fog or fo=
+rgetfulness? Here is how adults are reclaiming their razor-sharp focus.
+                                        </h1>
+                                        <p style=3D"margin: 0; font-size: 1=
+4px; line-height: 22px; color: #ccfbf1;">
+                                            Just one small capsule a day is=
+ all it takes to nourish your neural pathways, clear mental clutter, and st=
+ay sharp from morning to night.
+                                        </p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <!-- Side-by-Side Layout: Bottles Image=
+ on Left, Compact Formula Breakdown on Right -->
+                                    <td align=3D"center">
+                                        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%">
+                                            <tr>
+                                                <!-- Left Column: Bottles I=
+mage -->
+                                                <td class=3D"side-col side-=
+col-pad" width=3D"40%" valign=3D"middle" align=3D"center" style=3D"padding-=
+right: 12px;">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/vapovestredirectlink/li" target=3D"_blank" style=3D"=
+text-decoration: none;">
+                                                        <img src=3D"hxxps:/=
+/cdn[.]softwareprojects[.]com/productimages/12903/10/6_f_ascos_ga_a_ia_jcu_=
+p_g_resized333[.]png" alt=3D"VapoCept Bottles 60 Days Guarantee" width=3D"2=
+10" class=3D"fluid" style=3D"width: 100%; max-width: 210px; height: auto; d=
+isplay: block; border-radius: 10px;">
+                                                    </a>
+                                                </td>
+
+                                                <!-- Right Column: Compact =
+Attractive Formula Breakdown -->
+                                                <td class=3D"side-col" widt=
+h=3D"60%" valign=3D"middle" align=3D"left">
+                                                    <table role=3D"presenta=
+tion" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=
+=3D"background-color: #ffffff; border-radius: 12px; overflow: hidden; box-s=
+hadow: 0 10px 24px rgba(0, 0, 0, 0.25);">
+                                                        <!-- Card Header Ba=
+r -->
+                                                        <tr>
+                                                            <td style=3D"ba=
+ckground: linear-gradient(90deg, #0d9488 0%, #0f766e 100%); padding: 10px 1=
+4px;">
+                                                                <table role=
+=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%">
+                                                                    <tr>
+                                                                        <td=
+ valign=3D"middle">
+                                                                           =
+ <p style=3D"margin: 0; font-size: 12px; font-weight: 800; color: #ffffff; =
+text-transform: uppercase;">
+                                                                           =
+     Formula Breakdown
+                                                                           =
+ </p>
+                                                                        </t=
+d>
+                                                                        <td=
+ align=3D"right" valign=3D"middle">
+                                                                           =
+ <span style=3D"display: inline-block; background-color: #ffffff; color: #0=
+f766e; font-size: 9.5px; font-weight: 800; padding: 3px 7px; border-radius:=
+ 4px;">
+                                                                           =
+     1 CAP / DAY
+                                                                           =
+ </span>
+                                                                        </t=
+d>
+                                                                    </tr>
+                                                                </table>
+                                                            </td>
+                                                        </tr>
+                                                        <!-- Compact Pillar=
+s Strip -->
+                                                        <tr>
+                                                            <td style=3D"ba=
+ckground-color: #f0fdf4; padding: 6px 10px; border-bottom: 1px solid #dcfce=
+7; text-align: center;">
+                                                                <span style=
+=3D"font-size: 9.5px; font-weight: 800; color: #047857; letter-spacing: 0.8=
+px; text-transform: uppercase;">
+                                                                    \u26a1 =
+Focus &nbsp;\u2022&nbsp; \u2728 Clarity &nbsp;\u2022&nbsp; &#128267; Energy
+                                                                </span>
+                                                            </td>
+                                                        </tr>
+                                                        <!-- Compact Rows -=
+->
+                                                        <tr>
+                                                            <td style=3D"pa=
+dding: 10px 12px; text-align: left;">
+                                                                <table role=
+=3D"presentation" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" style=3D"font-size: 11px; color: #1e293b;">
+                                                                    <tr>
+                                                                        <td=
+ style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;"><strong>D-Gluc=
+osamine Sulfate</strong></td>
+                                                                        <td=
+ align=3D"right" style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;=
+ font-weight: 700; color: #0d9488;">250 mg</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td=
+ style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;"><strong>Ginkgo=
+ Biloba Extract (4:1)</strong></td>
+                                                                        <td=
+ align=3D"right" style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;=
+ font-weight: 700; color: #0d9488;">100 mg</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td=
+ style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;"><strong>Turmer=
+ic Root Extract (50:1)</strong></td>
+                                                                        <td=
+ align=3D"right" style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;=
+ font-weight: 700; color: #0d9488;">50 mg</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td=
+ style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;"><strong>Marigo=
+ld Flower (5% Lutein)</strong></td>
+                                                                        <td=
+ align=3D"right" style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;=
+ font-weight: 700; color: #0d9488;">25 mg</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td=
+ style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;"><strong>Green =
+Tea Extract (50% EGCG)</strong></td>
+                                                                        <td=
+ align=3D"right" style=3D"padding: 3px 0; border-bottom: 1px solid #f1f5f9;=
+ font-weight: 700; color: #0d9488;">15 mg</td>
+                                                                    </tr>
+                                                                    <tr>
+                                                                        <td=
+ style=3D"padding: 3px 0;"><strong>Bamboo Leaf Extract (70% Silica)</strong=
+></td>
+                                                                        <td=
+ align=3D"right" style=3D"padding: 3px 0; font-weight: 700; color: #0d9488;=
+">3 mg</td>
+                                                                    </tr>
+                                                                </table>
+                                                                <p style=3D=
+"margin: 8px 0 0 0; font-size: 9.5px; line-height: 14px; color: #64748b; te=
+xt-align: center; border-top: 1px dashed #cbd5e1; padding-top: 6px;">
+                                                                    Take 1 =
+capsule daily with 8oz water, 20-30 min before a meal. \u2022 <strong>Made =
+in USA</strong>
+                                                                </p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- BODY CONTENT & GUARANTEE SECTION -->
+                    <tr>
+                        <td class=3D"mobile-padding" style=3D"padding: 40px=
+ 25px 20px 25px; text-align: center;">
+                            <h2 class=3D"hero-title" style=3D"margin: 0 0 2=
+2px 0; font-size: 22px; line-height: 30px; color: #0f172a; font-weight: 800=
+;">
+                                Why does modern mental fatigue happen\u2014=
+and how do you fix it?
+                            </h2>
+
+                            <!-- Side-by-Side: Smaller Collage Image on Lef=
+t, Paragraph on Right -->
+                            <table role=3D"presentation" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 30px;=
+">
+                                <tr>
+                                    <!-- Left Column: Smaller Image -->
+                                    <td class=3D"side-col side-col-pad" wid=
+th=3D"45%" valign=3D"middle" align=3D"center" style=3D"padding-right: 15px;=
+">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/vapovestredirectlink/li" target=3D"_blank" style=3D"text-decorat=
+ion: none;">
+                                            <img src=3D"hxxps://cdn[.]buygo=
+ods[.]com/buygoods/checkout/12903/banner-avatar_1ac_bQV[.]jpg" alt=3D"Thous=
+ands are adding this simple step to their daily wellness journey" width=3D"=
+240" class=3D"fluid" style=3D"width: 100%; max-width: 240px; height: auto; =
+display: block; border-radius: 10px; border: 1px solid #cbd5e1; box-shadow:=
+ 0 4px 12px rgba(15,23,42,0.08);">
+                                        </a>
+                                    </td>
+                                    <!-- Right Column: Text -->
+                                    <td class=3D"side-col" width=3D"55%" va=
+lign=3D"middle" align=3D"left">
+                                        <p style=3D"margin: 0; font-size: 1=
+3.5px; line-height: 22px; color: #475569;">
+                                            As we age, sluggish cerebral bl=
+ood flow and everyday oxidative stress can make names, passwords, and daily=
+ tasks feel like an uphill battle. <strong>VapoCept</strong> was engineered=
+ to cut through the haze by combining targeted botanical extracts that supp=
+ort healthy microcirculation and cognitive endurance.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- GUARANTEE TEXT BLOCK -->
+                            <table role=3D"presentation" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"background-color: #f=
+0fdf4; border: 2px solid #10b981; border-radius: 16px; overflow: hidden; ma=
+rgin-bottom: 25px;">
+                                <tr>
+                                    <td style=3D"padding: 30px 25px; text-a=
+lign: left;">
+                                        <p style=3D"margin: 0 0 10px 0; fon=
+t-size: 14px; font-weight: 800; color: #047857; text-transform: uppercase; =
+letter-spacing: 0.8px; text-align: center;">
+                                            Special Campaign \u2022 60-Day =
+Guarantee
+                                        </p>
+                                        <p style=3D"margin: 0 0 20px 0; fon=
+t-size: 18px; line-height: 24px; font-weight: 800; color: #0f172a; text-ali=
+gn: center;">
+                                            Your Order Is Protected By Our =
+Risk-Free 100% Money Back Guarantee!
+                                        </p>
+                                        <p style=3D"margin: 0 0 20px 0; fon=
+t-size: 14px; line-height: 21px; color: #475569; text-align: center;">
+                                            Test-Drive VapoCept Risk-Free f=
+or 60 Days! You're about to:
+                                        </p>
+
+                                        <!-- Point 1 -->
+                                        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-b=
+ottom: 14px;">
+                                            <tr>
+                                                <td width=3D"36" valign=3D"=
+top" style=3D"padding-top: 2px;">
+                                                    <table role=3D"presenta=
+tion" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"28" style=
+=3D"background-color: #10b981; border-radius: 6px;">
+                                                        <tr>
+                                                            <td align=3D"ce=
+nter" style=3D"padding: 5px; font-size: 13px; font-weight: 800; color: #fff=
+fff;">1</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign=3D"top" style=3D=
+"padding-left: 10px;">
+                                                    <p style=3D"margin: 0; =
+font-size: 13.5px; line-height: 20px; color: #334155;">
+                                                        <strong style=3D"co=
+lor: #0f172a;">Support Mental Clarity &amp; Recall</strong> \u2013 helping =
+you maintain sharp focus and quick memory during daily activities.
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <!-- Point 2 -->
+                                        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-b=
+ottom: 14px;">
+                                            <tr>
+                                                <td width=3D"36" valign=3D"=
+top" style=3D"padding-top: 2px;">
+                                                    <table role=3D"presenta=
+tion" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"28" style=
+=3D"background-color: #10b981; border-radius: 6px;">
+                                                        <tr>
+                                                            <td align=3D"ce=
+nter" style=3D"padding: 5px; font-size: 13px; font-weight: 800; color: #fff=
+fff;">2</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign=3D"top" style=3D=
+"padding-left: 10px;">
+                                                    <p style=3D"margin: 0; =
+font-size: 13.5px; line-height: 20px; color: #334155;">
+                                                        <strong style=3D"co=
+lor: #0f172a;">Promote Long-Term Brain Health</strong> \u2013 with targeted=
+ nutrients selected to nourish brain cells and cognitive vitality.
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <!-- Point 3 -->
+                                        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"margin-b=
+ottom: 20px;">
+                                            <tr>
+                                                <td width=3D"36" valign=3D"=
+top" style=3D"padding-top: 2px;">
+                                                    <table role=3D"presenta=
+tion" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"28" style=
+=3D"background-color: #10b981; border-radius: 6px;">
+                                                        <tr>
+                                                            <td align=3D"ce=
+nter" style=3D"padding: 5px; font-size: 13px; font-weight: 800; color: #fff=
+fff;">3</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td valign=3D"top" style=3D=
+"padding-left: 10px;">
+                                                    <p style=3D"margin: 0; =
+font-size: 13.5px; line-height: 20px; color: #334155;">
+                                                        <strong style=3D"co=
+lor: #0f172a;">Enhance Everyday Cognitive Ease</strong> \u2013 providing es=
+sential support so you can feel alert, refreshed, and confident.
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <p style=3D"margin: 0; font-size: 1=
+3.5px; line-height: 21px; color: #065f46; font-style: italic; text-align: c=
+enter;">
+                                            And if you're not completely sa=
+tisfied, simply let us know, and we'll refund every penny. That's how confi=
+dent we are in VapoCept!
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                    <!-- REAL USER TESTIMONIALS CARD -->
+                    <tr>
+                        <td class=3D"mobile-padding" style=3D"padding: 10px=
+ 25px 25px 25px;">
+                            <table role=3D"presentation" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%" style=3D"background-color: #f=
+0fdf4; background: linear-gradient(180deg, #ffffff 0%, #ccfbf1 100%); borde=
+r: 2px solid #0f766e; border-radius: 16px; overflow: hidden;">
+                                <tr>
+                                    <td class=3D"quote-box-pad" style=3D"pa=
+dding: 25px;">
+                                        <p style=3D"margin: 0 0 16px 0; fon=
+t-size: 12px; font-weight: 800; color: #0f766e; text-transform: uppercase; =
+letter-spacing: 0.8px; text-align: center;">
+                                            Real Feedback From Verified Use=
+rs
+                                        </p>
+                                        <table role=3D"presentation" border=
+=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%">
+                                            <tr>
+                                                <!-- Testimonial 1 -->
+                                                <td class=3D"stack-column q=
+uote-border-right" width=3D"50%" valign=3D"top" style=3D"padding-right: 16p=
+x; border-right: 1px solid #99f6e4; text-align: left;">
+                                                    <p style=3D"margin: 0 0=
+ 8px 0; font-size: 13.5px; line-height: 20px; font-weight: 600; color: #0f1=
+72a;">
+                                                        \u201cI didn't beli=
+eve it at first, but after I tried it, I saw that it works. I even started =
+remembering my passwords and daily details again!\u201d
+                                                    </p>
+                                                    <p style=3D"margin: 0; =
+font-size: 12px; color: #334155; font-weight: 700;">
+                                                        \u2014 Jessica A. <=
+span style=3D"color: #059669; font-weight: 600;">\u2713 Verified User</span=
+>
+                                                    </p>
+                                                </td>
+                                                <!-- Testimonial 2 -->
+                                                <td class=3D"stack-column" =
+width=3D"50%" valign=3D"top" style=3D"padding-left: 16px; text-align: left;=
+">
+                                                    <p style=3D"margin: 0 0=
+ 8px 0; font-size: 13.5px; line-height: 20px; font-weight: 600; color: #0f1=
+72a;">
+                                                        \u201cI thought thi=
+s was just hype, but it really made my mind feel super sharp. I'm already r=
+ecommending it to all my friends!\u201d
+                                                    </p>
+                                                    <p style=3D"margin: 0; =
+font-size: 12px; color: #334155; font-weight: 700;">
+                                                        \u2014 Margy P. <sp=
+an style=3D"color: #059669; font-weight: 600;">\u2713 Verified User</span>
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- PRIMARY CTA BUTTON -->
+                    <tr>
+                        <td align=3D"center" class=3D"mobile-padding" style=
+=3D"padding: 10px 40px 40px 40px;">
+                            <table role=3D"presentation" border=3D"0" cellp=
+adding=3D"0" cellspacing=3D"0" width=3D"100%">
+                                <tr>
+                                    <td align=3D"center">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/vapovestredirectlink/li" target=3D"_blank" class=3D"mobile-btn" =
+style=3D"background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); bor=
+der-radius: 12px; display: inline-block; font-weight: 800; font-size: 16px;=
+ line-height: 20px; text-decoration: none; padding: 18px 38px; color: #ffff=
+ff; box-shadow: 0 6px 20px rgba(13,148,136,0.35); text-transform: uppercase=
+; letter-spacing: 0.5px;">
+                                            Claim Your Supply of VapoCept N=
+ow \u2192
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- FOOTER -->
+                    <tr>
+                        <td align=3D"center" style=3D"background-color: #09=
+0d16; padding: 30px 25px;">
+                            <table role=3D"presentation" width=3D"100%" bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0">
+                                <tr>
+                                    <td align=3D"center" style=3D"font-size=
+: 12px; line-height: 20px; color: #94a3b8; padding-bottom: 12px;">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/unsubvapovestredirectlink/li" style=3D"color: #cbd5e1; text-deco=
+ration: underline;">Unsubscribe from future emails</a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td align=3D"center" style=3D"font-size=
+: 11px; line-height: 18px; color: #64748b;">
+                                        =EF=BF=BD VapoCept Health 2026. All=
+ Rights Reserved.
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                </table>
+
+                <!--[if (gte mso 9)|(IE)]>
+                </td>
+                </tr>
+                </table>
+                <![endif]-->
+
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
+

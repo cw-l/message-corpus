@@ -1,0 +1,162 @@
+Authentication-Results: mx.microsoft.com 1; spf=none (sender IP is
+ 8.235.22.199) smtp.mailfrom=kidley.com; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=kidley.com;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:1BAA65A191B545339A2DD24552402282873CFDAAE792D534E3E5704EA60C5FB3;UpperCasedChecksum:2114EB776A4DC44BE296AAD6144C09107245A474ED2576EA0460FF5C6168FE58;SizeAsReceived:829;Count:21
+From: Healthy Brain Brief <support@kidley.com>
+To: <redacted@redacted.com>
+Subject: Understanding how environmental buildup affects senior memory
+Date: Fri, 27 Nov 2026 17:22:44 +0000
+Message-ID: <d785b4eeab4d4fbaacea1843690d0b64.478838e1@kidley.com>
+Reply-To: support@kidley.com
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+Precedence: bulk
+Auto-Submitted: auto-generated (bulk)
+List-Unsubscribe: <https://kidley.com/unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: campaign5726:kidley.com
+X-Report-Abuse: Please report abuse to abuse@kidley.com
+X-Report-Abuse-To: abuse@kidley.com
+X-Auto-Response-Suppress: OOF, AutoReply
+X-Entity-Ref-ID: 29e18b9817104738
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 21
+X-MS-Exchange-Organization-ExpirationStartTime: 27 Nov 2026 17:22:44.8003
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 6328f318-13c9-4a70-698a-08df4cab0cd0
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ SJ1PEPF00002317:EE_|PH7P220MB1454:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ SJ1PEPF00002317.namprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/27/2026 4:21:20 AM
+X-MS-Office365-Filtering-Correlation-Id: 6328f318-13c9-4a70-698a-08df4cab0cd0
+X-Sender-IP: 8.235.22.199
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: NONE
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|260826003000599003|60050799012|260925184616899003|1680799066|33080799006|119000799009|46080799009|260928210016899003|30140799009|261105174916899003|1290799033|2700799033|9000799056|49110799012|28130799009|970799063|32020799003|34130799006|23070799003|11119299006|9400799043|93100799006|5139299004|10300799038|6100799021|5149299006|3069299007|6022199012|1602099012|30041999003|8011999015|56899033|1380799030|1370799030|1360799030|440099028|4302099013|3412199025|4210799018|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 27 Nov 2026 17:22:44.5806
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 6328f318-13c9-4a70-698a-08df4cab0cd0
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ SJ1PEPF00002317.namprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH7P220MB1454
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.9552687
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0662.001
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9610028)(9560006)(10180024)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Single Toxin Exposed</title>
+    <style>
+        /* ref2909 */
+        @media only screen and (max-width: 600px) {
+            .container {
+                width: 100% !important;
+                border-radius: 0 !important;
+            }
+            .content-padding {
+                padding: 25px 20px !important;
+            }
+            .headline {
+                font-size: 22px !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin: 0; padding: 30px 15px; font-family: 'Segoe UI', Arial, Helvetica, sans-serif; background-color: #eef2f6; color: #1e293b;" data-ref="2909">
+    <span style="display:none;font-size:0;line-height:0;max-height:0;overflow:hidden;mso-hide:all;">ref 2909</span>
+
+    <!-- Main Email Container -->
+    <div class="container" style="max-width: 580px; margin: 0 auto; background-color: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08); border: 1px solid #e2e8f0;">
+
+        <!-- Top Colorful Gradient Banner -->
+        <div style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%); padding: 14px 20px; text-align: center;">
+            <span style="display: inline-block; background-color: #fef08a; color: #854d0e; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; padding: 4px 12px; border-radius: 20px;">
+                \u26a1 Breaking Health Broadcast
+            </span>
+        </div>
+
+        <!-- Body Content -->
+        <div class="content-padding" style="padding: 32px 35px; text-align: center; line-height: 1.65;">
+
+            <!-- Headline -->
+            <h2 class="headline" style="font-size: 25px; font-weight: 800; margin: 0 0 20px 0; color: #0f172a; line-height: 1.3;">
+                The Single Neurotoxin Behind Alzheimer's Has Finally Been <span style="color: #dc2626;">Exposed on Live Television</span>
+            </h2>
+
+            <p style="font-size: 16px; margin: 14px 0; color: #475569;">
+                For decades, pharmaceutical companies insisted that forgetting names, dates, and familiar places was simply an irreversible part of getting older.
+            </p>
+
+            <!-- Highlighted Callout Box -->
+            <div style="background-color: #f0f9ff; border-left: 4px solid #0284c7; padding: 16px 18px; margin: 20px 0; border-radius: 0 8px 8px 0; text-align: left;">
+                <p style="font-size: 16px; margin: 0; color: #0f172a; font-weight: 500;">
+                    That narrative collapsed when <strong style="color: #1d4ed8;">Elon Musk</strong> broke down the real culprit: a widespread industrial neurotoxin that accumulates in brain tissue, creating a physical barrier around neurons.
+                </p>
+            </div>
+
+            <!-- Featured Video Thumbnail -->
+            <div style="margin: 26px 0; position: relative;">
+                <a href="hxxps://storage[.]googleapis[.]com/kgftjfgfjhayadahdaa/li" style="text-decoration: none; display: block;">
+                    <img src="hxxps://iili[.]io/oflubXs[.]md[.]png" alt="Close-up of Elon Musk pointing to an illuminated anatomical brain diagram displaying neural pathways during a televised interview, with a semi-transparent circular video play button overlay in center" style="max-width: 100%; height: auto; display: block; margin: 0 auto; border-radius: 10px; border: 3px solid #3b82f6; box-shadow: 0 6px 18px rgba(59, 130, 246, 0.25);">
+                </a>
+                <p style="font-size: 12px; color: #64748b; margin: 8px 0 0 0; font-style: italic;">
+                    \u25b6 Tap the image above to watch the full broadcast clip
+                </p>
+            </div>
+
+            <p style="font-size: 16px; margin: 16px 0; color: #334155;">
+                Once this compound is flushed out, <span style="background-color: #dcfce7; color: #166534; padding: 2px 6px; border-radius: 4px; font-weight: 600;">sredactedping brain cells reactivate almost immediately</span>\u2014allowing seniors to speak clearly, think fast, and remember every detail again.
+            </p>
+
+            <p style="font-size: 16px; margin: 16px 0; color: #334155;">
+                Before you or a loved one accept memory loss as permanent, watch this 2-minute video clip to see the exact purge in action.
+            </p>
+
+            <!-- High-Contrast CTA Button -->
+            <div style="margin: 30px 0 10px 0;">
+                <a href="hxxps://storage[.]googleapis[.]com/kgftjfgfjhayadahdaa/li" style="display: inline-block; background: linear-gradient(90deg, #ea580c 0%, #dc2626 100%); color: #ffffff; font-size: 18px; font-weight: bold; text-decoration: none; padding: 16px 30px; border-radius: 50px; box-shadow: 0 6px 15px rgba(220, 38, 38, 0.35); letter-spacing: 0.3px;">
+                    \u25b6 Watch the 2-Minute Toxin Breakdown Video \u2192
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Footer Section -->
+        <div style="background-color: #f8fafc; padding: 20px 25px; border-top: 1px solid #e2e8f0; text-align: center; font-size: 12px; color: #64748b;">
+            If you no longer wish to receive these emails, you can
+            <a href="hxxps://storage[.]googleapis[.]com/kgftjfgfjhunsubayadahdaa/li" style="color: #2563eb; text-decoration: underline;">unsubscribe from this list here</a>.
+        </div>
+
+    </div>
+
+    <!-- ref:2909 -->
+</body>
+
+</html>

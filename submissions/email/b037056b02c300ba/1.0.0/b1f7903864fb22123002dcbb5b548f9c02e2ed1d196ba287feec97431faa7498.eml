@@ -1,0 +1,282 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 136.69.216.82) smtp.mailfrom=klusdesign.com; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=klusdesign.com;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:BD824B5C8089EC172F3523A113BC58C8A05976EE5BA48A6F17C323D59ADDD3FC;UpperCasedChecksum:FF1ADA808BFEE8CC920D9E20E32E57374C69FBFE3DE73750DC43B3849101A216;SizeAsReceived:309;Count:7
+From: Your Wellness Gift Has Arrived <support@klusdesign.com>
+To: <redacted@redacted.com>
+Subject: Your Medicare Health Guide Is Ready for You
+Message-ID: <d0661174ab254ecbb75db44b863bc40d@klusdesign.com>
+Date: Sat, 21 Nov 2026 03:48:39 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 21 Nov 2026 03:48:40.3677
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ ec15beba-9b50-4987-f8a5-08df478254c8
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ BN3PEPF0000B370:EE_|SJ2P220MB0874:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ BN3PEPF0000B370.namprd21.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/21/2026 1:52:05 AM
+X-MS-Office365-Filtering-Correlation-Id: ec15beba-9b50-4987-f8a5-08df478254c8
+X-Sender-IP: 136.69.216.82
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|1680799066|2700799033|60050799012|1290799033|32080799009|9000799056|261105174916899003|3025599003|12119299003|46080799009|34130799006|32020799003|3069299007|9400799043|10300799038|5139299004|970799063|6100799021|260826003000599003|260928210016899003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 21 Nov 2026 03:48:40.1461
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ ec15beba-9b50-4987-f8a5-08df478254c8
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ BN3PEPF0000B370.namprd21.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: SJ2P220MB0874
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.6014025
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0639.010
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyChart Email</title>
+<style>
+  :root {
+    /* ========================================== */
+    /* COLOR THEME CONFIGURATION                 */
+    /* Easily edit theme colors here!            */
+    /* ========================================== */
+    --body-bg: #fff3f2;
+    --container-bg: #ffffff;
+    --brand-red: #B82436;
+    --text-dark: #2b2b2b;
+    --text-medium: #444;
+    --border-light: #f2f2f2;
+    --btn-text: #ffffff;
+    --btn-hover: #c00000;
+    --footer-text: #777;
+    --exclusive-gradient: linear-gradient(90deg, #e11c1c 0%, #c41818 50%, #e11c1c 100%);
+  }
+
+  body {
+    margin:0;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    background:var(--body-bg);
+    color:var(--text-dark);
+  }
+  .email-container {
+    max-width:760px;
+    margin:0 auto;
+    background:var(--container-bg);
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,0.08);
+  }
+  .header {
+    padding:28px 35px;
+    border-bottom:1px solid var(--border-light);
+  }
+  .header img {
+    width:150px;
+    display:block;
+  }
+  .main {
+    display:flex;
+    align-items:flex-start;
+    padding:30px 35px 20px;
+    gap:40px;
+  }
+  .left-content {
+    width:55%;
+  }
+  .exclusive {
+    font-family:'Brush Script MT','Segoe Script','Lucida Handwriting','Comic Sans MS',cursive;
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:14px;
+    line-height:1.1;
+    background:var(--exclusive-gradient);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+  }
+  .left-content p {
+    font-size:16px;
+    line-height:1.55;
+    font-weight:bold;
+    color:var(--text-medium);
+    margin:0 0 16px 0;
+  }
+  .highlight {
+    font-size:15px;
+    font-weight:bold;
+    color:var(--text-dark);
+  }
+  .brand-red {
+    color:var(--brand-red);
+    font-weight:800;
+  }
+  .highlight-red {
+    color:var(--brand-red);
+    font-weight:800;
+  }
+  .right-card {
+    width:45%;
+    padding-top:5px;
+    text-align:center;
+  }
+  .right-card img {
+    width:100%;
+    max-width:350px;
+    display:block;
+    margin:20px auto 12px;
+  }
+  .right-card h3 {
+    color:var(--brand-red);
+    font-size:22px;
+    margin-bottom:8px;
+  }
+  .cta-row {
+    width:100%;
+    text-align:center;
+    padding:10px 0 30px;
+  }
+  .cta-button {
+    display:inline-block;
+    background:var(--brand-red);
+    color:var(--btn-text);
+    text-decoration:none;
+    padding:14px 40px;
+    border-radius:10px;
+    font-weight:bold;
+    text-transform:uppercase;
+    transition:0.3s;
+  }
+  .cta-button:hover {
+    background:var(--btn-hover);
+  }
+  .note {
+    margin-top:14px;
+    font-size:14px;
+    font-weight:bold;
+    color:var(--brand-red);
+    text-align:center;
+  }
+  .email-footer {
+    padding:22px 25px;
+    font-size:12px;
+    text-align:center;
+    color:var(--footer-text);
+    border-top:1px solid var(--border-light);
+  }
+  .email-footer a {
+    color:var(--footer-text);
+    text-decoration:underline;
+  }
+  @media(max-width:650px){
+    .main {
+      flex-direction:column;
+      padding:28px 25px 15px;
+    }
+    .left-content,
+    .right-card {
+      width:100%;
+    }
+    .header {
+      text-align:center;
+    }
+    .exclusive {
+      font-size:32px;
+      text-align:center;
+    }
+    .left-content p,
+    .highlight {
+      text-align:center;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="email-container">
+    <!-- Header -->
+    <div class="header">
+      <img src="hxxps://fenwayhealth[.]org/wp-content/uploads/MyChart-logo-1024x340-1[.]webp" alt="MyChart Logo">
+    </div>
+    <!-- Main -->
+    <div class="main">
+      <!-- Left -->
+      <div class="left-content">
+        <!-- ============================================= -->
+        <!-- [EDITABLE] HERO HEADLINE                        -->
+        <!-- ============================================= -->
+        <div class="exclusive">Exclusive Partnership</div>
+        
+        <!-- ============================================= -->
+        <!-- [EDITABLE] WELCOME TEXTS & BRANDS              -->
+        <!-- ============================================= -->
+        <p>
+          <span class="brand-red">MyChart</span> has partnered with 
+          <span class="brand-red">Medicare</span> to celebrate everyday health with quality you can trust.
+        </p>
+        
+        <!-- ============================================= -->
+        <!-- [EDITABLE] PROMOTIONAL DETAILS                  -->
+        <!-- ============================================= -->
+        <p class="highlight">
+          You've been selected to complete a short survey for a chance to receive a 
+          <span class="highlight-red">Medicare Kit</span>.
+        </p>
+        <p class="highlight">
+          Only a small number of customers have been invited!
+        </p>
+      </div>
+      <!-- Right -->
+      <div class="right-card">
+        <img src="hxxps://snaparia[.]com/file_b594c757-f859-43b3-8083-4e4c95c334d7[.]png" alt="Medicare Kit">
+        
+        <!-- ============================================= -->
+        <!-- [EDITABLE] PRODUCT NAME DESCRIPTION             -->
+        <!-- ============================================= -->
+        <h3>Medicare Kit</h3>
+      </div>
+    </div>
+    <!-- CTA -->
+    <div class="cta-row">
+      <!-- ============================================= -->
+      <!-- [EDITABLE] CALL TO ACTION & FOOTNOTE            -->
+      <!-- ============================================= -->
+      <a href="hxxps://storage[.]googleapis[.]com/mnirdsrffd/3[.]html" class="cta-button">START SURVEY</a>
+      <div class="note">Act quickly before they're gone!</div>
+    </div>
+    <!-- Footer -->
+    <!-- ============================================= -->
+    <!-- [EDITABLE] UNSUBSCRIBE FOOTER                   -->
+    <!-- ============================================= -->
+    <div class="email-footer">
+      This message was sent as part of a limited MyChart customer invitation.<br>
+      If you no longer wish to receive these emails, <a href="hxxps://storage[.]googleapis[.]com/mnirdsrffd/3[.]html">unsubscribe</a> here.
+    </div>
+  </div>
+</body>
+</html>

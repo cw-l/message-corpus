@@ -1,0 +1,125 @@
+Authentication-Results: mx.microsoft.com 1; spf=none (sender IP is
+ 34.142.189.101) smtp.mailfrom=sumex.info; dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=sumex.info;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:48F2D9293963076C74535FE40FE0A352C5DB0C72FAE9A55B5023EE566FF1C62D;UpperCasedChecksum:BEC8E79811FC7929DCD1B7C8C5628CFF9C05F8145BA95DC932EBFC3D0FFD2CA9;SizeAsReceived:291;Count:7
+From: Costco The Value Edit <support@sumex.info>
+To: <redacted@redacted.com>
+Subject: A membership to consider this Black Friday
+Message-ID: <f5dca42ba83a4b499dfb23096c7ee37b@sumex.info>
+Date: Wed, 25 Nov 2026 23:25:16 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 25 Nov 2026 23:25:18.1311
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 81235a28-b672-4951-c651-08df4b4b5dfb
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ SJ1PEPF000037AC:EE_|LV8P220MB1345:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ SJ1PEPF000037AC.namprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/25/2026 10:05:38 PM
+X-MS-Office365-Filtering-Correlation-Id: 81235a28-b672-4951-c651-08df4b4b5dfb
+X-Sender-IP: 34.142.189.101
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: NONE
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|34130799006|2700799033|9000799056|70000799018|5139299004|260826003000599003|32020799003|1290799033|1680799066|5149299006|260928210016899003|45200799018|10300799038|6100799021|5099299006|9400799043|970799063|41010799009|261105174916899003|87000799021|51300799024|46080799009|9800799015|13020799009|60050799012|74000799027;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 25 Nov 2026 23:25:17.4764
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 81235a28-b672-4951-c651-08df4b4b5dfb
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ SJ1PEPF000037AC.namprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: LV8P220MB1345
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.6809274
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0662.001
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10115022)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!doctype html><html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<title>Costco Executive | Your next chapter</title>
+<!--[if mso]><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml><![endif]-->
+<style>/* ref3079 */
+html,body{margin:0!important;padding:0!important;width:100%!important;}
+table,td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+table{border-spacing:0;}img{border:0;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important;}
+p,h1,h2{margin:0;}
+@media screen and (max-width:620px){
+ .outer{padding:12px 8px!important;}
+ .pad{padding-left:24px!important;padding-right:24px!important;}
+ .stack{display:block!important;width:100%!important;box-sizing:border-box!important;}
+ .stack-space{padding-top:22px!important;}
+ .display{font-size:61px!important;line-height:59px!important;letter-spacing:-3px!important;}
+ .headline{font-size:36px!important;line-height:40px!important;}
+ .serif{font-size:39px!important;line-height:43px!important;}
+ .small{font-size:9px!important;letter-spacing:1px!important;}
+ .card-copy{padding-left:20px!important;padding-top:0!important;}
+ .hide-mobile{display:none!important;}
+}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#edf1f6;font-family:Arial,Helvetica,sans-serif;" data-ref="3079"><span style="display:none;font-size:0;line-height:0;max-height:0;overflow:hidden;mso-hide:all;">ref 3079</span>
+<!-- Before sending, host the bundled PNG files and replace their relative image paths with public HTTPS URLs. -->
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">Early shopping hours, a household card and a membership worth exploring.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#edf1f6"><tr><td class="outer" align="center" style="padding:28px 12px 20px;">
+<!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;">
+
+<tr><td bgcolor="#ffffff" class="pad" style="padding:26px 38px 22px;border-top:5px solid #e71936;">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td><img src="hxxps://www[.]ni03hfph[.]com/686/offers/22382/c/64449/assets/costco-logo[.]png" width="136" alt="Costco Wholesale" style="display:block;width:136px;max-width:100%;height:auto;border:0;"></td><td class="small" align="right" style="font-size:10px;line-height:16px;letter-spacing:1.5px;color:#5a6578;">THE BLACK<br>FRIDAY EDIT</td></tr></table>
+</td></tr>
+<tr><td bgcolor="#ffffff" class="pad" style="padding:9px 38px 27px;">
+ <p style="font-size:11px;line-height:18px;letter-spacing:2px;font-weight:700;color:#d91634;">A CLOSER LOOK AT COSTCO</p>
+ <h1 class="headline" style="margin:17px 0 0;font-size:49px;line-height:51px;letter-spacing:-2px;font-weight:800;color:#17243a;">Your next chapter<br>could be<br><span style="color:#d91634;">Executive.</span></h1>
+ <p style="margin:21px 0 0;font-size:16px;line-height:26px;color:#586476;">The holiday shop. The weekly essentials. The plans still taking shape. This Black Friday, see how Costco Executive membership could fit your routine.</p>
+</td></tr>
+<tr><td bgcolor="#ffffff" class="pad" style="padding:0 38px 27px;">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef3fa" style="border-radius:10px;"><tr>
+  <td class="stack" valign="middle" style="padding:25px;"><p style="font-size:10px;line-height:16px;letter-spacing:2px;color:#005daa;font-weight:700;">IN FOCUS</p><h2 style="margin:8px 0 0;font-size:25px;line-height:30px;font-weight:700;color:#17243a;">One membership.<br>A closer look.</h2></td>
+  <td class="stack" width="190" align="center" valign="middle" style="padding:25px;"><img src="hxxps://www[.]ni03hfph[.]com/686/offers/22382/c/64449/assets/executive-card[.]png" width="140" alt="Costco Executive membership card" style="display:block;width:140px;max-width:100%;height:auto;border:0;border-radius:7px;"></td>
+ </tr></table>
+</td></tr>
+<tr><td bgcolor="#ffffff" class="pad" style="padding:0 38px 30px;">
+ <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+  <tr><td width="38" valign="top" style="padding:0 0 17px;font-size:12px;line-height:22px;font-weight:700;color:#d91634;">01</td><td style="padding:0 0 17px;"><p style="font-size:16px;line-height:22px;font-weight:700;color:#17243a;">Start the shopping day earlier</p><p style="margin:5px 0 0;font-size:14px;line-height:22px;color:#637084;">Enjoy warehouse hours reserved for Executive Members.</p></td></tr>
+  <tr><td width="38" valign="top" style="padding:17px 0;border-top:1px solid #e1e6ed;font-size:12px;line-height:22px;font-weight:700;color:#d91634;">02</td><td style="padding:17px 0;border-top:1px solid #e1e6ed;"><p style="font-size:16px;line-height:22px;font-weight:700;color:#17243a;">Share the membership at home</p><p style="margin:5px 0 0;font-size:14px;line-height:22px;color:#637084;">Includes a card for you and one other person in your household.</p></td></tr>
+ </table>
+ <div style="padding-top:10px;"><!--[if mso]><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="hxxps://storage[.]googleapis[.]com/gwxdvghsdsdghfg/lis" style="height:52px;v-text-anchor:middle;width:282px;" arcsize="12%" stroke="f" fillcolor="#005daa"><w:anchorlock/><center style="color:#ffffff;font-family:Arial,sans-serif;font-size:14px;font-weight:bold;">Discover the membership</center></v:roundrect><![endif]-->
+<!--[if !mso]><!-- --><a href="hxxps://storage[.]googleapis[.]com/gwxdvghsdsdghfg/lis" target="_blank" style="display:inline-block;background-color:#005daa;border:1px solid #005daa;border-radius:6px;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:50px;font-weight:700;text-align:center;text-decoration:none;width:282px;max-width:100%;mso-hide:all;">Discover the membership</a><!--<![endif]--></div>
+ <p style="margin:16px 0 0;font-size:12px;line-height:19px;color:#687587;">See current fees, eligibility and benefit details before joining.</p>
+</td></tr>
+<tr><td bgcolor="#e71936" height="5" style="height:5px;font-size:0;line-height:0;">&nbsp;</td></tr>
+
+<tr><td align="center" style="padding:24px 20px 14px;"><a href="hxxps://www[.]powerscawebly[.]com/o-dpzx-d21-47d7c135cbf8ce94ea3bdd48e2e8076b" target="_blank" style="font-size:12px;line-height:20px;color:#647084;text-decoration:underline;">Unsubscribe</a></td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table>
+<!-- ref:3079 --></body>
+</html>
+

@@ -1,0 +1,275 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 34.182.211.47) smtp.mailfrom=firebirdtours.com; dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=firebirdtours.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:B473FADACCF100EDA4BE91873A3CABFD2A38BCBF688C11B1D3CC571DF849BD5A;UpperCasedChecksum:EB20B1457146276C3E527938CF92CE6B25EEA3A98511E231BF9C50ACAEC95EA0;SizeAsReceived:295;Count:7
+From: Cloud Rescue <support@firebirdtours.com>
+To: <redacted@redacted.com>
+Subject: Notice: Storage space depleted completely
+Message-ID: <aa556293cb2645498d24dce2d9539f5f@firebirdtours.com>
+Date: Fri, 13 Nov 2026 09:27:07 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 14 Nov 2026 07:12:11.3394
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 405aa786-fa6e-4437-4ef3-08df416849c1
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ BY1PEPF0001AE17:EE_|LV3P220MB1320:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ BY1PEPF0001AE17.namprd04.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-Office365-Filtering-Correlation-Id: 405aa786-fa6e-4437-4ef3-08df416849c1
+X-Sender-IP: 34.182.211.47
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|1290799033|29130799009|41120799003|32020799003|60050799012|260826003000599003|261105174916899003|260928210016899003|3025599003|9400799043|5019299006|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 13 Nov 2026 09:27:07.7392
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 405aa786-fa6e-4437-4ef3-08df416849c1
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ BY1PEPF0001AE17.namprd04.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: LV3P220MB1320
+X-MS-Exchange-Transport-EndToEndLatency: 02:12:34.9225080
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0592.010
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9610028)(9540006)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "hxxp://www[=
+.]w3[.]org/TR/xhtml1/DTD/xhtml1-transitional[.]dtd"><html xmlns=3D"hxxp://w=
+ww[.]w3[.]org/1999/xhtml" lang=3D"en"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Critical Status: Storage Full</title>
+    <style type=3D"text/css">
+        /* General Reset */
+        body { margin: 0; padding: 0; background-color: #ffffff; -webkit-fo=
+nt-smoothing: antialiased; font-family: -apple-system, BlinkMacSystemFont, =
+"Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+        table { border-spacing: 0; border-collapse: collapse; }
+        td { padding: 0; }
+        img { display: block; border: 0; }
+       =20
+        /* Layout */
+        .wrapper { width: 100%; padding: 20px 0; background-color: #ffffff;=
+ }
+        .container { max-width: 420px; width: 100%; margin: 0 auto; }
+       =20
+        /* Header */
+        .header-table { width: 100%; margin-bottom: 25px; }
+        .logo-text { font-size: 17px; font-weight: 700; color: #000000; }
+        .sub-header { font-size: 12px; color: #8a8a8e; margin-top: 2px; }
+        .red-dot { height: 10px; width: 10px; background-color: #ff3b30; bo=
+rder-radius: 50%; display: inline-block; }
+
+        /* Usage Stats */
+        .usage-row { width: 100%; margin-bottom: 8px; }
+        .percentage { font-size: 36px; font-weight: 800; color: #D32F2F; le=
+tter-spacing: -0.5px; }
+        .gb-used { font-size: 14px; color: #86868b; text-align: right; vert=
+ical-align: bottom; padding-bottom: 6px; }
+       =20
+        /* Progress Bar */
+        .progress-container { width: 100%; height: 10px; background-color: =
+#f2f2f7; border-radius: 10px; overflow: hidden; margin-bottom: 25px; }
+        .progress-fill { width: 100%; height: 100%; background-color: #D32F=
+2F; border-radius: 10px; }
+
+        /* Alert Box */
+        .alert-box {=20
+            background-color: #FEF2F2;=20
+            border: 1px solid #FCA5A5;=20
+            border-radius: 12px;=20
+            padding: 16px;=20
+            margin-bottom: 20px;=20
+        }
+        .alert-title { color: #991B1B; font-size: 13px; font-weight: 800; t=
+ext-transform: uppercase; margin-bottom: 6px; letter-spacing: 0.5px; }
+        .alert-icon { font-weight: bold; font-size: 16px; margin-right: 5px=
+; }
+        .alert-body { color: #7F1D1D; font-size: 13px; line-height: 18px; }
+
+        /* Data Grid */
+        .grid-container {
+            border: 1px solid #E5E5EA;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+        .grid-cell {
+            width: 50%;
+            padding: 12px 15px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #E5E5EA;
+            border-right: 1px solid #E5E5EA;
+        }
+        .grid-cell:last-child { border-right: none; }
+        .no-bottom { border-bottom: none; }
+       =20
+        .label { font-size: 10px; color: #86868b; text-transform: uppercase=
+; font-weight: 600; margin-bottom: 4px; display: block; letter-spacing: 0.5=
+px; }
+        .value { font-size: 15px; color: #1d1d1f; font-weight: 600; display=
+: block; }
+        .value-red { color: #D32F2F; font-weight: 700; }
+
+        /* Buttons */
+        .btn-primary {
+            display: block;
+            width: 100%;
+            background-color: #0071E3; /* Apple Blue */
+            color: #ffffff;
+            text-align: center;
+            padding: 14px 0;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 5px rgba(0, 113, 227, 0.25);
+        }
+        .btn-secondary {
+            display: block;
+            width: 100%;
+            background-color: #E5E5EA; /* Light Grey */
+            color: #000000;
+            text-align: center;
+            padding: 14px 0;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .footer { text-align: center; margin-top: 30px; }
+        .footer-text { font-size: 11px; color: #9ca3af; line-height: 16px; =
+margin-bottom: 5px; }
+        .footer-link { color: #9ca3af; text-decoration: underline; }
+
+        /* Mobile Adjustments */
+        @media screen and (max-width: 400px) {
+            .percentage { font-size: 32px; }
+            .grid-cell { padding: 10px 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class=3D"wrapper">
+        <div class=3D"container">
+           =20
+            <!-- Header -->
+            <table class=3D"header-table">
+                <tr>
+                   =20
+                    <td valign=3D"middle">
+                        <div class=3D"logo-text">Cloud Storage</div>
+                        <div class=3D"sub-header">System Alert: Storage Ful=
+l</div>
+                    </td>
+                    <td valign=3D"top" align=3D"right">
+                        <div class=3D"red-dot"></div>
+                    </td>
+                </tr>
+            </table>
+
+            <!-- Usage Stats -->
+            <table class=3D"usage-row">
+                <tr>
+                    <td align=3D"left"><span class=3D"percentage">100% Full=
+</span></td>
+                    <td align=3D"right" class=3D"gb-used">5 GB of 5 GB Used=
+</td>
+                </tr>
+            </table>
+
+            <!-- Progress Bar -->
+            <div class=3D"progress-container">
+                <div class=3D"progress-fill"></div>
+            </div>
+
+            <!-- Critical Alert Box -->
+            <div class=3D"alert-box">
+                <div class=3D"alert-title">
+                    <span class=3D"alert-icon">\u26a0\ufe0f</span> CAPACITY=
+ LIMIT EXCEEDED
+                </div>
+                <div class=3D"alert-body">
+                    Because you've exceeded your storage plan, your documen=
+ts, contacts, and device data are no longer backing up.=20
+                </div>
+            </div>
+
+            <!-- Details Grid -->
+            <div class=3D"grid-container">
+                <table width=3D"100%">
+                    <tr>
+                        <td class=3D"grid-cell">
+                            <span class=3D"label">STORAGE STATUS</span>
+                            <span class=3D"value value-red">Full</span>
+                        </td>
+                        <td class=3D"grid-cell">
+                            <span class=3D"label">DATA AT RISK</span>
+                            <span class=3D"value">Photos &amp; Videos</span=
+>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class=3D"grid-cell no-bottom">
+                            <span class=3D"label">RECOMMENDED PLAN</span>
+                            <span class=3D"value">250 GB Monthly</span>
+                        </td>
+                        <td class=3D"grid-cell no-bottom">
+                            <span class=3D"label">ACCOUNT ACTION</span>
+                            <span class=3D"value value-red">Uploads Stopped=
+</span>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Buttons -->
+            <a href=3D"hxxps://storage[.]googleapis[.]com/sfvll/2[.]html" c=
+lass=3D"btn-primary">Upgrade Storage</a>
+            <a href=3D"hxxps://storage[.]googleapis[.]com/sfvll/2[.]html" c=
+lass=3D"btn-secondary">Check My Data</a>
+
+            <!-- Footer -->
+            <div class=3D"footer">
+                <div class=3D"footer-text">=EF=BF=BD 2026 Cloud Storage Sys=
+tems Inc.</div>
+                <div class=3D"footer-text">Storage notification for ID: WNN=
+Q-9274</div>
+                <div class=3D"footer-text"><a href=3D"hxxps://storage[.]goo=
+gleapis[.]com/sfvll/2[.]html" class=3D"footer-link">Unsubscribe</a></div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+

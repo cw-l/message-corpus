@@ -1,0 +1,338 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 35.196.228.134) smtp.mailfrom=cavesofnarshe.com; dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=cavesofnarshe.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:2F2C6EBFFC4AC70FDFC1CB248DBC93F30F23D4C241B3D1FE5966349E8E337416;UpperCasedChecksum:91325F522937D50085E2FBAAE9E1EDC37ED0979357507026BF849A9369600D34;SizeAsReceived:285;Count:7
+From: Billing Notifications <support@cavesofnarshe.com>
+To: <redacted@redacted.com>
+Subject: Your Account Statement
+Message-ID: <333a0874b5d04a479a94a03ebf1f2e42@cavesofnarshe.com>
+Date: Sat, 5 Dec 2026 11:06:34 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 05 Dec 2026 11:06:35.3001
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 9e6042f0-b9e1-4aa1-fc38-08df52bfd3a5
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ SJ5PEPF000001D2:EE_|MN0P220MB1921:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ SJ5PEPF000001D2.namprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/5/2026 7:42:41 AM
+X-MS-Office365-Filtering-Correlation-Id: 9e6042f0-b9e1-4aa1-fc38-08df52bfd3a5
+X-Sender-IP: 35.196.228.134
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|3069299007|261105174916899003|9400799043|9000799056|260928210016899003|6100799021|10300799038|1680799066|3025599003|5139299004|46080799009|32080799009|34130799006|260826003000599003|1290799033|32020799003|970799063|2700799033|60050799012|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 05 Dec 2026 11:06:35.0704
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 9e6042f0-b9e1-4aa1-fc38-08df52bfd3a5
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ SJ5PEPF000001D2.namprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: MN0P220MB1921
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.9858926
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0688.009
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "hxxp://www[.]w3[.]org/TR/xhtml1/DTD/xhtml1-transitional[.]dtd"><html xmlns="hxxp://www[.]w3[.]org/1999/xhtml" lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storage Warning</title>
+    <style type="text/css">
+        /* Reset and Base */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #F2F2F7;
+            /* Apple System Gray Background */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrapper {
+            width: 100%;
+            padding: 40px 0;
+            background-color: #F2F2F7;
+        }
+
+        /* The Main "Card" */
+        .container {
+            max-width: 400px;
+            width: 100%;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 20px;
+            /* iOS Card Radius */
+            padding: 30px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+        }
+
+        /* Header */
+        .header-table {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .logo-text {
+            font-size: 19px;
+            font-weight: 600;
+            color: #1d1d1f;
+            letter-spacing: -0.5px;
+        }
+
+        /* NEW: Alert Text Styles */
+        .alert-section {
+            margin-bottom: 25px;
+            text-align: center;
+            /* Centered for the title */
+        }
+
+        .alert-headline {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1d1d1f;
+            margin-bottom: 12px;
+        }
+
+        .alert-body {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #424245;
+            text-align: left;
+            /* Left align body text for readability */
+            margin-bottom: 12px;
+        }
+
+        .alert-urgent {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #1d1d1f;
+            font-weight: 600;
+            text-align: left;
+        }
+
+        /* Hero / Info Box */
+        .info-box {
+            background-color: #f5f5f7;
+            border-radius: 16px;
+            padding: 24px 20px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .plan-title {
+            font-size: 11px;
+            color: #86868b;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .plan-size {
+            font-size: 52px;
+            color: #1d1d1f;
+            font-weight: 700;
+            line-height: 1;
+            margin-bottom: 8px;
+            letter-spacing: -1.5px;
+        }
+
+        .plan-sub {
+            font-size: 15px;
+            color: #1d1d1f;
+            line-height: 1.4;
+        }
+
+        /* iOS Style List/Grid */
+        .grid-container {
+            border: 1px solid #e5e5ea;
+            border-radius: 12px;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .grid-header {
+            background-color: #f9f9fa;
+            padding: 12px 16px;
+            font-size: 11px;
+            font-weight: 600;
+            color: #86868b;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #e5e5ea;
+        }
+
+        .grid-row {
+            display: flex;
+            padding: 16px;
+            background-color: #fff;
+            align-items: center;
+            border-bottom: 1px solid #e5e5ea;
+        }
+
+        .grid-row:last-child {
+            border-bottom: none;
+        }
+
+        .col-label {
+            width: 40%;
+            font-size: 15px;
+            font-weight: 500;
+            color: #1d1d1f;
+        }
+
+        .col-curr {
+            width: 30%;
+            font-size: 15px;
+            color: #86868b;
+            text-decoration: line-through;
+            text-align: center;
+        }
+
+        .col-new {
+            width: 30%;
+            font-size: 15px;
+            color: #0071E3;
+            font-weight: 600;
+            text-align: right;
+        }
+
+        /* Apple "Pill" Button */
+        .btn-primary {
+            display: block;
+            width: 100%;
+            background-color: #0071E3;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px 0;
+            border-radius: 50px;
+            /* Pill Shape */
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            background-color: #0077ed;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #86868b;
+        }
+
+        .footer a {
+            color: #86868b;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <div class="container">
+
+            <!-- Header -->
+            <table class="header-table">
+                <tr>
+                    <td width="40" valign="middle">
+                        <img src="hxxps://upload[.]wikimedia[.]org/wikipedia/commons/thumb/1/1c/ICloud_logo[.]svg/3840px-ICloud_logo[.]svg[.]png?utm_source=ru[.]wikipedia[.]org&amp;utm_campaign=index&amp;utm_content=thumbnail" width="36" height="auto" alt="Cloud" style="display:block;">
+                    </td>
+                    <td valign="middle">
+                        <div class="logo-text">iCloud Storage</div>
+                    </td>
+                    <td align="right" valign="middle">
+                        <img src="hxxps://tampabayscouting[.]org/wp-content/uploads/2020/04/red-exclamation-point-png-16[.]png" width="22" height="auto" alt="Alert" style="display:block;">
+                    </td>
+                </tr>
+            </table>
+
+            <!-- INSERTED ALERT TEXT -->
+            <div class="alert-section">
+                <div class="alert-headline">Warning! Your iCloud Storage Is Full.</div>
+                <div class="alert-body">
+                    Because you've exceeded your storage plan, your documents, contacts, and device data are no longer
+                    backing up to iCloud and your photos and videos are not uploading to iCloud Photos. iCloud Drive and
+                    iCloud-enabled apps are not updating across your devices.
+                </div>
+                <div class="alert-urgent">
+                    Your data will be lost without security protection if no urgent action is taken.
+                </div>
+            </div>
+            <!-- END INSERTED ALERT TEXT -->
+
+            <!-- Hero Box -->
+            <div class="info-box">
+                <div class="plan-title">Recommendation</div>
+                <div class="plan-size">250 GB</div>
+                <div class="plan-sub">Unlock space for <strong>10,000+ Photos</strong></div>
+            </div>
+
+            <!-- Comparison Grid (iOS Style) -->
+            <div class="grid-container">
+                <div class="grid-header">
+                    <span style="width:40%">Feature</span>
+                    <span style="width:30%; text-align:center">Current</span>
+                    <span style="width:30%; text-align:right">New</span>
+                </div>
+                <div class="grid-row">
+                    <div class="col-label">Total Space</div>
+                    <div class="col-curr">5 GB</div>
+                    <div class="col-new">250 GB</div>
+                </div>
+                <div class="grid-row">
+                    <div class="col-label">Photo Sync</div>
+                    <div class="col-curr">Paused</div>
+                    <div class="col-new">Active</div>
+                </div>
+                <div class="grid-row">
+                    <div class="col-label">Protection</div>
+                    <div class="col-curr">Standard</div>
+                    <div class="col-new">Pro</div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <a href="hxxps://storage[.]googleapis[.]com/lidsujgkutydpdcyj/C[.]html" class="btn-primary">Activate Upgrade</a>
+
+            <div class="footer">
+                <a href="hxxps://storage[.]googleapis[.]com/lidsujgkutydpdcyj/C[.]html">Unsubscribe</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>

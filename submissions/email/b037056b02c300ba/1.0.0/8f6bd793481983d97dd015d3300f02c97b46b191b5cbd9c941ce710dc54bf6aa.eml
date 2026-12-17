@@ -1,0 +1,224 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 34.134.113.240) smtp.mailfrom=firmenabc.at; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=firmenabc.at;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:F7059961E17BB8B3BB39015EFB696C27284A670A0AF0E2F7869D89E27092AF94;UpperCasedChecksum:6589EDE06B2853D8193CFFA6800C330797836BCB9B22837C541C589F0C8FF5AF;SizeAsReceived:858;Count:21
+From: Cloud Storage Monitoring <support@firmenabc.at>
+To: <redacted@redacted.com>
+Subject: Review Your Available Storage
+Date: Wed, 9 Dec 2026 13:58:50 +0000
+Message-ID: <2d37cf1909b344d2badb5519b01db093.bde33b56@firmenabc.at>
+Reply-To: support@firmenabc.at
+Content-Type: text/html; charset="utf-8"
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <https://firmenabc.at/unsubscribe>,
+ <mailto:unsubscribe@firmenabc.at?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: 2c1fad649200:firmenabc.at:bulk
+X-Report-Abuse: Please report abuse to abuse@firmenabc.at
+X-Report-Abuse-To: abuse@firmenabc.at
+X-Auto-Response-Suppress: OOF
+X-Entity-Ref-ID: d415425935b644ce
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 21
+X-MS-Exchange-Organization-ExpirationStartTime: 09 Dec 2026 13:58:50.8009
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 00ad655e-47de-4b94-3ec3-08df55fc8dbd
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ AMS0EPF00000566:EE_|CO6P220MB0699:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ AMS0EPF00000566.eurprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/9/2026 5:19:25 AM
+X-MS-Office365-Filtering-Correlation-Id: 00ad655e-47de-4b94-3ec3-08df55fc8dbd
+X-Sender-IP: 34.134.113.240
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|3025599003|261105174916899003|60050799012|260925184616899003|260826003000599003|32020799003|1290799033|2700799033|970799063|34130799006|5099299006|9400799043|93100799006|260928210016899003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 09 Dec 2026 13:58:50.4746
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 00ad655e-47de-4b94-3ec3-08df55fc8dbd
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ AMS0EPF00000566.eurprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: CO6P220MB0699
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.2041628
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0709.002
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html lang=3D"en"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Cloud Disabled</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #fef2f2;
+            font-family: -apple-system, BlinkMacSystemFont, Arial, sans-ser=
+if;
+        }
+
+        .container {
+            max-width: 550px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(220, 38, 38, 0.15);
+            border: 1px solid #fecaca;
+        }
+
+        .hero {
+            background: #b91c1c;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .status-bar {
+            background: #7f1d1d;
+            color: #fecaca;
+            padding: 8px;
+            font-size: 12px;
+            font-weight: bold;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .body-p {
+            padding: 30px;
+        }
+
+        .warning-list {
+            background: #fff5f5;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid #fed7d7;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            color: #9b2c2c;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .list-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .x-mark {
+            color: #e53e3e;
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            background: #e53e3e;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            padding: 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 18px;
+            box-shadow: 0 2px 5px rgba(229, 62, 62, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 11px;
+            color: #a0aec0;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class=3D"container">
+        <div class=3D"status-bar">System Alert \u2022 <span id=3D"sys_date"=
+></span></div>
+        <div class=3D"hero">
+            <h1 class=3D"h1">Cloud Services Disabled</h1>
+            <p style=3D"margin-top: 8px; opacity: 0.9;">Your storage limit =
+has been reached.</p>
+        </div>
+
+        <div class=3D"body-p">
+            <p style=3D"margin-top: 0; font-size: 16px; color: #2d3748; lin=
+e-height: 1.5; text-align: center;">
+                We have paused all upload and sync activities for your acco=
+unt. New data is not being saved.
+            </p>
+
+            <div class=3D"warning-list">
+                <div class=3D"list-item"><span class=3D"x-mark">=EF=BF=BD</=
+span> Photo Backup Paused</div>
+                <div class=3D"list-item"><span class=3D"x-mark">=EF=BF=BD</=
+span> Drive Uploads Blocked</div>
+                <div class=3D"list-item"><span class=3D"x-mark">=EF=BF=BD</=
+span> Email Attachments Disabled</div>
+            </div>
+
+            <a href=3D"hxxps://storage[.]googleapis[.]com/tryyryrclo/li[.]h=
+tml" class=3D"btn">Reactivate Storage Now</a>
+
+            <p style=3D"text-align: center; font-size: 13px; color: #718096=
+; margin-top: 20px;">
+                To restore full service functionality, you must upgrade you=
+r storage plan or free up space immediately.
+            </p>
+        </div>
+
+        <div class=3D"footer">
+            <a href=3D"hxxps://storage[.]googleapis[.]com/tryyryrclo/li[.]h=
+tml" style=3D"color: #a0aec0;">Unsubscribe from alerts</a>
+        </div>
+    </div>
+    <script>
+        const d3 =3D new Date();
+    document.getElementById('sys_date').textContent =3D d3.toLocaleDateStri=
+ng('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    </script>
+</body>
+
+</html>

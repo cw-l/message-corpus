@@ -1,0 +1,363 @@
+Authentication-Results: mx.microsoft.com 1; spf=none (sender IP is
+ 136.80.127.207) smtp.mailfrom=cp.50webs.com; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=cp.50webs.com;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:CA03218E64FFE7E7DA5E3111331A4546B91D909D42DCDEF5978492F49B52484A;UpperCasedChecksum:2EAC4A85A75CF7CE7A542D850639D72E09DF3DABD52AA7A896C27B401D914945;SizeAsReceived:315;Count:7
+From: Dr. Oz Leaked Segment <support@cp.50webs.com>
+To: <redacted@redacted.com>
+Subject: Dr. Oz on CBS: Natural compound clears clogged arteries fast
+Message-ID: <a85fe3757e4c4b09aa282807db25a936@cp.50webs.com>
+Date: Sun, 29 Nov 2026 14:05:28 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 29 Nov 2026 14:05:29.1821
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ f85b3eff-33b0-4739-e601-08df4e21d30f
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ MI3PEPF00008488:EE_|PH0P220MB0522:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ MI3PEPF00008488.eurprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/28/2026 11:18:30 PM
+X-MS-Office365-Filtering-Correlation-Id: f85b3eff-33b0-4739-e601-08df4e21d30f
+X-Sender-IP: 136.80.127.207
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: NONE
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|34130799006|2700799033|9000799056|1290799033|32020799003|5139299004|6100799021|23070799003|11119299006|3069299007|10300799038|9400799043|6099299003|3025599003|1680799066|970799063|41010799009|260928210016899003|46080799009|60050799012|261105174916899003|260826003000599003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 29 Nov 2026 14:05:28.7894
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ f85b3eff-33b0-4739-e601-08df4e21d30f
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ MI3PEPF00008488.eurprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH0P220MB0522
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.2543401
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0662.001
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html xmlns=3D"hxxp://www[.]w3[.]org/1999/xhtml" lang=3D"en"=
+><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>Special Report: ArterioFlush</title>
+    <style type=3D"text/css">
+        /* Mobile Optimization */
+        @media only screen and (max-width: 620px) {
+            .main-table {
+                width: 100% !important;
+            }
+
+            .mobile-headline {
+                font-size: 24px !important;
+                line-height: 1.3 !important;
+            }
+
+            .mobile-body {
+                font-size: 16px !important;
+                line-height: 1.6 !important;
+            }
+
+            .btn-cta {
+                width: 100% !important;
+                padding: 16px 15px !important;
+                box-sizing: border-box !important;
+                text-align: center !important;
+            }
+
+            .responsive-img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .product-jar-img {
+                width: 220px !important;
+                max-width: 100% !important;
+                height: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #FFFFFF; -webkit-fo=
+nt-smoothing: antialiased;">
+
+    <!-- Outer Table -->
+    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+style=3D"background-color: #FFFFFF;">
+        <tbody>
+            <tr>
+                <td align=3D"center" style=3D"padding: 40px 15px;">
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    <table align=3D"center" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0" width=3D"600">
+                    <tr>
+                    <td align=3D"center" valign=3D"top" width=3D"600">
+                    <![endif]-->
+
+                    <!-- Main Container Table -->
+                    <table class=3D"main-table" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" style=3D"max-width: 600px; background-=
+color: #FFFFFF;">
+                        <tbody>
+
+                            <!-- Top Header (News Bar) -->
+                            <tr>
+                                <td style=3D"padding-bottom: 15px;">
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"left">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/shtfghsrtyghsf/lis" target=3D"_blank" style=3D"text-=
+decoration: none;">
+                                                        <span style=3D"font=
+-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 900; c=
+olor: #111111; letter-spacing: -0.5px;">
+                                                            CBS <span style=
+=3D"color: #CC0000;">NEWS</span>
+                                                        </span>
+                                                    </a>
+                                                </td>
+                                                <td align=3D"right">
+                                                    <span style=3D"font-fam=
+ily: Arial, sans-serif; font-size: 11px; font-weight: bold; color: #CC0000;=
+ text-transform: uppercase; letter-spacing: 1px; border: 1px solid #CC0000;=
+ padding: 3px 6px;">
+                                                        BREAKING NEWS
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Headline -->
+                            <tr>
+                                <td style=3D"padding-bottom: 25px;">
+                                    <h1 class=3D"mobile-headline" style=3D"=
+font-family: Georgia, 'Times New Roman', serif; font-size: 30px; font-weigh=
+t: normal; color: #111111; margin: 0; line-height: 1.3;">
+                                        Dr. Oz Reveals the &quot;Arterial F=
+lush Ritual&quot; That's Reversing High Blood Pressure
+                                        in Thousands Over 55 \u2014 Without=
+ Prescription Drugs
+                                    </h1>
+                                </td>
+                            </tr>
+
+                            <!-- Body Content -->
+                            <tr>
+                                <td class=3D"mobile-body" style=3D"font-fam=
+ily: Georgia, 'Times New Roman', serif; font-size: 17px; color: #333333; li=
+ne-height: 1.7;">
+
+                                    <p style=3D"margin: 0 0 20px 0;">
+                                        If you're tired of suffering from d=
+izzy spells, chest tightness, and relying on
+                                        harsh medications like Losartan, Am=
+lodipine, or Lisinopril, cardiologists have
+                                        just uncovered a game-changing brea=
+kthrough.
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 25px 0;">
+                                        In a special broadcast on CBS News,=
+ Dr. Oz exposed the real root cause of
+                                        hypertension in adults over 55: tox=
+ic <strong>&quot;Arterial Cement&quot;</strong> that
+                                        calcifies blood vessels. He reveale=
+d a simple natural compound that flushes this
+                                        buildup away in as little as 7 days=
+.
+                                    </p>
+
+                                    <!-- HERO IMAGE (Main Hook / Video Prev=
+iew) -->
+                                    <div style=3D"margin-bottom: 25px; text=
+-align: center; position: relative;">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/shtfghsrtyghsf/lis" target=3D"_blank" style=3D"text-decoration: =
+none; display: block;">
+                                            <img src=3D"hxxps://i[.]8upload=
+[.]com/image/a66716f1eefd04fe/scr-20260911-lpyg[.]jpg" alt=3D"Watch CBS New=
+s Presentation" width=3D"100%" class=3D"responsive-img" style=3D"display: b=
+lock; max-width: 100%; border: 0px solid #e0e0e0;">
+
+                                            <!-- Play Button Overlay -->
+                                            <div style=3D"position: absolut=
+e; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; heig=
+ht: 70px; background-color: rgba(255, 80, 60, 0.85); border-radius: 50%; bo=
+rder: 3px solid #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.5);">
+                                                <div style=3D"width: 0; hei=
+ght: 0; border-left: 20px solid #ffffff; border-top: 12px solid transparent=
+; border-bottom: 12px solid transparent; margin: 23px 0 0 28px;">
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+
+                                   =20
+
+                                    <p style=3D"margin: 0 0 20px 0;">
+                                        &quot;My readings were stuck at 155=
+/95 for years,&quot; confessed one viewer. &quot;After 10
+                                        days of using this morning ritual, =
+my doctor was shocked to see my numbers drop
+                                        to 118/75. The brain fog and fatigu=
+e are completely gone.&quot;
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 25px 0;">
+                                        Thousands of men and women across t=
+he country are reporting wide-open blood
+                                        flow, normal healthy pressure readi=
+ngs, and finally freeing themselves from the
+                                        dreaded side effects of synthetic p=
+rescriptions.
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 20px 0;">
+                                        Best of all? It requires zero dange=
+rous drug interactions, zero restrictive
+                                        diets, and takes less than 10 secon=
+ds. You simply combine this natural compound
+                                        with <strong>ArterioFlush</strong> =
+to dissolve stubborn arterial plaque at the
+                                        cellular level.
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 30px 0;">
+                                        Watch the unedited presentation bel=
+ow before it is taken down by the mainstream
+                                        pharmaceutical industry. This short=
+ video reveals the exact recipe and the
+                                        science behind how it shields your =
+cardiovascular system for life.
+                                    </p>
+
+                                </td>
+                            </tr>
+
+                            <!-- PRODUCT BOTTLE / JAR PLACEHOLDER (Centered=
+ directly above bottom CTA) -->
+                            <tr>
+                                <td align=3D"center" style=3D"padding-botto=
+m: 25px;">
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/shtfghsrtyghsf/lis" target=3D"_blank" style=3D"text-=
+decoration: none; display: inline-block;">
+                                                        <img src=3D"hxxps:/=
+/i[.]8upload[.]com/image/25c9886f397858fd/3-frascos-18-1-1024x1024[.]png" a=
+lt=3D"ArterioFlush Bottle" width=3D"250" class=3D"product-jar-img" style=3D=
+"display: block; width: 250px; max-width: 100%; height: auto; border: none;=
+ margin: 0 auto;">
+                                                    </a>
+                                                    <div style=3D"font-fami=
+ly: Arial, sans-serif; font-size: 12px; color: #777777; margin-top: 10px; f=
+ont-weight: bold; text-transform: uppercase; letter-spacing: 1px;">
+                                                        Official ArterioFlu=
+sh\u2122 Cardiovascular Formula
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- BOTTOM CTA Button -->
+                            <tr>
+                                <td align=3D"center" style=3D"padding-botto=
+m: 45px;">
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" style=
+=3D"background-color: #FF503C; border-radius: 3px;">
+                                                    <a href=3D"#" target=3D=
+"_blank" class=3D"btn-cta" style=3D"font-family: 'Helvetica Neue', Helvetic=
+a, Arial, sans-serif; font-size: 15px; font-weight: bold; color: #ffffff; t=
+ext-decoration: none; padding: 18px 35px; display: inline-block; letter-spa=
+cing: 1px; text-transform: uppercase;">
+                                                        CLAIM ARTERIOFLUSH =
+&amp; WATCH THE VIDEO
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Footer Divider -->
+                            <tr>
+                                <td style=3D"border-top: 1px solid #eeeeee;=
+ padding-bottom: 20px;"></td>
+                            </tr>
+
+                            <!-- Footer -->
+                            <tr>
+                                <td align=3D"center" style=3D"font-family: =
+'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; color: #99=
+9999; line-height: 1.6;">
+                                    You are receiving this email because yo=
+u opted in to receive cardiovascular and
+                                    health alerts.<br>
+                                    <a href=3D"hxxps://storage[.]googleapis=
+[.]com/shtfghsrtyghsf/lis" style=3D"color: #999999; text-decoration: underl=
+ine;">Unsubscribe from future
+                                        emails</a><br><br>
+                                =EF=BF=BD ArterioFlush Research 2026. All R=
+ights Reserved.
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    </tr>
+                    </table>
+                    <![endif]-->
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

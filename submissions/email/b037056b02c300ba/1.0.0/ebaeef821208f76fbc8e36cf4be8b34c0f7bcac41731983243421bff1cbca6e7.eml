@@ -1,0 +1,159 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 136.70.213.152) smtp.mailfrom=prokoni.ru; dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=prokoni.ru;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:5559F5959A2DA8B8B06C72578E4BE8E4DD9B6DDFB14B05BC1443F3CBB84C8415;UpperCasedChecksum:9E446C643716FC7D7EA24808A35ECBB47641B1EA19741709223A4928CEC479E1;SizeAsReceived:295;Count:7
+From: Brain Dispatch <support@prokoni.ru>
+To: <redacted@redacted.com>
+Subject: Why Simple Ingredients Support Long Term Brain Health
+Message-ID: <a3fe27196abe490eb942c9c75cc0ddab@prokoni.ru>
+Date: Wed, 11 Nov 2026 17:21:09 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 11 Nov 2026 17:21:09.8533
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 742776f6-8640-4964-a81f-08df40182d9c
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ MN1PEPF000793FB:EE_|IA1P220MB325808:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ MN1PEPF000793FB.namprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/11/2026 3:49:08 PM
+X-MS-Office365-Filtering-Correlation-Id: 742776f6-8640-4964-a81f-08df40182d9c
+X-Sender-IP: 136.70.213.152
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 8
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|46080799009|32020799003|10300799038|9400799043|3069299007|2700799033|970799063|9000799056|260826003000599003|260928210016899003|60050799012|1290799033|11119299006|34130799006|1680799066|23070799003|5139299004|261105174916899003|6100799021|6022199012|1602099012|30041999003|8011999015|56899033|1380799030|1370799030|1360799030|4302099013|440099028|3412199025|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 11 Nov 2026 17:21:09.8050
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 742776f6-8640-4964-a81f-08df40182d9c
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ MN1PEPF000793FB.namprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: IA1P220MB325808
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:00.9434287
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0592.010
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9610028)(9525003)(10145025)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ GXpUce6TJmHgF/M4DZwnETUFVtj0zUUHW5MDG3XR+2RV1V4eZ4+r4vWEzaPy4TU/OSOlj8V2Na/tGCKOwtLOQ2C9GmMfod6ef+TPy8mudvHtAFDoesgiU8iXAdXcMCCWnylYZZfO9ppWxcKFrL34UpGrIM7c0+fR6204f+OUkvGCFQAuz6uxUWD8vK8iwr/E9DGKbYQruj2mjw0TKYSFMEmgQKyUit9+nYLlpIVHxkEBoKnpmjLDkkrnzYLvWhhSSY2RMKcvek7jnR/gcsGyjzF7oOgFG7UEjymHf2xWYjRWRRYxE+paG+hbs21fbAyXzVkLFvbw8jERmKNCuXC/oAGE6Gw27Rk2k14nw43+qyWPRhhO13jbuhsB2XiZt/Pegfi8QknPBqjmhXm7sHVvOMep2oJsYBAAnFm4azWbEXL9MP9E3Q0WZVkWaSVJKvR/u3TRdZxdv743mI0Kdv/Ydp5NiVYKWCgA23eMIaklWKE6P61uPhoZjpP246eK2ManE806we7mW9kFOWHzBr/3vYubB3LsBjx4T5VDbj3nL4a0CAGE3jv6U/97Rn/g0dANjnUim60v4aHt3PSpH6uyy5E7ld3vy9jW+uLZM2SgtweeqaLl1POHGaHRf7C4k/0yujBjf8iTSsRd0X5YfGF15SntjPAfRudpOKj8BXsMqNgLIXVv11VVWEn5tDvieRYUPVh9Y0FhlhBOVgSVxZJLE+rNPOlZPXdc3KIAMxmIOjl1I8XxRNox02dHjGgkl1SyUnQ+58fR8f22yxdTasqDarppLR+EJHGKz8dYkusOh/FIuXdtMRZqTr+BX9y+SP11kxN+HjKIEskDwYj0RgwPgl7WS7Tuiy/sOoMt5pNDYU8PO5Lu4ui9e40lByp3M0+c+pbl4vFtS96nSW0ND2saEVqEUll38J2VKQIsaC36GOQ/oEbSgBAYpTCeG2GRRnEHzwNl2f6plM6uFPLxzsuyPLa3DDCQmyt6keQDv0MC0DcsUw+7NTlANRlIMgjKq8eProTO1xYpa0CgrK+82vKbM/tyjgVeE2dd6/HD/o0AMRORq/IBJ8nox+kW/erkQtPF1JVzKJIYc3inKg4/mP6X88BP6k01eFg7rSSHXxs7eUp+r13GQBUOtbVKZa20Nq71is8NegCn+7txMBJ8HeXvuTCWHHgUFT6pf/oVNmewKsOJxkr9d4m3smPgzNGlio7T4QNNjieJwYZyA0KIG0fySh9JhVMqMssJc/EkUvM+Ku+vNvMCADh1W3DRB6ixU/oQjZi7p5rfF7UJZISEX6W5KJ+LnQP1Em9qGZ/h3Ujy9gj3a3IT0OXuFwXER/MxKqR3XwbnMVTs9yv8YNLi4ZjfdNcYw6S7pRBnnF8GiJlwAyBUyg5KdAkLj2FI2j23KFWKn7NgBBUqFnR/2DscN24+31MGxj6NiiGLneg7X/4NMOmOTEkKtYhVwSizQB2Kux3PjX/Vt/xY25E+nivofsmSNSfKlCORcH682VtwSIsqSmk3Z3rzf2iWr+xtYojdoB/ZnwMiv/gN99eBIxDgZFy+eAndzDfB2gmkAHr7zo0Fr+rpZNEFONXNQjHKJGDt9luwszthCk8ahXQ+YymIElb4xmXd3mgz0pE/hZHQuqkdqmiSXSimkWekUVr8pfh5FJL4v7P9QiI61fU7b+N9s0Q1UXxuDpiY5mZ6W9V/xUQPAc53YP9s8Ma0/FaCcBKNH7ZY0pk4HI+ftQuEfI2tncEP2om6ZLBIFVQjc76hsRFHCa2bipo6Tfao0Tv0db8sM2+Xx1rMDwFONNHtMp4/VdClmFYX/X2iAPvWBTb8ZE5ypea47Qfum7VivddgGS41oEEqSQfLsviUrzj27sFSY2/z+TeSpQ+zvEFyU+ppSlRH++ZBazgmqHzyt0JUK+OB/Ch50Fi6hAxumxQLNK1LIwN0Gr0Kk0kC6C6V7vddBcE1KTisbrrqXpbrTa6A/qsRQ21mE5+I4bU2Kd8pammg0wMDkxE+y9gp+uUihmNw5secV3yw+yzAbFi32eFQpUb5aMrBx6M9w5XyXgAdl/jpJOVIDfZnEHNxgusVVss+74MjcivG9b8Ax5ekYFYUDc9uCZVaxVUJ+r3JgIcRTJygxHJ76Ccv51TfRDc49kA7JMIjQZh4sPakvf4K6fw1guDiD00XOF7MpQnhY2GuVUpdCC+JWvReFRd63X9MghQUCdiqrIhsA9HLIvBJOY3IRhBbQ3sYGXfZa1WGouJimdRUgYLlM15wAoNbffEvL7PFEw7xrrp9GsrfK8t8jR+CBmBoqj5cPPzawP9MsE/vH4Oi/aoR5xwo8eC07hbxmvq+QROuksNZBlqyNoVKJeJN4pm6Yvz+yGamwYJNhiY/DnK4b4iSjD8rt88+trZe+IsaRQUHBKYBsj9CP86wIHp7vMlHhUADVlq3BMOzEEEYhZ71/C2g3jDfyd3ecDGryzNumgtGzTsn60wTO9XOQ0H5syGzIAamAK8d7pFk2xZgAvxFnyOyrm+bM29f/SSOhQbLBO+DqxQmN61kzNtcvaVZJsg5sOman/n/tRGWQs4vtTRh8oUQ5s4bhj/D7TvDcqOfMqMpKXX+9flBsmYUx2CTMQ/e6Ci0YKXfadJoW4+ngdurAUCPmc5G2VgEgZRqWaWSOmqN8+9YFa4XWqQntOjpOt8XQcmF6w3h8JZ9cq3RXMms7c3vhesUEQlkb4cDpgTWjOo7AW8l+HgLJvP8ahOnPGd9ug3LDLU+G1L50Uswfq4Mgau7nQ5TYGRtPHSK3zb0yCdbjZxRbHc+sDoLZa5X11gsQi1Dw636ZixwQxdQhoT8Lm8Xqkj/okBJFwP+CNaXbZljyis0M0Qfdglg5HuK07iAWUFMVQ3+GM9DEmT849KLEyY2n0B562rBl/qvrxlQa8omM7K25okpTfz53juO/N5uCGllWuIcb+687DWvYlvkk2kK+Z2gvzHou3s/CJmfhXoKDmJ+qjkjTEOwo/UbD8b+CewPJf7m+3KcbNZhKfx+Re3wkQ==
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Brain Wellness Routine</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        h3 {
+            color: #1a202c;
+            font-size: 24px;
+            margin-top: 0;
+            line-height: 1.3;
+        }
+        p {
+            margin: 0 0 20px 0;
+            color: #4a5568;
+        }
+        .image-wrapper {
+            text-align: center;
+            margin: 25px 0;
+        }
+        .image-wrapper img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+        .cta-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #2b6cb0;
+            color: #ffffff !important;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 2px 4px rgba(43, 108, 176, 0.2);
+            transition: background-color 0.2s;
+        }
+        .cta-button:hover {
+            background-color: #2c5282;
+        }
+        .footer {
+            margin-top: 30px;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 20px;
+            font-size: 12px;
+            color: #a0aec0;
+            text-align: center;
+        }
+        .footer a {
+            color: #a0aec0;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <h3>She Thought Forgetting Names Was Just Part of Getting Older...</h3>
+        
+        <p>Every morning, Margaret found herself searching for her glasses, forgetting appointments, and struggling to remember the names of neighbors she'd known for years.</p>
+
+        <div class="image-wrapper">
+            <a href="hxxps://storage[.]googleapis[.]com/sjkkkkkkkkkkkkkguilkj/li">
+                <img src="hxxps://www[.]ni03hfph[.]com/686/offers/22221/c/64132/assets/worriedlady[.]png" alt="Worried lady looking thoughtful">
+            </a>
+        </div>
+
+        <p>Recently, she discovered a morning routine that included simple kitchen ingredients such as honey and cinnamon to support her memory.</p>
+
+        <p>A few weeks later, she felt more confident in her daily routine. She wasn't looking for a miracle\u2014just practical ways to care for her health one day at a time.</p>
+
+        <p>If you're interested in natural approaches to supporting healthy memory and cognitive wellness, discover the routine that inspired Margaret to make small, positive changes.</p>
+
+        <div class="cta-container">
+            <a href="hxxps://storage[.]googleapis[.]com/sjkkkkkkkkkkkkkguilkj/li" class="cta-button">Learn the Daily Brain Wellness Routine \u2192</a>
+        </div>
+
+        <div class="footer">
+            <p><a href="hxxps://storage[.]googleapis[.]com/sjkkkunsbkkguilkj/li">Unsubscribe</a></p>
+        </div>
+    </div>
+</body>
+</html>

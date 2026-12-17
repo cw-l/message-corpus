@@ -1,0 +1,185 @@
+ARC-Seal: i=2; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=pass;
+ b=CVyDYTpgUrwNQyALB9R85qdQ+erV1dD56APCbcIEgRW5J4JCez1ShOrlTdYOIPDtgV/KYIqH6vi+gW/F1C28dnNO5alro2uROIuuxOfqudTug3I1sDBLDTgXVYcBS277W3suP6pv+l6C7ZLI8pc+UGcPbE1nsmMwYGunbkJnu+qEgwoeLwdgzMmM+uYLO04KHZGSS8TIiXKXVBgNe8seajX/Zz+eMOMPNK8qc9KEnliV1aOsrfk0ufAP/JEmyKqtm0ZvJSgh6+IkC1R3JIQV5OsqWsbezsCZrcRyKhMuG5MLOv6kRpSTHA7OGkt2uoRMU+R2uQe5PwYBirquGSStgw==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=Pgmcgu6JIkmtmsyqMvRvCeu107nv7/4mHANCv6gw8RM=;
+ b=BgaFiGw/p54qy2/hUl7sw4zd7uU5nncuaV7uOkGwuVzmkdO9wrtbvGnvSK1EapNOvEV65U9Iub82TETG7TA/+7p3FDcf+yRxnPJS8gWQz76OmxXMGUm3VoGIaYdwLVRAqovYMVxytbdChNTvrVD47/C5APv9tnb0pcMZrkGrWiV9/xz+WQXVko6m5OLvKFN2QyBH2kEU5TTPncfNIape7Lat9GjDt8EQU5vCFkFfHxRNyQ+1aosoNbXPMTd61/zl5CZpG6Dm/cRp71WJGvXqXoTMzdylFJiP04ptJ9nYV3jfk+/FdLNuXMTfQg8TZXL1AzOso4FFWml20qZN3cbVUA==
+ARC-Authentication-Results: i=2; mx.microsoft.com 1; spf=pass (sender ip is
+ 74.125.230.201) smtp.rcpttodomain=hotmail.sg smtp.mailfrom=edu.jakarta.go.id;
+ dmarc=pass (p=quarantine sp=quarantine pct=0) action=none
+ header.from=edu.jakarta.go.id; dkim=pass (signature was verified)
+ header.d=edu-jakarta-go-id.20260707.gappssmtp.com; arc=pass (0 oda=0 ltdi=1)
+Authentication-Results: mx.microsoft.com 1; spf=pass (sender IP is
+ 74.125.230.201) smtp.mailfrom=edu.jakarta.go.id; dkim=pass (signature was
+ verified) header.d=edu-jakarta-go-id.20260707.gappssmtp.com;dmarc=pass
+ action=none header.from=edu.jakarta.go.id;compauth=pass reason=100
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:1BE25E092F6D9220C4619B37A35CC444EF0796D90455F16F42525563CF470492;UpperCasedChecksum:F02E98CCA11FF8BAEC00DF6177575DBD8EDF4782AA63756A7E7E98AFD11734F4;SizeAsReceived:4485;Count:20
+ARC-Seal: i=1; a=rsa-sha256; t=1795736221; cv=none;
+        d=google.com; s=arc-20260327;
+        b=j9WYO17MMbH86MByPwYU0qQ74EAJngdx5rw+5bU8t//k+lqMhNgiEif6Ksi60r5cAk
+         prkPTfQk3CEcgkDHrpGlXiOE5F7Tpsk6G3+aGUKR8i3enutabRWWePOPgGET8+xmV1CT
+         rHWJkKfXj6WSSUcqsIIOM3pAud8ozJgS2fw1cYrXiVVeIWYnBQOAxp7XIrgy4Yoj5L0C
+         UEd+sAEnFiwMuOs2c7+UpQvJZjWlQlhUHc0NVY2PdDlDrUr1yeTU0PpbFqXyzf62gS/L
+         RHV7ncg/SI8MNFpY1XmyyuzcChFV7yrTaEgzxuxRKgedKDIpwXWZsVHYIbIaPHfePGWD
+         neSQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:reply-to:mime-version
+         :dkim-signature;
+        bh=Pgmcgu6JIkmtmsyqMvRvCeu107nv7/4mHANCv6gw8RM=;
+        fh=tplcVpTp84nAAXYYKk83mXHR/RTfg6Awq9NJf8mVpA4=;
+        b=JuVlyO0GqAWSLe0nEcZiT6PsaZz2+BIR9xNJTyilrPeMNQ5FG+Q0nBPTF2j4dIJG9H
+         Ewrvx6GGgiq3wBPQ+5TjfEl6UbHVNgHYqcVB4SHrmJ2SeMWgEdcB7NoyQ7kqe0ULrITN
+         gYWDz6mTt7rroZnAAeh3fUOsQPr06bLc62545i7tk8vcdmbUcKJjVsHWBvcn2UdV2tUl
+         pa6ZFJtVSWe4cg0tRVnXbDvTRAoHfHeophSdcqC5F+mYMjbjMVUfPJLvZopOYE5YuFlc
+         0N3jSDeB34Dp1BEiUjSA4VxpKuEkizukceyKJxbWmqsWCcm7wiGu7pnvrEFqkF85xilm
+         X76g==;
+        darn=hotmail.sg
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=edu-jakarta-go-id.20260707.gappssmtp.com; s=20260707; t=1795736221;
+ x=1796341021; darn=hotmail.sg;
+        h=content-type:to:subject:message-id:date:from:reply-to:mime-version
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=Pgmcgu6JIkmtmsyqMvRvCeu107nv7/4mHANCv6gw8RM=;
+        b=YqYG3YD1381YcEIqgShT9HDrhUNg7CJ9i2h2rXsLEwHJmFmaTyByphZt93VFBygeL8
+         I26Sc5o9JvIu6qtLp+tym4iT3DzYpp2hJq4U78j7hEpapOpo+/99clQqs0uhz5y6Z7CA
+         h1GTEudowDcfG5NfWrTXApQTY7gtfacGFCpespgxHIC/US9oy9N0xmKIEcWQqgSjMLYQ
+         scMfqsVCXubB9500DlSLCWDc9WNkSOsT3UIe6UoJVVvZaeMrWI4Tvl1GKGtcV+dz9mQK
+         T1Ql9ZwOcGhny2Ne6eDjWvv1TifU0n9MZQZpH66h6a5MpEWr3nXMVoXf2jhp+dwf6fjP
+         Wdww==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1795736221; x=1796341021;
+        h=content-type:to:subject:message-id:date:from:reply-to:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=Pgmcgu6JIkmtmsyqMvRvCeu107nv7/4mHANCv6gw8RM=;
+        b=l1BIztWv3kFfRqkd2i3BDEtCchH5KVN0XBrS/bcV4LQqttCF2A7TQAMz81DrOo6sKM
+         m3N03FaJUD2ONbWvqEit/Jt6QVGESz7mysRRAqj5YYSZFgMWhgFKPjjCPyGq7pbtcsX1
+         x/Kiavbiy2MVy8/Bh3HNcXJkoVK4zIItSQeJVEAqxLGmPNuCCp3WemA70T2kkZ1fFuwk
+         7gUgWHgR483b19bnmV+9qIOeOnu8A3odQvckusxJJbcOGpT9vH+crjpZijRgPPH7zZrL
+         fCArTGgIBIlxpfRvWO2iCJFFRDyEIz5RTCVWnDGSNkdde9DbMwM+zXxpe+ARaB+oSeQN
+         Y1uA==
+X-Forwarded-Encrypted: i=1;
+ AL+hErEZUpPNYwySK5/wdbjCI282rIcKSEZF/5BmpFunK6mmCGmkFJbqP6712VN2sFjVRXQEIUWnJlaIHw2ZIR0=@hotmail.sg
+X-Gm-Message-State: APuU4Z8nme2nqBcBfNiD0Ry30Sz39rGOxm1xcFEusWR2+kFWcucEubE1
+	xPQUHANEoUAERYvBRemFmep6GPFCWxmlQkRm1HhON7h+dM4dLmumexGfeKbhEtafnyfWzS9cv8G
+	sSmAjmFhaaLXkoVyAni2B9ph+8OFgfpf8eqdGeaMdmQ==
+X-Gm-Gg: AZFdTZfupA6EL0D8qrpq36BbBGQ4+ozWk6lgeQwahHi1M1DrM3qNLCBtKtSe3pCsYf3
+	wDoGB6Q061Wk1Gx3BnNUWe/JD8pSbwjj2z+cwHEx8d1vO/fTF0fUZ5oJ64vkWTH0AdbHRnYXt5n
+	F8rJb8BNosSZVSPtk/s1sjCKYb0OpFIEY7lq1OYHId2viJIdnI7wvDG/i18/NQcUNNpmHAer88l
+	vfFyMHl0wgwm+dAXl6OzblExhjHaUqfHnNjkI5UcFnSlFxb+GaMMYMCWb9aikKKsIf3200iOcil
+	iEUwIkmdvN/Qncvd8xym483YWPKr4/HKJ2orVm5+HEIdmKWgOgoIfcqUx4ZQYGnO3RX68eCDyfE
+	STNBo1lU7UBcyr5UbuC+c8kGUTwEj+DfgNAOKDCluNSjKUa1UtCU6qXPqSdG3OFKTiOxSAUo=
+Reply-To: dir.michaeldonald0@gmail.com
+From: MICHAEL DONALD <pd-0043211906@edu.jakarta.go.id>
+Date: Fri, 27 Nov 2026 00:36:49 +0100
+X-Gm-Features: Aa3M54qD_AueQM1m_SLNPEZa_p0wM4Lj8BIzZf_VfHMy3BSHhqrXEeY1hefCsMo
+Message-ID: 
+ <CA+RuPyS-2vhjGv94=kWfhb7PTZVxnqS_L0Md7b8=i07-mZzRXg@mail.gmail.com>
+Subject: CONTACT TO CLAIM YOUR FUNDS!!
+To: undisclosed-recipients:;
+Content-Type: multipart/alternative; boundary="0000000000009158800661366bb6"
+BCC: <redacted@redacted.com>
+X-IncomingHeaderCount: 20
+X-MS-Exchange-Organization-ExpirationStartTime: 26 Nov 2026 23:37:02.1693
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 7b2fc221-3ef0-474e-3977-08df4c162c09
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ MWH0EPF000DD30C:EE_|BL1P220MB0851:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ MWH0EPF000DD30C.namprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 11/26/2026 10:41:22 PM
+X-MS-Office365-Filtering-Correlation-Id: 7b2fc221-3ef0-474e-3977-08df4c162c09
+X-Sender-IP: 74.125.230.201
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: PASS
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|28130799009|9020799019|29090799004|6019299003|60050799012|261105174916899003|36030799006|46080799009|58200799025|260826003000599003|32020799003|2700799033|34130799006|47200799027|970799063|260806200200599009|260928210016899003|3069299007|30041999003|1370799030|1360799030|1380799030|3412199025|440099028|26104999009;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 26 Nov 2026 23:37:02.1296
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 7b2fc221-3ef0-474e-3977-08df4c162c09
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ MWH0EPF000DD30C.namprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: BL1P220MB0851
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.8626323
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0662.001
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;auth:1;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9610028)(9560006)(10180024)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+--0000000000009158800661366bb6
+Content-Type: text/plain; charset="UTF-8"
+
+GREETINGS DEAR!!
+
+CONTACT TO CLAIM YOUR FUNDS!!
+
+My name is Michael Donald from Citibank USA . our bank was authorised to
+send the sum of $30,000,000.00 (Thirty Million United States Dollars) as
+lottery winning funds deposited by the United nations. Your email was among
+10 other lucky emails chosen to receive this year's prize money after it
+was selected randomly by an online lottery machine.
+
+The Funds will be deposited to your bank account as directed by the
+International Monetary Funds Organisation, Kindly respond back with
+your bank details of where the funds will be transferred to. Below are
+the details needed from you right now for the transfer to take place:
+
+
+Full name:
+Phone number:
+WhatsApp number:
+Bank name:
+account number:
+Home address:
+Routing number:
+
+Regards
+Michael Donald
+Citibank Group Director
+Phone number: +1 415 870 1024
+Email : (dir.michaeldonald0@gmail.com)
+
+--0000000000009158800661366bb6
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><d=
+iv dir=3D"ltr">GREETINGS DEAR!!<br><br>CONTACT TO CLAIM YOUR FUNDS!!<br><br=
+>My name is Michael Donald from Citibank USA . our bank was authorised to s=
+end the sum of $30,000,000.00 (Thirty Million United States Dollars) as lot=
+tery winning funds deposited by the United nations. Your email was among 10=
+ other lucky emails chosen to receive this year's prize money after it was =
+selected randomly by an online lottery machine.<br><br>The Funds will be de=
+posited to your bank account as directed by the<br>International Monetary F=
+unds Organisation, Kindly respond back with<br>your bank details of where t=
+he funds will be transferred to. Below are<br>the details needed from you r=
+ight now for the transfer to take place:<br><br><br>Full name:<br>Phone num=
+ber:<br>WhatsApp number:<br>Bank name:<br>account number:<br>Home address:<=
+br>Routing number:<br><br>Regards<br>Michael Donald<br>Citibank Group Direc=
+tor<br>Phone number: +1 415 870 1024<br>Email : (<a href=3D"mailto:dir.mich=
+aeldonald0@gmail.com">dir.michaeldonald0@gmail.com</a>)</div>
+
+--0000000000009158800661366bb6--
