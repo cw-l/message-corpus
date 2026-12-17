@@ -1,0 +1,354 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 34.122.29.110) smtp.mailfrom=riegosdelistmo.com; dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=riegosdelistmo.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:331670FFFE27F13A0533F15CBCF25FCC3DD2DCF3D8772E9C9A1FBD2C57697292;UpperCasedChecksum:E24D817B8FCCA4F4B4E34B746BC5B75FA6C5F124E3C6A623BD16268194ECA117;SizeAsReceived:883;Count:21
+From: Glucose Health Investigation <support@riegosdelistmo.com>
+To: <redacted@redacted.com>
+Subject: The Cinnamon Protocol: Viral Claims Versus Medical Evidence
+Date: Sun, 13 Dec 2026 15:07:10 +0000
+Message-ID: <d213ec8cd6414230ae27da8cb1fbab52@riegosdelistmo.com>
+Reply-To: support@riegosdelistmo.com
+Content-Type: text/html; charset="utf-8"
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <https://riegosdelistmo.com/unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: 84386845f057:riegosdelistmo.com:bulk
+X-Report-Abuse: Please report abuse to abuse@riegosdelistmo.com
+X-Report-Abuse-To: abuse@riegosdelistmo.com
+X-Auto-Response-Suppress: OOF, AutoReply
+X-Entity-Ref-ID: a6afc4b62ce448ec
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 21
+X-MS-Exchange-Organization-ExpirationStartTime: 13 Dec 2026 15:07:11.6127
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 90db1e5c-23bf-4154-7af6-08df592ac3aa
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ CPH1EPF00000527:EE_|EA2P220MB1043:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ CPH1EPF00000527.eurprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/13/2026 2:43:28 PM
+X-MS-Office365-Filtering-Correlation-Id: 90db1e5c-23bf-4154-7af6-08df592ac3aa
+X-Sender-IP: 34.122.29.110
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|5139299004|10300799038|5099299006|9400799043|11119299006|46080799009|3025599003|60050799012|32020799003|1290799033|41010799009|260928210016899003|970799063|6100799021|2700799033|9000799056|1680799066|260826003000599003|3410799016|260925184616899003|261105174916899003|34130799006|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 13 Dec 2026 15:07:11.2349
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 90db1e5c-23bf-4154-7af6-08df592ac3aa
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ CPH1EPF00000527.eurprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: EA2P220MB1043
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:05.7893302
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0709.002
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html xmlns=3D"hxxp://www[.]w3[.]org/1999/xhtml" lang=3D"en"=
+><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>Special Report: Glycoharmony</title>
+    <style type=3D"text/css">
+        /* Mobile Optimization */
+        @media only screen and (max-width: 620px) {
+            .main-table {
+                width: 100% !important;
+            }
+
+            .mobile-headline {
+                font-size: 24px !important;
+                line-height: 1.3 !important;
+            }
+
+            .mobile-body {
+                font-size: 16px !important;
+                line-height: 1.6 !important;
+            }
+
+            .btn-cta {
+                width: 100% !important;
+                padding: 16px 15px !important;
+                box-sizing: border-box !important;
+                text-align: center !important;
+            }
+
+            .responsive-img {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .product-jar-img {
+                width: 220px !important;
+                max-width: 100% !important;
+                height: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #FFFFFF; -webkit-fo=
+nt-smoothing: antialiased;">
+
+    <!-- Outer Table -->
+    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+style=3D"background-color: #FFFFFF;">
+        <tbody>
+            <tr>
+                <td align=3D"center" style=3D"padding: 40px 15px;">
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    <table align=3D"center" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0" width=3D"600">
+                    <tr>
+                    <td align=3D"center" valign=3D"top" width=3D"600">
+                    <![endif]-->
+
+                    <!-- Main Container Table -->
+                    <table class=3D"main-table" border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%" style=3D"max-width: 600px; background-=
+color: #FFFFFF;">
+                        <tbody>
+
+                            <!-- Top Header (Red HEALTH Text Logo) -->
+                            <tr>
+                                <td style=3D"padding-bottom: 15px;">
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"left">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/hfjkwhbfonsinv/L[.]html" target=3D"_blank" style=3D"=
+text-decoration: none;">
+                                                        <span style=3D"font=
+-family: Arial, Helvetica, sans-serif; font-size: 26px; font-weight: 900; c=
+olor: #FF0000; letter-spacing: 0.5px; text-transform: uppercase;">
+                                                            HEALTH
+                                                        </span>
+                                                    </a>
+                                                </td>
+                                                <td align=3D"right">
+                                                    <span style=3D"font-fam=
+ily: Arial, sans-serif; font-size: 11px; font-weight: bold; color: #777777;=
+ text-transform: uppercase; letter-spacing: 1px;">
+                                                        INVESTIGATIVE REPOR=
+T
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Headline -->
+                            <tr>
+                                <td style=3D"padding-bottom: 25px;">
+                                    <h1 class=3D"mobile-headline" style=3D"=
+font-family: Georgia, 'Times New Roman', serif; font-size: 30px; font-weigh=
+t: normal; color: #111111; margin: 0; line-height: 1.3;">
+                                        High A1C? 60 Minutes Exposes the 2-=
+Inch &quot;Insulin Vampire&quot; Parasite Causing Type
+                                        2 Diabetes \u2014 And the Honey Rit=
+ual That Eradicates It
+                                    </h1>
+                                </td>
+                            </tr>
+
+                            <!-- Body Content -->
+                            <tr>
+                                <td class=3D"mobile-body" style=3D"font-fam=
+ily: Georgia, 'Times New Roman', serif; font-size: 17px; color: #333333; li=
+ne-height: 1.7;">
+
+                                    <p style=3D"margin: 0 0 20px 0;">
+                                        If your A1C numbers keep climbing d=
+espite strict diets, medications, or insulin,
+                                        you need to read this urgent alert =
+immediately.
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 25px 0;">
+                                        In a groundbreaking investigative s=
+egment on 60 Minutes, medical whistleblowers
+                                        exposed the true hidden cause of Ty=
+pe 2 diabetes: a
+                                        <strong>1 to 2-inch parasitic infec=
+tion</strong> living inside the pancreas.
+                                        This parasite latches onto your bet=
+a cells like a vampire, devouring your
+                                        natural insulin before your body ca=
+n ever use it \u2014 triggering uncontrollable
+                                        hunger, nerve pain in your feet, an=
+d dangerous glucose spikes.
+                                    </p>
+
+                                    <!-- HERO IMAGE (Main Hook / Video Prev=
+iew) -->
+                                    <div style=3D"margin-bottom: 25px; text=
+-align: center; position: relative;">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/hfjkwhbfonsinv/L[.]html" target=3D"_blank" style=3D"text-decorat=
+ion: none; display: block;">
+                                            <img src=3D"hxxps://i[.]8upload=
+[.]com/image/3fbdb31e994a0841/scr-20260911-mcmb[.]png" alt=3D"Watch 60 Minu=
+tes Diabetes Investigation" width=3D"100%" class=3D"responsive-img" style=
+=3D"display: block; max-width: 100%; border: 0px solid #e0e0e0;">
+
+                                            <!-- Play Button Overlay -->
+                                            <div style=3D"position: absolut=
+e; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; heig=
+ht: 70px; background-color: rgba(255, 80, 60, 0.85); border-radius: 50%; bo=
+rder: 3px solid #ffffff; box-shadow: 0 2px 10px rgba(0,0,0,0.5);">
+                                                <div style=3D"width: 0; hei=
+ght: 0; border-left: 20px solid #ffffff; border-top: 12px solid transparent=
+; border-bottom: 12px solid transparent; margin: 23px 0 0 28px;">
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+
+                                    <!-- AS SEEN ON Section -->
+                                    <div style=3D"text-align: center; margi=
+n-bottom: 30px; border-bottom: 1px solid #eeeeee; padding-bottom: 25px;">
+                                        <div style=3D"color: #888888; font-=
+size: 13px; font-weight: bold; letter-spacing: 2px; text-transform: upperca=
+se; margin-bottom: 10px;">
+                                            AS SEEN ON 60 MINUTES &amp; NAT=
+IONAL INVESTIGATIONS
+                                        </div>
+                                       =20
+                                    </div>
+
+                                    <p style=3D"margin: 0 0 20px 0;">
+                                        &quot;In just 15 days, my blood sug=
+ar dropped from 200 down to 110,&quot; confessed one
+                                        viewer. &quot;My doctor looked at m=
+y lab results and asked what on earth I did. In 3
+                                        months I was completely free from M=
+etformin and insulin shots.&quot;
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 25px 0;">
+                                        Japanese researchers discovered thi=
+s parasite's fatal vulnerability: an ancient
+                                        <strong>Sidr honey and cinnamon rit=
+ual</strong> that starves the infection and
+                                        flushes it out of the pancreas in a=
+s little as 10 days.
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 20px 0;">
+                                        Best of all? It requires zero dange=
+rous prescription drugs, zero Ozempic
+                                        injections, and zero side effects. =
+You simply pair this daily pantry ritual with
+                                        <strong>Glycoharmony</strong> to re=
+store optimal pancreatic health and permanently
+                                        stabilize your A1C.
+                                    </p>
+
+                                    <p style=3D"margin: 0 0 30px 0;">
+                                        Watch the unedited investigative re=
+port below before Big Pharma succeeds in
+                                        forcing it offline. This short vide=
+o reveals the exact step-by-step recipe.
+                                    </p>
+
+                                </td>
+                            </tr>
+
+                         =20
+
+                            <!-- BOTTOM CTA Button -->
+                            <tr>
+                                <td align=3D"center" style=3D"padding-botto=
+m: 45px;">
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center" style=
+=3D"background-color: #FF503C; border-radius: 3px;">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/hfjkwhbfonsinv/L[.]html" target=3D"_blank" class=3D"=
+btn-cta" style=3D"font-family: 'Helvetica Neue', Helvetica, Arial, sans-ser=
+if; font-size: 15px; font-weight: bold; color: #ffffff; text-decoration: no=
+ne; padding: 18px 35px; display: inline-block; letter-spacing: 1px; text-tr=
+ansform: uppercase;">
+                                                        CLAIM Glycoharmony =
+&amp; WATCH THE VIDEO
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                            <!-- Footer Divider -->
+                            <tr>
+                                <td style=3D"border-top: 1px solid #eeeeee;=
+ padding-bottom: 20px;"></td>
+                            </tr>
+
+                            <!-- Footer -->
+                            <tr>
+                                <td align=3D"center" style=3D"font-family: =
+'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; color: #99=
+9999; line-height: 1.6;">
+                                    You are receiving this email because yo=
+u opted in to receive investigative health
+                                    alerts.<br>
+                                    <a href=3D"hxxps://storage[.]googleapis=
+[.]com/hfjkwhbfonsinsub/L[.]html" style=3D"color: #999999; text-decoration:=
+ underline;">Unsubscribe from future
+                                        emails</a><br><br>
+                                =EF=BF=BD Glycoharmony Research 2026. All R=
+ights Reserved.
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    </tr>
+                    </table>
+                    <![endif]-->
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

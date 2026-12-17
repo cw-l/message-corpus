@@ -1,0 +1,207 @@
+Authentication-Results: mx.microsoft.com 1; spf=pass (sender IP is
+ 163.43.176.158) smtp.mailfrom=kaisei-co.jp; dkim=none (message not signed)
+ header.d=none;dmarc=permerror action=none
+ header.from=kaisei-co.jp;compauth=pass reason=111
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:BB11D7A22BFD51B02703F6CD6E70DE0B644CB2DB7F773F051882011DDC8603FA;UpperCasedChecksum:E9B87EA3634412A7E07DFD4CD3971D72AA81552801B434F2E3FF4733A6FAC624;SizeAsReceived:596;Count:10
+X-COMMS-C: N
+X-Attach-Flag: N
+Date: Sun, 13 Dec 2026 00:04:07 +0000
+Subject: SimplyGo: Your SimplyGo Points Are Expiring on 14/12/2026 -
+ [REF:646092]
+From: INFO <info@kaisei-co.jp>
+Message-ID: <392016E5-0CEF-EBFD-AF90-8B860467F811@kaisei-co.jp>
+To: <hr@busybees.com.sg>
+Content-Type: multipart/alternative;
+	boundary="Apple-Mail-ABA11FFD-37F2-5FED-5F9B-FDAA04D65B04"
+X-IncomingHeaderCount: 10
+X-MS-Exchange-Organization-ExpirationStartTime: 13 Dec 2026 06:23:32.5497
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ e15c5cb7-d1cc-4877-ee80-08df58e19c71
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ CPH1EPF0000052A:EE_|JH0PR04MB7249:EE_|SA3P220MB438238:EE_|LV8P220MB1356:EE_
+X-MS-Office365-Filtering-Correlation-Id: e15c5cb7-d1cc-4877-ee80-08df58e19c71
+X-Sender-IP: 163.43.176.158
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: PASS
+X-MS-Exchange-Organization-SCL: 8
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|32020799003|261105174916899003|3600799018|2700799033|60050799012|34130799006|260928210016899003|84100799006|970799063|42300799018|69000799021|46080799009|22090799003|21090799003|58200799025|9400799043|51300799024|87000799021|13020799009|9800799015|3069299007|6022199012|30041999003|5090599003|1360799030|4601999015|56899033|16101999018;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 13 Dec 2026 06:23:32.0426
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ e15c5cb7-d1cc-4877-ee80-08df58e19c71
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ CPH1EPF0000052A.eurprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: JH0PR04MB7249
+X-MS-Exchange-Organization-AuthSource: 
+ CPH1EPF0000052A.eurprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/13/2026 6:18:53 AM
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:07.5270242
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0709.002
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;auth:1;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10115022)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+--Apple-Mail-ABA11FFD-37F2-5FED-5F9B-FDAA04D65B04
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Your 5,000 points will expire on 12/13/2026. Convert them to an eVoucher or=
+ cash now.
+
+
+SimplyGoNotification
+
+Dear Customer,
+This is a friendly reminder that your5,000 pointswill expire on14-12-2026.
+You can convert your points to an eVoucher or cash instantly!
+Redeem your points:
+hxxps://is[.]gd/BjPzOn
+Hey, thanks for being an amazing customer!
+You can claim an eVoucher or cash with Rewards points directly to your acco=
+unt.
+Happy Traveling!
+Thank you.
+Regards,
+Transit Link Pte Ltd
+=C2=A9 2026 Transit Link Pte Ltd. All Rights Reserved.
+
+--Apple-Mail-ABA11FFD-37F2-5FED-5F9B-FDAA04D65B04
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html lang=3D"en"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+  <title>SimplyGo</title>
+</head>
+<body style=3D"margin:0; padding:0; background:#f4f4f4; font-family: Arial,=
+ Helvetica, sans-serif; -webkit-font-smoothing:antialiased;">
+
+  <!-- Preheader -->
+  <div style=3D"display:none; max-height:0; overflow:hidden; opacity:0; mso=
+-hide:all;">
+    Your 5,000 points will expire on 12/13/2026. Convert them to an eVouche=
+r or cash now.
+  </div>
+
+  <table role=3D"presentation" align=3D"center" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"background:#f4f4f4; padding:24px 12px;">
+    <tr>
+      <td align=3D"center">
+
+        <!-- Card principale -->
+        <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" wi=
+dth=3D"600" style=3D"max-width:600px; width:100%; background:#ffffff; borde=
+r:1px solid #cc3333; border-radius:12px; overflow:hidden;">
+
+          <!-- Header con brand testuale -->
+          <tr>
+            <td style=3D"padding:24px 24px; border-bottom:4px solid #cc3333=
+;">
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%">
+                <tr>
+                  <td align=3D"left" valign=3D"middle">
+                    <span style=3D"font-size:22px; font-weight:700; letter-=
+spacing:-0.3px; color:#cc3333;">SimplyGo</span>
+                  </td>
+                  <td align=3D"right" valign=3D"middle">
+                    <span style=3D"font-size:12px; font-weight:600; letter-=
+spacing:1px; text-transform:uppercase; color:#999999;">Notification</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Contenuto -->
+          <tr>
+            <td style=3D"padding:32px 24px; font-family: Arial, Helvetica, =
+sans-serif; font-size:15px; line-height:24px; color:#333333;">
+
+              <p style=3D"margin:0 0 16px;">Dear Customer,</p>
+
+              <p style=3D"margin:0 0 16px;">
+                This is a friendly reminder that your <strong>5,000 points<=
+/strong> will expire on
+                <strong style=3D"color:#ae213b;">14-12-2026</strong>.
+              </p>
+
+              <p style=3D"margin:0 0 24px;">
+                You can convert your points to an eVoucher or cash instantl=
+y!
+              </p>
+
+              <!-- Box CTA -->
+              <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D=
+"0" width=3D"100%" style=3D"background:#fdf2f3; border-left:4px solid #cc33=
+33; border-radius:8px; margin:0 0 24px;">
+                <tr>
+                  <td style=3D"padding:18px 20px; font-family: Arial, Helve=
+tica, sans-serif; font-size:15px; line-height:22px; color:#333333;">
+                    <strong>Redeem your points:</strong><br>
+                    <a href=3D"hxxps://is[.]gd/BjPzOn" style=3D"color:#ae21=
+3b; font-weight:bold; text-decoration:underline;">Convert now</a>
+                  </td>
+                </tr>
+              </table>
+
+              <p style=3D"margin:0 0 16px;">Hey, thanks for being an amazin=
+g customer!</p>
+
+              <p style=3D"margin:0 0 16px;">
+                You can claim an eVoucher or cash with Rewards points direc=
+tly to your account.
+              </p>
+
+              <p style=3D"margin:0 0 24px;">Happy Traveling!</p>
+
+              <p style=3D"margin:0 0 4px;">Thank you.</p>
+              <p style=3D"margin:0 0 4px;">Regards,</p>
+              <p style=3D"margin:0; font-weight:bold; color:#111827;">Trans=
+it Link Pte Ltd</p>
+
+            </td>
+          </tr>
+
+          <!-- Footer legale rosso -->
+          <tr>
+            <td style=3D"background:#cc3333; padding:14px 20px; font-family=
+: Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#ff=
+ffff; text-align:center;">
+              =C2=A9 2026 Transit Link Pte Ltd. All Rights Reserved.
+            </td>
+          </tr>
+
+        </table>
+        <!-- /Card principale -->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
+
+--Apple-Mail-ABA11FFD-37F2-5FED-5F9B-FDAA04D65B04--

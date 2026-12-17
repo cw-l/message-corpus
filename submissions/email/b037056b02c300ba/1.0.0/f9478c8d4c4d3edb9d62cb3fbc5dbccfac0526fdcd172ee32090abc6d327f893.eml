@@ -1,0 +1,249 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 136.117.97.254) smtp.mailfrom=ukplumbersforums.co.uk; dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=ukplumbersforums.co.uk;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:17C341E9A3BF285A64854FA60D2D45D74EE857D70D90CBE9046A22D2A7838A23;UpperCasedChecksum:7A8444BD50428DFF1CEB7D430DD89F50253FA89E3A8C18961288350039F57AED;SizeAsReceived:324;Count:7
+From: Subscription Support <support@ukplumbersforums.co.uk>
+To: <redacted@redacted.com>
+Subject: Action Required: Protection Status Must Be Confirmed
+Message-ID: <75b4dd3c9ed74f36baa16020fe8d2648@ukplumbersforums.co.uk>
+Date: Tue, 15 Dec 2026 10:32:57 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 15 Dec 2026 10:32:57.7882
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 9342b88a-589b-4e99-982d-08df5a96c93f
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ BL2PEPF000352CC:EE_|LV3P220MB1204:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ BL2PEPF000352CC.namprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/15/2026 6:34:10 AM
+X-MS-Office365-Filtering-Correlation-Id: 9342b88a-589b-4e99-982d-08df5a96c93f
+X-Sender-IP: 136.117.97.254
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|260928210016899003|9400799043|46080799009|3025599003|23130799006|260826193500599007|6019299003|5099299006|2700799033|970799063|34130799006|260826003000599003|60050799012|32020799003|261105174916899003|1290799033|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 15 Dec 2026 10:32:57.5706
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 9342b88a-589b-4e99-982d-08df5a96c93f
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ BL2PEPF000352CC.namprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: LV3P220MB1204
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.3278009
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0709.009
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Subscription Payment Information</title><style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+        }
+
+        .email-wrapper {
+            width: 100%;
+            background-color: #121212;
+            padding: 30px 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+
+        .header-light {
+            background-color: #ffffff;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        .critical-banner {
+            background-color: #b71c1c;
+            color: #ffeb3b;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .hero-section {
+            padding: 40px 30px 20px;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 0 10px 0;
+            color: #e53935;
+            text-transform: uppercase;
+        }
+
+        .hero-sub {
+            font-size: 16px;
+            color: #aaaaaa;
+            margin: 0;
+        }
+
+        .content {
+            padding: 0 30px 40px;
+        }
+
+        .risk-box {
+            background-color: #2a2a2a;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 25px;
+            border-left: 4px solid #e53935;
+        }
+
+        .risk-title {
+            color: #e53935;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 0 0 12px 0;
+        }
+
+        .risk-text {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #dddddd;
+            margin: 0;
+        }
+
+        .risk-text b {
+            color: #ffffff;
+        }
+
+        .info-table {
+            width: 100%;
+            margin: 30px 0;
+            border-collapse: collapse;
+        }
+
+        .info-table td {
+            padding: 14px 0;
+            border-bottom: 1px solid #333333;
+            font-size: 15px;
+            color: #bbbbbb;
+        }
+
+        .info-table td:nth-child(2) {
+            text-align: right;
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .status-red {
+            color: #e53935 !important;
+        }
+
+        .transaction-log {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .transaction-log th {
+            text-align: left;
+            padding-bottom: 12px;
+            color: #e53935;
+            border-bottom: 2px solid #333;
+        }
+
+        .transaction-log td {
+            padding: 15px 0;
+            border-bottom: 1px solid #333;
+            color: #bbb;
+        }
+
+        .transaction-log td:last-child {
+            color: #e53935;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .offer-box {
+            border: 2px dashed #e53935;
+            background: rgba(229, 57, 53, 0.05);
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .offer-huge {
+            font-size: 32px;
+            font-weight: bold;
+            color: #e53935;
+            margin: 0 0 10px 0;
+        }
+
+        .btn-main {
+            display: block;
+            background-color: #e53935;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        .cta-text {
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            color: #e53935;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #777777;
+            padding: 25px;
+            background-color: #1a1a1a;
+            border-top: 1px solid #333;
+        }
+
+        .footer a {
+            color: #777777;
+            text-decoration: underline;
+        }
+    </style></head><body><div class="email-wrapper"><div class="container"><div class="critical-banner">SUBSCRIPTION PAYMENT NOTICE</div><div class="hero-section"><h2 class="hero-title">Review Your Payment Details</h2><p class="hero-sub">Software subscription \u2022 1 PC \u2022 1-year license</p></div><div class="content"><div class="risk-box"><h3 class="risk-title">Keep Your Subscription Up to Date</h3><p class="risk-text">Review your billing details and available subscription options to continue enjoying your software and support services. <b>Confirm your payment information securely at checkout.</b></p></div><table class="info-table"><tr><td>License term</td><td>1 year</td></tr><tr><td>Devices covered</td><td>1 PC</td></tr><tr><td>First-year price</td><td>$39.95</td></tr><tr><td>Annual renewal price</td><td>$49.95*</td></tr></table><h3 style="font-size:18px;color:#fff;margin-bottom:15px">Offer Summary</h3><table class="transaction-log"><tr><th>Item</th><th style="text-align:right">Amount</th></tr><tr><td>Original price</td><td style="color:#fff;text-align:right">$69.90</td></tr><tr><td>Trial discount</td><td style="color:#fff;text-align:right">\u2212$19.95</td></tr><tr><td>Additional discount</td><td style="color:#fff;text-align:right">\u2212$10.00</td></tr><tr><td><b>Total first-year price</b></td><td style="color:#fff;text-align:right"><b>$39.95</b></td></tr></table><div class="offer-box"><h2 class="offer-huge">$39.95 FIRST YEAR</h2><p style="color:#ccc;font-size:15px;margin:0;line-height:1.5">1-year software license for 1 PC<br>Includes a free first month of 24/7 LiveTech support, then $19.95/month unless canceled.</p></div><p class="cta-text">Review the offer and continue securely.</p><a href="hxxps://storage[.]googleapis[.]com/hbvctzutyushgs/lis" class="btn-main">REVIEW PAYMENT OPTIONS</a><p style="color:#999;font-size:12px;line-height:1.6;margin-top:24px">*The software license renews annually at $49.95 or the then-current price unless canceled. LiveTech renews monthly at $19.95 or the then-current price after the first free month unless canceled. Annual renewals may be charged up to 35 days before the renewal date. 30-day money-back guarantee applies under the seller's terms.</p></div><div class="footer">Subscription information and payment options.<br>Customer support: redacted<br><a href="hxxps://storage[.]googleapis[.]com/ubvvetrreyu/lis">Unsubscribe</a></div></div></div></body></html>
