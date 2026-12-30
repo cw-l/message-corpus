@@ -1,0 +1,202 @@
+ARC-Seal: i=2; a=rsa-sha256; t=1796294286; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=LnwTeBEnI0A3du+jC7r2zM69n+sUzr1S9BMXDJb/dAQBpwmYTLbOpl7bQWKCBLblpO
+         48D2cax4VBq303McEss9PFtxEYq/lppdfk21NZ3wA+xTwISNlqt1xK/cDgzLjkQb79d4
+         LQJ1eDZUCN4HNPlJLjSYHkpoitbLtjFxsanvAJiAJo0OSWwpJ8mmBb1Xl5GdDe0YpzEa
+         Cu7nrzt2PgXrrrc4MGV4fOpWUlSrIc95jJzkzj7LDutfx3oSISv5kBQ1iuLRJNpO1TW7
+         2xPGgJcwEO1GX6XMO6lWXPCl9vklRfIzuD0xgk32in48Y4Cmd1ojZAeHHUzO8rPHJtxu
+         HfNQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=bPgW0c34kuOmjREI1NwhkVC1MR6N76jQZpkyHnBy2Nc=;
+        fh=OyBJhkY9A7uaa9ZVKsFcCuYG0wwm1lKEl9tvwYVDNt8=;
+        b=E01Xzbb3oCT5rK44UEcSKppj6iEygxCg2sylRx5XXNyt/IMlecNJgxyT3Vt+g9DYun
+         8sTq68vVTiLXY9PlQ1WpjcwK3Qjler11WCuHfA9i1AXESDHi81+e6i/jhQLmh9F2dj0v
+         x44F95o0ggfhFkfPLQ5BTlHby77+evnaH1ONxqgCqeu4BQmNeC0P29+6QUrXJVVvv2b9
+         ocC7Fk/ETmBmdAjrG5j9JVwUpaP4oHthbSkkvXooG2++EM5Ssnfai65jlWfY1auI+obZ
+         LO77EMSkDuq9CERFoVedZ+vFCTUtfL7MEA4N/vougePFLi8DNIqQfCjqaWqKO9EOYmcs
+         Qtvw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=redacted@depedmarikina-ph.20260707.gappssmtp.com
+ header.s=20260707 header.b=nfETo6Mu;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@depedmarikina.ph designates
+ 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@depedmarikina.ph;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=depedmarikina.ph;
+       dara=pass header.i=redacted@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@depedmarikina-ph.20260707.gappssmtp.com
+ header.s=20260707 header.b=nfETo6Mu;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@depedmarikina.ph designates
+ 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@depedmarikina.ph;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=depedmarikina.ph;
+       dara=pass header.i=redacted@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1796294286; cv=none;
+        d=google.com; s=arc-20260327;
+        b=cfbxS39A/0yC5tlNvAe6x10NMuMG9WzEoOh9xpMFozWYQVtZbYL/QV4EVbdWtzoOuS
+         SauIUP80V/L/Vri4Fj5cjy+ABMLoTDf9FNWTdd9/nAiOzMkVHoGTsuY2rrGgbOAJiflU
+         n9Ki74U6rsA3Qt4vD8w4ft7iEPDqZom+Gui7jIPHGcNBkYnsZDhejd83TdltX9dG4wBN
+         cFQFNKusKGxNv5tdq7LiWpqZZSDnFvHTEs9yXfovYLPaXrkow8LS8U57u1PVNqLPeTPZ
+         /0pZstlDbpA0nTN4uVMf1jidV9ulpNjdfn4tls7EFHQ9/JA6PsYrH15QROtQHRhWGgIY
+         cA6w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=bPgW0c34kuOmjREI1NwhkVC1MR6N76jQZpkyHnBy2Nc=;
+        fh=OyBJhkY9A7uaa9ZVKsFcCuYG0wwm1lKEl9tvwYVDNt8=;
+        b=Uf5e6/L+KYF4DWMoVlnHje8tY5Ty6uKoRvh1ZTAsZQCrSVrCiuBh5UP5VLCBEQU4+x
+         WfXOzVBmFdt4BqpmyPfAPnML/nsdM3e2th479NUANT5B+OuUGCwSCMWiOlW9jvYOKjyo
+         izladMX6WSN/BeFiYBenxJpd7fWt1LQh+SUor/O40ua6k1OrFG+XxVGyG+PnOGlkUqAq
+         OazK7G4/L7/jPM1pVuYCt1WmE8MXahnzQkZeGGfv1KyVBRYJRt025/oTlbS7WQHRKhbU
+         WVbdBQRoNzolCOXySrWE2H7oSGY3qJ47ILKuBX2h1nYLaPKYFk1ypRarM6RUx2OWEFG2
+         HFRg==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=depedmarikina-ph.20260707.gappssmtp.com; s=20260707; t=1796294286;
+ x=1796899086; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=bPgW0c34kuOmjREI1NwhkVC1MR6N76jQZpkyHnBy2Nc=;
+        b=nfETo6Mu63FfMGJ9L4L3BehHgMiG3jLnjwOJzFsd1an85uG2PwXG1+aMW8C8m8w9zo
+         WqAEI6vbaTw4woEIPHjO6lxtqypNMDonFZegXr/Poh29/brMn8SpLbiVz6JFpVyt8ryN
+         OrlmxCsy/d4qYtvB6/Zll/JZ3gFNDDDFXVQmAwF0cL1wd8lMzdZemo6+bHnVJnBP8JRJ
+         W1QDzj+Ay+X3DBPkwJcS0nsQ56C5EfExfO0WemvtN2/SQNSFZNroN/Z3V9BPGJPoKYwG
+         N3hRPkC342A9dD//R9WifojSv2BbnXm2ZTeI2hXbj2Raw7hKhim/+D1v2lD5kClrJ/6a
+         TPqA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796294286; x=1796899086;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=bPgW0c34kuOmjREI1NwhkVC1MR6N76jQZpkyHnBy2Nc=;
+        b=R5JpXCoonnuYI4tclJ0hRX7HprYKWer7yglHnSKJ6ska7NZkNAAPPQAAnAgFLuBB0J
+         XagYKtYPVd//CUie/Rkr0ZaVfGMr6isSTzOgaGg6LFAbaovJ7/43X0w10rpjvRNy4fdQ
+         9OvQPVbGw+9eeByF5gqVXff2tklWtZQaPZytQJRFgWp0IQkRu5rpM2FxCAtDsVFOzQIE
+         T/4F+SucUauWQWDto0+JXG6WtgoU4fms/BX6IkQ8qXFasETcgQwMxcyCmL/41g5yiRsX
+         PB+1ZTbcW6XGuLKog/+vP7LxtsdP9QHPkcPqVUvGvxPF0Lnf+jp7Kr8sd3c9kQSV2ZP5
+         GaIA==
+X-Gm-Message-State: APuU4Z9s7uFuRmDxq3kzzra17a8vjd2gk5eYDn5XgQ+SaCOSFJUrXAb8
+	vNv0EFiQfRadxZrzcWpp5S9NkxRxIz27KzCvNnVuMSTJi1MXAX61jWwXa0k5MxJ786vdLe2rCW0
+	g+MT7dUx2lRHGGw5QJayD8MuIJBsXkCwQVZzqlm4BwFfNQ4hzSdhUMLY=
+X-Gm-Gg: AZFdTZeN1eCYnbeKXTwi0ctDBUR5PkMKKeDUoYouiBJJ81VJ7CWGRg3sopY99oHQBsG
+	Qf+7z1XcCYWP1X4bUNcltbxyN2UmGFQpRssfFRHnXGBvHmVx3JbQX+w0gEZSvQkpiavD/AYR9iU
+	kFSSQYgdPgSijwwMRaF8Oi6x8QYKNkoOvhUelY/gsSuqyuWMBjDKodawjjS6Z/TcvvJTQD6/s7X
+	4Iu3VCeJEzinCbNClsb2qjmkem291v6HYccGFcO5JMv6ale5BD2x7NQwMKJG/ZNVNylmgBCD0yb
+	ex269GGW1r6fJk9FXFhAUa3bsDOt2eeEcV69KVa2qNg+n6mM0uIIe9h/vWveRGsphTyG2vUoheV
+	nMI5pQm/g0kE41NHIPoRud6fbhKp+LfUrtD4lZHMBMxeeTfrirONLBflQGJtKA4sf4ufs
+MIME-Version: 1.0
+Sender: Angelina Brown <redacted@depedmarikina.ph>
+From: Angelina Brown <redacted@depedmarikina.ph>
+Date: Thu, 3 Dec 2026 02:38:05 -0800
+X-Google-Sender-Auth: hK4fL6p_qfJ2qvdAnvwUBCRgSlM
+X-Gm-Features: Aa3M54p-36XVF4V5ZQyPmT8XyOrw3LSA-oCBQOFqHN8v68uDWj6rjF2C3BGLnI0
+Message-ID: <redacted@mail.gmail.com>
+Subject: =?utf-8?b?4pmhIEEgUmFyZSBJbnZpdGUgRm9yIFlvdSDimaEg4pml?=
+To: redacted@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000d769bb0661b85af0"
+
+--000000000000d769bb0661b85af0
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi redactedredactedredacted,
+
+Hey Sweetheart,
+
+I am a single girl staying in your city for 7 days at a hotel.Here my
+private na-ked Photos & fin-Gating video. just for you
+
+Craigslist for-Sex
+hxxps://sites[.]google[.]com/view/naughtyprism/home
+=E2=80=A2 Live conversations with people who are open to connecting
+=E2=80=A2 Private one-on-one chats for more personal interactions
+=E2=80=A2 Curated profiles & galleries to discover new people
+=E2=80=A2 Shared interests that make starting conversations feel natural
+=E2=80=A2 A private, refined environment focused on conversation and connec=
+tion
+
+
+
+
+
+Sent from my iPhone
+
+--000000000000d769bb0661b85af0
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+
+<html>
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+</head>
+<body style=3D"margin:0;padding:25px 15px;background:#ffffff;font-family:Ar=
+ial,Helvetica,sans-serif;text-align:center">
+<div style=3D"width:100%;max-width:600px;margin:0 auto;padding:0 10px;box-s=
+izing:border-box;font-family:Arial,Helvetica,sans-serif;font-size:16px;line=
+-height:1.65;color:#333333;text-align:left">
+<p style=3D"margin:0 0 20px 0;padding:0">
+Hi redactedredactedredacted,
+</p>
+<p style=3D"margin:0 0 20px 0;padding:0">
+Hey Sweetheart,
+</p>
+<p style=3D"margin:0 0 20px 0;padding:0">
+I am a single girl staying in your city for 7 days at a hotel.Here my priva=
+te na-ked Photos &amp; fin-Gating video. just for you
+</p>
+<p style=3D"margin:0 0 25px 0;padding:0;font-weight:600;color:#333333">
+Craigslist for-Sex
+</p>
+<div style=3D"width:100%;margin:0 0 30px 0;padding:0;text-align:center">
+<a href=3D"hxxps://sites[.]google[.]com/view/naughtyprism/home" target=3D"_=
+blank" rel=3D"noopener noreferrer" style=3D"display:block;width:100%;box-si=
+zing:border-box;padding:18px 15px;background:#34a853;background:linear-grad=
+ient(180deg,#5fd47a 0%,#34a853 40%,#239447 72%,#187b38 100%);color:#ffffff;=
+font-family:Arial,Helvetica,sans-serif;text-align:center;text-decoration:no=
+ne;border-radius:11px;border-top:2px solid #8ae5a0;border-left:1px solid #4=
+fc66b;border-right:1px solid #19783a;border-bottom:5px solid #146b32;word-b=
+reak:break-word">
+<span style=3D"display:block;font-size:14px;line-height:24px;font-weight:70=
+0;color:#ffffff;word-break:break-word">
+hxxps://sites[.]google[.]com/view/naughtyprism/home
+</span>
+</a>
+</div>
+<div style=3D"width:100%;box-sizing:border-box;margin:0 0 28px 0;padding:13=
+px 15px;background:#f5fbf7;border-left:3px solid #34a853;border-radius:6px;=
+font-size:13px;line-height:1.65;color:#666666;text-align:left">
+<div style=3D"margin-bottom:6px">
+=E2=80=A2 Live conversations with people who are open to connecting
+</div>
+<div style=3D"margin-bottom:6px">
+=E2=80=A2 Private one-on-one chats for more personal interactions
+</div>
+<div style=3D"margin-bottom:6px">
+=E2=80=A2 Curated profiles &amp; galleries to discover new people
+</div>
+<div style=3D"margin-bottom:6px">
+=E2=80=A2 Shared interests that make starting conversations feel natural
+</div>
+<div>
+=E2=80=A2 A private, refined environment focused on conversation and connec=
+tion
+</div>
+</div>
+</div>
+<br><br><br><br><br>
+<p style=3D"margin:0;font-size:14px;color:#777777;text-align:center">
+Sent from my iPhone
+</p>
+</body>
+</html>
+
+--000000000000d769bb0661b85af0--

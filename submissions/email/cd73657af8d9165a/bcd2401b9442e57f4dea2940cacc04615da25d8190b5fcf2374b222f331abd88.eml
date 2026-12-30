@@ -1,0 +1,2154 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1796000193; cv=none;
+        d=google.com; s=arc-20260327;
+        b=BSkHNF3w9vsZhjKng5BfRguBLBqF+VEv52JhNawzebX28d+0IcZaPrdP+6a5Dx6qAb
+         OWMFrEVohpP2VM7inEWZXxwSbKlLh26nl0esjhDxd6FN5Wmquo1vIt+sqJt3pUhbMIqf
+         TOm6pkP74w4vE3aggywIna0/0itJDclqj70MfJGTENSIwOsvgCWPAkj965daIiCIXey7
+         qZ73YHCvX8KfDP62LmB77Qww1OT8CjvCEZLNlNR72Wi3aGd8liFwMkkvYKZX6GWOF28l
+         QKX9VVuQcb7hO6veLb3Pxz2Pxrp8H/YzWnscgXujqAwYDdGJhGH7EU+8E4n7vTB/27JV
+         L4jg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=2a/7ob+OPCdWpiqM7vPaA8L+vTYSK2LHbX67i1OeYz8=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=cCeYyOKEkFal829ycHYXWljCgvpFkJjK9NQbvxdZ2AXfR7jPe2VdVwT58yQnqv2tyd
+         oQJ86wR87l67MseJ4uDtywtvuVToWi0nWgeTHC7WHRKcTllZ76Iy71rPqk5lZsZj3SZK
+         WGh1vl3uhUgSGoj0RY5A4RXC5eiQIxj2eMRCviQ4sUJRRHEUjTR6NmMqebwO/GESq6dS
+         i9laYvJHK/o1xOeg+kpuwoeAZlRm6UcWomqHTvosCq1eYPXPl72uyyfK/EMuv88dbsn2
+         Ce4qBh09wlr+z+slVNaT4RG3NmbvXJulySn58op0nJZJhjFO1+KZL3P/en2keSg6/Yps
+         ff6g==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@ufjsqiwh.charter.celtrion.my.id
+ header.s=smtp header.b=V9ICYkXl;
+       spf=pass (google.com: domain of redacted@charter.celtrion.my.id
+ designates 85[.]121[.]242[.]60 as permitted sender)
+ smtp.mailfrom=redacted@charter.celtrion.my.id
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@ufjsqiwh.charter.celtrion.my.id
+ header.s=smtp header.b=V9ICYkXl;
+       spf=pass (google.com: domain of redacted@charter.celtrion.my.id
+ designates 85[.]121[.]242[.]60 as permitted sender)
+ smtp.mailfrom=redacted@charter.celtrion.my.id
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=ufjsqiwh.charter.celtrion.my.id;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@ufjsqiwh.charter.celtrion.my.id;
+ bh=lv/o6PX6aYoVDxs8ILdFK50YKAM=;
+ b=V9ICYkXl3hpZHGYjgkRSg0D1Lk/w/4RziPzIOsveFfCIYJwQtln/8RhMdlM9sPVNV582wEd399YK
+   zgk3hZ4G0c9pAygyJCywbsmTMU3p+vkzybODmWNKGIAwUEjtctmhOsFhH6ib8g0zMJz/r4pKZiKc
+   iCCo4Dgzgi4VNUlrSouloIGCnn5nK24xOtWHkfnVP5cFOzwyztBuiH5PAMJcPcfBRKJaA5sR/nk7
+   aPC8Wto5UFphetA1mivwhjmdoqYdTx5ABFhWiPuS+kZOvNzvbbvz1RK622uu+ldRl5FlCC1xZ4Iy
+   x27aKHVonbfCocK9zOfp9MZu3IcaVCYEl02QQg==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=ufjsqiwh.charter.celtrion.my.id;
+ b=JokXyaOHR5mrKTJuuWHO3JcbhDeTYUWznCLBr3qOXHRbym9XFzs9w2ZtI5TeBPVD3KaeIUaK006I
+   2tV3wm3rvXO0a9R8SWUoilYQqsXpxPsEAPBzlVpr1WQjbBZrigj3gUE3tmygB8iMDLk0IYCRbBxg
+   ofH8bcrHXO0VgNtpXVYdOgHJDPQE2PadtFzsgBmh4ikxZz1K9HvxDR9OB7sREPqvB9wlrSqCk7ie
+   wmulZS2y3redactedKiD++X1bpKif+S2XesvdCT6KAcuLLxywGpiGGAmvfrjVj95nVnOD5fwUZgzSZZh4
+   8XWWQYiwCp4s4gMHb5TOdg1u/qpqQR9pVhJG6g==;
+Subject: 20-second home ritual can rebuild your pancreas
+From: Reverse Type 2 Diabetes   <redacted@ufjsqiwh.charter.celtrion.my.id>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 85[.]121[.]242[.]60
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <jafnnyvazijghyqqncefvvywkgmpub@x8x53np8fdip60ex98>
+List-Unsubscribe: <http://zelvionix.biz.id/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_14042074"
+Date: Mon, 30 Nov 2026 00:55:42 +0000
+Sender: redacted@ufjsqiwh.charter.celtrion.my.id
+
+------=_Part_1_14042074
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_14042074
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Support Healthy Blood Sugar Naturally</title>
+    <style>
+        /* Reset & Base Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f0f7ff; /* =D8=AE=D9=84=D9=81=D9=8A=D8=A9 =
+=D8=B2=D8=B1=D9=82=D8=A7=D8=A1 =D9=81=D8=A7=D8=AA=D8=AD=D8=A9 =D9=88=D9=85=
+=D8=B1=D9=8A=D8=AD=D8=A9 =D8=AC=D8=AF=D8=A7=D9=8B =D9=84=D9=84=D8=B9=D9=8A=
+=D9=86 */
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Rob=
+oto, Helvetica, Arial, sans-serif;
+            color: #1e293b;
+            -webkit-font-smoothing: antialiased;
+        }
+        .email-wrapper {
+            width: 100%;
+            background-color: #f0f7ff;
+            padding: 36px 12px;
+            box-sizing: border-box;
+        }
+        /* Main Container Card */
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(14, 116, 144, 0.07);
+            border: 1px solid #dbeafe;
+        }
+        /* Top Decorative Bar */
+        .top-accent {
+            height: 6px;
+            background: linear-gradient(90deg, #0284c7 0%, #38bdf8 50%, #7d=
+d3fc 100%);
+        }
+        /* Header Section */
+        .header {
+            padding: 24px 32px 16px 32px;
+            text-align: center;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #e0f2fe;
+            color: #0369a1;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid #bae6fd;
+        }
+        /* Main Content Area */
+        .content {
+            padding: 28px 36px;
+        }
+        .greeting {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0 0 16px 0;
+        }
+        .paragraph {
+            font-size: 16px;
+            line-height: 1.65;
+            color: #334155;
+            margin: 0 0 18px 0;
+        }
+        /* Benefits Box */
+        .benefits-card {
+            background-color: #f8fafc;
+            border-left: 4px solid #0284c7;
+            border-radius: 8px;
+            padding: 18px 22px;
+            margin: 22px 0;
+        }
+        .benefits-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0c4a6e;
+            margin: 0 0 12px 0;
+        }
+        .benefits-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .benefits-list li {
+            font-size: 15px;
+            color: #1e293b;
+            padding: 6px 0;
+            display: flex;
+            align-items: center;
+        }
+        .check-icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-color: #e0f2fe;
+            color: #0284c7;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        /* Video Thumbnail Section */
+        .video-wrapper {
+            margin: 28px 0;
+            text-align: center;
+        }
+        .video-thumbnail-link {
+            display: block;
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            border: 2px solid #e2e8f0;
+            text-decoration: none;
+        }
+        .video-poster {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        .video-caption {
+            display: inline-block;
+            margin-top: 12px;
+            font-size: 15px;
+            font-weight: 700;
+            color: #0284c7;
+            text-decoration: underline;
+        }
+        /* CTA Button */
+        .cta-container {
+            text-align: center;
+            margin: 28px 0 16px 0;
+        }
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+            color: #ffffff !important;
+            font-size: 17px;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 16px 36px;
+            border-radius: 10px;
+            box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+            letter-spacing: 0.3px;
+        }
+        .sub-note {
+            text-align: center;
+            font-size: 14px;
+            color: #64748b;
+            margin-top: 14px;
+        }
+        /* Footer Section */
+        .footer {
+            background-color: #f8fafc;
+            padding: 24px 32px;
+            text-align: center;
+            border-top: 1px solid #e2e8f0;
+            font-size: 12px;
+            color: #94a3b8;
+            line-height: 1.6;
+        }
+        .footer a {
+            color: #64748b;
+            text-decoration: underline;
+        }
+        /* Mobile Responsiveness */
+        @media only screen and (max-width: 600px) {
+            .content {
+                padding: 24px 20px;
+            }
+            .cta-button {
+                width: 100%;
+                box-sizing: border-box;
+                padding: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class=3D"email-wrapper">
+        <div class=3D"email-container">
+           =20
+            <div class=3D"top-accent"></div>
+
+           =20
+            <div class=3D"header">
+                <span class=3D"badge">=F0=9F=92=A7 Daily Health & Wellness<=
+/span>
+            </div>
+
+           =20
+            <div class=3D"content">
+                <p class=3D"greeting">Hi,</p>
+
+                <p class=3D"paragraph">
+                    If you've been trying to keep your blood sugar in check=
+ but your readings still seem unpredictable, you're not alone.
+                </p>
+
+                <p class=3D"paragraph">
+                    Many people focus only on cutting sugar, yet overlook o=
+ther everyday factors that can influence healthy glucose levels.
+                </p>
+
+               =20
+                <div class=3D"benefits-card">
+                    <div class=3D"benefits-title">A short video explains a =
+simple daily habit that may help support:</div>
+                    <ul class=3D"benefits-list">
+                        <li><span class=3D"check-icon">=E2=9C=93</span> Mor=
+e balanced blood sugar</li>
+                        <li><span class=3D"check-icon">=E2=9C=93</span> Ste=
+adier energy throughout the day</li>
+                        <li><span class=3D"check-icon">=E2=9C=93</span> Hea=
+lthy metabolic function</li>
+                        <li><span class=3D"check-icon">=E2=9C=93</span> Ove=
+rall wellness</li>
+                    </ul>
+                </div>
+
+               =20
+                <div class=3D"video-wrapper">
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/evrtinggood[.]html#ACMVuullhoDwTbzMDbFRUbjcZVytqW&4mylnaqrUXo&346524/1606/=
+xwknqonhdn[.]home[.]php?sq=3D32-195982&lk=3D41356-8&page=3D324" class=3D"vi=
+deo-thumbnail-link" target=3D"_blank">
+                       =20
+                        <table role=3D"presentation" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0" width=3D"120" height=3D"143" style=3D"border-col=
+lapse:collapse;border-spacing:0;width:120px;height:143px;margin:0 auto;">
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0b8b8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0b8b8,#a8b8b8,#a0a8b8,#90a0a8,#8098a0,#809098,#80=
+9098,#8090a0,#8898a0,#8898a8,#8898a8,#90a0b0,#90a0b0,#90a0b0,#90a0b0,#90a0b=
+0,#90a0b0,#88a0b0,#8898b0,#8098a8,#8090a8,#7890a0,#788898,#708890,#708890,#=
+788898,#809098,#8898a0,#8898a8,#90a0b0,#98a8b0,#98a8b0,#90a0b0,#98a8b0,#98a=
+8b0,#98a8b0,#98a8b0,#98a8b0,#90a0b0,#90a0b0,#90a0b0,#88a0b0,#8898a8,#8898a8=
+,#8898a8,#8898a8,#8898a8,#98a8b8,#b8c8d8,#c8d8e8,#d0e0f0,#d0e0f0,#c8e0f0,#c=
+0e0f0,#b8d8f0,#a8c8e0,#98b8d8,#88a8c8,#7090a8,#607898,#7088a0,#8098a8,#90a8=
+b8,#a0b8c8,#b0c0d0,#a0a8b8,#788090,#606070,#505058,#404048,#302830,#282028,=
+#202020,#181818,#181018,#181818,#101010,#100808,#100808,#100808,#181008,#18=
+1010,#181008,#181008,#100808,#100808,#100808,#080808,#080808,#080808,#08080=
+8,#080808,#080808,#080808,#080808,#080808,#101010,#101018,#101018,#081010,#=
+101820,#282838,#404858,#283040,#303848,#505870,#586080,#586880,#606880,#485=
+870,#405068,#404860,#384058,#405060,#788898,#c8d8e8,#c8d8e8,#d0e0e8,#d0e0e8=
+,#d8e0e8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0b8c0,#a8b8c0,#a0b0c0,#90a8b0,#8098a8,#8098a8,#80=
+98a8,#8898b0,#88a0b0,#90a0b8,#90a0b8,#90a8b8,#90a8c0,#90a8c0,#90a8c0,#90a8c=
+0,#88a0c0,#80a0c0,#80a0c0,#80a0b8,#8098b8,#7898b0,#7898a8,#7890a8,#7890a0,#=
+7890a8,#80a0b0,#88a8b8,#98b0c8,#a0b8d0,#a8c0d8,#b0c8d8,#a8c0d8,#a8c0d0,#a0b=
+8d0,#a0b8d0,#a0b8c8,#98b0c8,#98b0c8,#98b0c8,#90b0c8,#90a8c0,#88a8c0,#88a8b8=
+,#88a0b8,#88a0b8,#88a0b8,#98b8d0,#b0d0e8,#c0d8f0,#c0e0f8,#c0e8f8,#c0e8ff,#b=
+8e0ff,#b8e0ff,#a8d0f8,#a8d0f8,#a0c8f0,#a0c0f0,#98c0e8,#98b8e0,#98b0d0,#98b8=
+d0,#90a8c0,#708098,#606880,#505868,#404858,#484858,#585060,#686068,#605860,=
+#585858,#585858,#585858,#605858,#505048,#504840,#504840,#585048,#605850,#60=
+5048,#584840,#585048,#504848,#504840,#484038,#404038,#404038,#403838,#38383=
+8,#383030,#303030,#282828,#282828,#303028,#283030,#283030,#283030,#282830,#=
+283038,#283040,#202838,#283848,#283040,#304060,#405070,#486080,#607898,#405=
+078,#384870,#405078,#586888,#587088,#405870,#7088a0,#b8c8e0,#c8d8e8,#c8d8e8=
+,#c8d8e0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a8b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a8b8c0,#a8b8c8,#a0b0c0,#90a8b0,#8898a8,#8098a0,#80=
+98a8,#8098a8,#8898a8,#88a0a8,#90a0b0,#90a0b0,#90a8b8,#90a8b8,#90a8b8,#88a8b=
+8,#88a0b8,#80a0b8,#80a0b8,#8098b8,#8098b8,#7898b0,#7898a8,#7890a0,#7890a0,#=
+8098a0,#88a0b0,#98b0c0,#a8b8d0,#b0c0d8,#b0c8d8,#b8c8e0,#b8c8d8,#b0c0d8,#b0c=
+0d8,#a8b8d0,#a8b8d0,#a8b8d0,#a0b8d0,#a0b8d0,#98b0c8,#98b0c8,#90a8c0,#90a8b8=
+,#90a8b8,#90a8b8,#90a8b8,#a0b8d0,#b0c8e8,#c0e0f8,#d0e0f8,#d0e8f8,#d0e8f8,#c=
+8e8f8,#c8e8f8,#c0e0f8,#c0e0f8,#c0d8f8,#b8c8e8,#b0c8e0,#a8b8d0,#8898a8,#6870=
+80,#606068,#585860,#505050,#585858,#585860,#606868,#686870,#787070,#787070,=
+#807070,#807070,#807070,#807068,#807068,#786860,#786858,#786858,#786858,#78=
+6058,#706058,#706058,#706058,#706058,#685850,#685850,#605048,#605048,#58504=
+8,#585048,#584848,#504040,#484038,#484038,#403838,#383830,#403830,#403830,#=
+383838,#383838,#383038,#383838,#383840,#404048,#384050,#384050,#505870,#607=
+088,#586888,#7888a8,#7088a8,#7088b0,#6078a0,#506890,#587090,#80a0b8,#b8d0e8=
+,#c8d8e8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a8b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a8b8c0,#a8b8c8,#a0b0c0,#90a8b0,#8898a8,#8098a0,#80=
+98a8,#8098a8,#8098a8,#88a0a8,#88a0b0,#90a0b0,#90a0b8,#90a8b8,#88a0b8,#88a0b=
+8,#88a0b8,#80a0b8,#80a0b8,#8098b8,#8098b8,#8098b0,#7898a8,#7898a8,#8098a8,#=
+8098a8,#90a8b8,#98b0c0,#a0b8c8,#a8c0d0,#b0c0d8,#b0c0d8,#b0c0d8,#a8b8d0,#a8b=
+8d0,#a8b8d0,#a8c0d0,#a8c0d8,#a8c0d8,#a8c0d8,#a8b8d8,#a0b8d0,#98b0c8,#98b0c8=
+,#90a8b8,#90a8c0,#90b0c0,#a8c0d8,#b8c8e8,#c8e0f8,#d0e8f8,#d0f0f8,#d0f0f8,#d=
+0f0f8,#d0e8f8,#c8e8ff,#c8e0ff,#b0c8e0,#8898b0,#8898b0,#8890a8,#707880,#6868=
+68,#686060,#706868,#787070,#787878,#707078,#787880,#808080,#888088,#888080,=
+#908078,#988078,#908070,#908070,#907868,#887060,#887060,#887860,#887060,#88=
+7060,#807058,#806860,#806858,#786858,#786858,#786858,#786858,#786858,#78685=
+8,#706058,#706058,#685850,#685850,#605850,#605048,#585048,#504840,#504840,#=
+504848,#504848,#484040,#404040,#404040,#404840,#404840,#384040,#384048,#485=
+060,#607088,#586888,#586890,#6070a0,#6070a0,#6878b0,#507090,#587090,#88a0b8=
+,#b8d0e0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0b8c8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0b8c8,#a8b8c8,#a0b0c0,#90a8b8,#8898a8,#8098a8,#80=
+90a8,#8090a8,#8098a8,#8098b0,#8098b8,#80a0b8,#88a0b8,#88a0b8,#80a0b8,#80a0b=
+8,#88a0b8,#80a0b8,#88a0b8,#80a0b8,#80a0b8,#88a0b8,#88a0b8,#88a0b0,#90a8b8,#=
+90a8b8,#98a8c0,#98b0c8,#a0b8c8,#a0b8d0,#a8b8d0,#a8b8d0,#a0b8d0,#a0b8d0,#a8b=
+8d8,#a8c0d8,#a8c8e0,#b0c8e0,#b0c8e0,#b0c8e0,#a8c0e0,#a0c0e0,#a0b8d8,#98b0d0=
+,#90a8c8,#90a8c0,#98b0c0,#a0b8d0,#b8c8e8,#c8e0f8,#c8e8f8,#d8f0ff,#d0f0f8,#d=
+0e8f8,#d0e8f8,#c0d8f8,#8898b8,#8090a8,#8090a8,#788098,#707888,#687078,#6868=
+70,#706868,#706868,#786868,#787068,#807870,#888078,#908078,#988070,#988070,=
+#a08078,#a08878,#a08070,#988070,#988068,#987868,#987868,#987868,#987868,#90=
+7860,#907860,#907858,#887060,#887058,#887058,#887058,#887058,#807060,#80686=
+0,#806860,#806860,#806860,#806860,#786860,#786058,#706058,#706058,#685850,#=
+685858,#686058,#605858,#585050,#585050,#585050,#505048,#585858,#606060,#585=
+860,#586068,#586070,#606880,#607088,#687890,#7080a0,#6880a8,#6080a0,#506888=
+,#708098);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0b8c8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0b8c8,#a8b8c8,#a0b0c8,#90a0b8,#8898a8,#8090a8,#78=
+90a8,#7088a8,#7088a8,#7088a8,#7088b0,#7090b0,#7890b0,#7890b0,#7898b0,#8098b=
+0,#8098b8,#80a0b0,#80a0b8,#88a0c0,#88a0c0,#88a8c0,#90a8b8,#90a8c0,#90b0c0,#=
+90b0c0,#98b0c8,#98b0c8,#a0b8c8,#a0b8d0,#a0b8d0,#a0b8d0,#a0b8d0,#a8c0d8,#a8c=
+0e0,#b0c8e0,#b0c8e8,#b0c8e8,#b0c8e8,#b0c8e8,#a8c8e8,#a0c0e0,#98b8d8,#90b0d0=
+,#88a8c8,#88a8c0,#90a8c0,#a0b8d0,#b8c8e0,#c0d8f0,#c8e0f8,#d0e8f8,#d0e8f8,#d=
+0e8f8,#a8c0d8,#7890a8,#7888a0,#707890,#788090,#687078,#707880,#687078,#7070=
+78,#686868,#706860,#787068,#807870,#908070,#a08878,#a88878,#a88878,#a88870,=
+#a08878,#a08078,#a08078,#a08070,#988070,#987868,#988068,#988068,#988070,#98=
+7868,#907868,#907860,#907860,#907860,#887860,#887060,#887060,#887060,#88706=
+0,#807060,#806860,#806860,#806860,#806860,#806860,#786858,#786858,#786858,#=
+786860,#786860,#706860,#706060,#706060,#605860,#605860,#605860,#585860,#585=
+858,#606068,#606070,#606070,#586070,#607080,#687888,#6878a0,#687898,#506888=
+,#607088);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0b8c8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0b8c8,#a8b8c8,#98b0c8,#88a0b8,#8090a8,#7890a8,#78=
+90a8,#7088a8,#7088b0,#7088b8,#7088b8,#7088b8,#7090b8,#7090b8,#7890b0,#7890b=
+8,#8098b0,#80a0b0,#80a0b8,#88a0c0,#90a8c8,#90a8c8,#90a8c0,#90b0c0,#98b0c0,#=
+98b0c0,#98b0c8,#98b0c8,#98b0c8,#a0b8d0,#a0b8d0,#a8b8d0,#a8b8d8,#a8c0e0,#a8c=
+0e0,#a8c8e0,#a8c8e8,#a8c8e8,#a8c8e8,#a0c8e8,#a0c0e8,#98b8e8,#90b0e0,#88a8d8=
+,#80a8c8,#80a0c0,#88a8c0,#a0b8d0,#b0c8e0,#c0d0f0,#c8e0f0,#d0e0f0,#c8d8e8,#a=
+0b0c0,#707888,#687080,#707080,#707078,#706870,#606058,#686060,#706868,#7068=
+68,#786860,#786860,#807068,#908078,#988880,#a09088,#a89080,#a88880,#a88878,=
+#a08878,#a08878,#a08070,#a08070,#a08070,#a08070,#a08070,#a08070,#988070,#98=
+8068,#907868,#907868,#907868,#887860,#887860,#887060,#887060,#887060,#88706=
+0,#887060,#887060,#807060,#807060,#807060,#807060,#807060,#807060,#786860,#=
+786860,#786860,#786868,#786868,#706868,#686068,#686868,#606060,#585858,#585=
+858,#585860,#585868,#606070,#606070,#606878,#686880,#607090,#687090,#708098=
+,#586878);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a8b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a8b8c0,#a8b8c8,#a0b0c0,#90a0b0,#8898a8,#8098a8,#80=
+98b0,#7898b0,#7898b0,#7890b8,#8098b8,#7890b8,#8098b8,#8098b8,#8098b8,#8098b=
+8,#80a0b8,#80a0b8,#88a8b8,#88a8b8,#90a8c0,#90a8c0,#90a8c0,#98a8c0,#98a8c0,#=
+98a8c0,#a0a8c8,#a0b0c8,#a0b0c0,#a0b0c0,#a0b8c8,#a8b8d0,#a8b8d0,#a8c0d8,#a8c=
+0e0,#a8c8e8,#a8c8e8,#a8c0e8,#a0c0e8,#98b8e8,#98b8e0,#90b0e0,#88b0d8,#80a8d0=
+,#78a0c8,#7898b8,#80a0b8,#98b8d0,#b0c8e0,#c0d0e8,#c8d0e8,#c8d8e8,#90a0b0,#5=
+86870,#687078,#707078,#686868,#606060,#605858,#686058,#606058,#686058,#7068=
+60,#787068,#888070,#908070,#a09080,#a09080,#a09080,#a89080,#a89080,#a09080,=
+#a08880,#a08880,#a08880,#a08880,#a08880,#a08880,#a08880,#a08878,#988078,#98=
+8070,#907870,#907868,#887868,#887068,#887068,#807068,#887070,#807070,#80706=
+8,#807068,#807068,#807068,#807868,#807868,#787070,#787070,#787070,#787870,#=
+787068,#787068,#806868,#806868,#806868,#687058,#686858,#686860,#686060,#685=
+860,#685868,#685868,#686070,#606070,#606878,#606078,#606880,#607080,#606880=
+,#586878);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0c0,#98b0c0,#90a8c0,#8098b0,#8090a8,#8098a8,#80=
+98b0,#8098b0,#80a0b8,#88a0b8,#88a0c0,#88a0c0,#88a0c0,#80a0b8,#80a0b8,#8098b=
+0,#8098b0,#8098b0,#88a0b8,#88a0b8,#88a8c0,#88a8c0,#90b0c8,#88b0c8,#88b0c8,#=
+90b0d0,#90b8d0,#90b8d0,#90b8d0,#90b8d0,#90b8d8,#90b8d8,#90b8d8,#90c0e0,#90c=
+0e0,#90c0e0,#88c0e0,#88b8e0,#80b8e0,#80b0d8,#78b0d8,#78b0d8,#70a8d0,#68a0c8=
+,#68a0c8,#60a0c0,#68a0c0,#80b0d0,#90c0e0,#a0c8e8,#a0d0f0,#80b0d0,#6090a8,#5=
+888a0,#6088a0,#6088a0,#507088,#506878,#506878,#486870,#506878,#587078,#6070=
+78,#687880,#708088,#788088,#808888,#808888,#788088,#788088,#788080,#788080,=
+#707880,#707878,#707878,#707878,#707878,#707878,#707878,#707078,#687070,#68=
+7070,#687070,#607070,#606870,#586870,#586870,#586870,#586870,#586870,#58687=
+0,#586870,#606870,#606870,#586868,#587070,#587078,#607888,#80a0a8,#90a8b0,#=
+90a8b0,#8098a0,#809098,#708088,#707888,#787070,#706868,#686068,#686060,#686=
+060,#686068,#606068,#606870,#687880,#607880,#687888,#606878,#606880,#606878=
+,#505868);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#88a0b0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#88a0b0,#88a0b8,#8098b0,#7890a8,#7890a8,#7890a8,#78=
+90a8,#7898b0,#8098b0,#8098b8,#8098b8,#8098b8,#7898b0,#7898b0,#7898b0,#7898b=
+0,#7890a8,#7890a8,#8098b0,#8098b8,#88a8c0,#88b0c8,#88b0c8,#88b0c8,#80a8c8,#=
+78a8c8,#78a8c8,#78a8c8,#78a8c8,#78a8c8,#78a8c8,#78a8d0,#78b0d0,#78b0d0,#78b=
+0d0,#78b0d0,#78b0d8,#78b8d8,#78b8d8,#70b8d0,#70b8d0,#70b8d8,#70b8d8,#68b0d0=
+,#68b8d8,#68b8d8,#68b0d0,#68b0d0,#70b0d0,#70b0d0,#70b0d8,#70a8d0,#68a8d0,#6=
+8a8c8,#68a8c8,#70a8c0,#6898b8,#6090a8,#6088a8,#6088a8,#6088a0,#6888a0,#6888=
+a0,#6888a0,#7090a0,#7090a0,#7090a8,#7090a8,#7090a8,#7090a8,#6890a8,#6890a8,=
+#7090a8,#6890a0,#7090a8,#7090a8,#7898a8,#7898a8,#7898a8,#7898a8,#7898a8,#78=
+98a8,#7898a8,#7098a8,#7098a8,#7098a8,#7898b0,#7898b0,#7898b0,#7898b0,#7898b=
+0,#78a0b0,#80a0b8,#80a0b8,#80a8b8,#78a0b8,#6898b0,#70a0c0,#88b8d8,#a0d0e8,#=
+a0c8e8,#98c8e0,#90b8d0,#90b8d0,#88b0c8,#88a8b8,#80a0b0,#709098,#687880,#586=
+870,#586068,#585860,#586070,#687080,#8080a0,#808098,#687888,#607080,#606880=
+,#606878);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#90a8b8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#90a8b8,#90a8c0,#90b0c8,#90b0c8,#98b0c8,#98b0c8,#98=
+b0c8,#98b0c8,#98b0c8,#98b0c8,#98b0c8,#90b0c8,#90b0c8,#90b0c8,#90a8c8,#90b0c=
+8,#90b0c8,#90b0c8,#90b0c8,#90b0c8,#90b0c8,#98b8d0,#a0c0d8,#a0c0e0,#a0c0e0,#=
+a0c0e0,#a0c0e0,#a0c0e0,#a0c0e0,#a8c8e8,#a8d0e8,#b0d0f0,#b0d8f0,#b8d8f8,#b0d=
+8f8,#b0d8f0,#b0d8f0,#b0d8f0,#b0d8f0,#b8d0f0,#b0d0f0,#b0d0f0,#b0d0f0,#b0d0f0=
+,#b0d0f0,#b0d0f0,#b0d0f0,#a8c8e8,#a8c8e8,#a8c8e8,#a8c8e8,#a0c8e8,#a0c8e8,#a=
+0c8e8,#a0c8e0,#a0c8e0,#a8c8e0,#a8c0e0,#a8c0d8,#a8c8d8,#a8c8e0,#a0c0d8,#a8c0=
+d8,#a8c8d8,#a8c0d8,#a8c0d8,#a8c0d8,#a8c0d8,#a8c0e0,#a8c8e0,#a0c0e0,#a0c0d8,=
+#a8c0d8,#a0c0d8,#a0c0d8,#a0b8d8,#a0c0d8,#a8c0e0,#a8c0d8,#a8c0d8,#a8c0d8,#a0=
+c0d8,#a0c0d8,#a0c0d0,#a0c0d0,#a8c0d0,#a8c0d0,#a8c0d0,#a8b8d0,#a8b8d0,#a0b8d=
+0,#a8c0d8,#a8c8e0,#b0d0e8,#b8d0e8,#a8c8e0,#88b0d0,#78a8c8,#88b8d8,#a0c8e8,#=
+a0c8e8,#a0c8e0,#a8c8e0,#a8c8e8,#a8c8e8,#a0c8e8,#a0c8e8,#a0c0e0,#a0c0d0,#98b=
+8c8,#98b0c0,#88a0b0,#7890a0,#607890,#6880a0,#7088a8,#708098,#607088,#607088=
+,#586878);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b8c0,#a0b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0=
+b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0b8c8,#a0b0c8,#a0b0c=
+8,#a0b0c8,#a0b8c8,#a0b0c0,#98b0c0,#98b0c0,#a0b8c0,#a0b8c0,#a0b8c8,#a0b8c8,#=
+a8c0d0,#a8c0d0,#a8c0d8,#b0c0d8,#b0c0d8,#b0c8d8,#b0c8d8,#b0c8d8,#b0c8d8,#a8c=
+0d0,#a8b8d0,#a0b8c8,#a0b8c8,#a8c0d0,#a8c0d0,#a8c0d8,#a8c0d8,#a8c8d8,#a8c8d8=
+,#a8c8d8,#a0c8d8,#a0c8d8,#a0c8d8,#a0c0d8,#98b8d0,#98b0d0,#98b0c8,#88a8c0,#7=
+898b0,#7898b0,#8098b0,#8898b0,#8898b0,#8898b0,#8898b0,#8898b0,#8898b0,#8898=
+b0,#8898a8,#8898a8,#8090a0,#8090a0,#808898,#788098,#708090,#687888,#687888,=
+#707888,#707888,#707888,#788090,#787888,#707888,#707888,#707888,#707888,#70=
+7888,#707880,#707888,#707888,#707888,#707888,#707888,#788088,#808098,#78809=
+8,#788898,#90a8b8,#b0c0d8,#b8d0e8,#b0d0e8,#80b0c8,#70a0b8,#80b0d0,#90b8d8,#=
+98b0d0,#98a8c8,#90a8c0,#90b0c8,#98b8d8,#a8c0e0,#a8c0e8,#b0c8e8,#b0c8e8,#b0c=
+8e8,#a8c8e8,#a0c8e0,#98c0e0,#98c0d8,#90c0d8,#90b8d0,#90b0d0,#88a8c8,#7890b0=
+,#607888);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0b8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0b8,#a0b0c0,#98b0c0,#98b0c0,#a0b0c0,#a0b0c0,#98=
+b0c0,#98b0b8,#98b0b8,#98b0b8,#98b0b8,#a0b8c0,#a0b8c0,#a0b8c0,#a0b8c0,#a0b8c=
+0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#=
+a0b0c0,#a0b0c0,#a0b0c0,#98b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0c0,#98b0c0,#98b=
+0c0,#a0b0c0,#98b0c0,#98b0b8,#98a8c0,#98a8c0,#98a8c0,#98a8c0,#98a8c0,#98b0c0=
+,#98b0c0,#98b0c0,#90a8c0,#88a0b8,#80a0b0,#8098b0,#8098b0,#80a0c0,#88a8c0,#8=
+8a8c8,#90b8c8,#a0c0d8,#a0b8d0,#a8b8d8,#a8c0d8,#a0c0d8,#a0b8d0,#a0b0c8,#98a8=
+b8,#90a0b0,#8890a0,#808898,#687080,#687080,#707888,#808898,#8890a0,#9098a8,=
+#a0a0b0,#788088,#788088,#787888,#787888,#787880,#787880,#788088,#808088,#80=
+8088,#808088,#788090,#788090,#808090,#808090,#808890,#808890,#808898,#80889=
+8,#788898,#8898b0,#b0c0d8,#b8d0e8,#b0d0e8,#80b0c8,#6898b8,#78a8c8,#90b8d8,#=
+98b8d8,#98a8c8,#8098b8,#7898b0,#7898b0,#7098b0,#7898b0,#78a0b8,#88a8c0,#90b=
+0c8,#98b8d8,#a0c0e0,#a8c0e0,#b8d0f0,#b8d0f0,#b8d0f0,#b0d0f8,#a8c8f0,#98b8d8=
+,#98b0c8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#98a8b8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#98a8b8,#90a8c0,#90a8c8,#98b0c8,#98b0c0,#98b0c0,#98=
+b0c8,#a0b8c8,#a0b8d0,#a0b8d0,#98b8c8,#90a8c0,#90a8c0,#88a0b8,#88a0b8,#88a0b=
+8,#88a0b8,#88a0b8,#88a0b8,#88a0b0,#88a0b0,#88a0b0,#90a8b8,#88a0b8,#90a8b8,#=
+90a8b8,#90a8b8,#98b0b8,#90b0b8,#90a8b8,#90a8b8,#88a0b0,#90a8c0,#90a8b8,#90a=
+8b8,#90a0b8,#88a8b8,#90a8b8,#90a8c0,#88a0b8,#88a0b8,#88a0b0,#8098a8,#8098a8=
+,#8098b0,#7898a8,#7090a8,#7090a0,#7090a0,#708898,#788898,#7890b0,#7890b0,#7=
+890b0,#789098,#809898,#809098,#8090a0,#8090a0,#809098,#789098,#8090a0,#8090=
+a0,#8898a8,#90a0b0,#90a0b0,#90a0b8,#a0b0c0,#a0b0c8,#a0b0c8,#a8c0d0,#a8c0d8,=
+#b0c8e8,#a8c0e0,#98b8d0,#98b0d0,#a0b8d8,#a0b8d8,#a0b8d0,#a0b8d0,#a0b8d0,#a0=
+b8d0,#98b8d0,#98b0d0,#98b0d0,#90b0d0,#90b0d0,#98b0d0,#98b8d8,#98b0d0,#98b0d=
+0,#98b0d0,#a0b8e0,#b0c8f0,#b8d0e8,#b0d0e8,#80a8c8,#6898b8,#80b0d0,#90b8d8,#=
+98b8d8,#90b0d0,#90a8c8,#88a8c8,#88a8c8,#88a8c8,#88a8c8,#90a8c8,#90a8c8,#90b=
+0c8,#90b0c8,#90b0c8,#90b0c8,#90b0d0,#98b0d0,#98b8d8,#98c0d0,#98b8d8,#a0b8e0=
+,#a8b8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0c0d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0c0d8,#b0c0e8,#a8c0e0,#a8c0e0,#b0c0e0,#a8c0e0,#a0=
+c0d8,#a0c0d8,#a0c0d8,#a0c0d8,#a0c0e0,#a8c0e0,#a8c0e0,#a8c0e0,#a8c0e0,#a8c0e=
+0,#a0c0d8,#a0b8d8,#a0b8d0,#98b8c8,#98b8c8,#98b0c8,#a0b8d0,#98b0c0,#98b0c8,#=
+a0b8c8,#98b8c0,#a8c8d0,#b0c8d8,#a8b8d0,#8098a8,#607888,#688898,#7088a0,#709=
+0a8,#7090a8,#6888a0,#607898,#507088,#486880,#405870,#385068,#304860,#384860=
+,#284060,#304860,#406078,#607890,#506078,#405060,#485868,#587088,#587088,#4=
+05068,#505860,#606868,#808080,#888890,#888890,#888888,#889090,#889098,#8890=
+98,#808890,#788090,#808890,#888898,#8890a0,#a0b0b8,#b8c8d8,#c0d0d8,#c0d0e0,=
+#b8c8e0,#a8b8d8,#a8b8d0,#a0b0c8,#98a8c0,#98a8c0,#98a8c0,#98a8c0,#98a8c0,#98=
+a8c0,#98a8c0,#98a0b8,#90a0b8,#90a0b8,#88a0b8,#88a0b8,#8898b8,#8898b0,#8898b=
+8,#8098b8,#90a8c8,#a8c8e8,#b8d8e8,#b0d8f0,#80b0c8,#6898b8,#78a8c8,#88b0d8,#=
+90b0d0,#90a8c8,#88a0c0,#8098b8,#7898b8,#7890b0,#7890b0,#7898b8,#7898b0,#789=
+8b0,#7898b0,#7898b0,#7898b0,#8098b8,#8098b8,#8098b8,#78a0b0,#80a0c0,#80a0c0=
+,#8090a8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506080" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506080,#506898,#506898,#506898,#586898,#586898,#58=
+7098,#5870a0,#5870a0,#5870a0,#5870a0,#5870a0,#6078a8,#6078a8,#5870a0,#58689=
+8,#506090,#486080,#485878,#485870,#485868,#485868,#485868,#485868,#405068,#=
+405868,#405868,#405068,#405870,#486078,#506880,#607890,#6888a0,#6890a8,#689=
+0b0,#6888b0,#6080a8,#507898,#486890,#486888,#385870,#304860,#304060,#304058=
+,#284058,#304060,#485870,#607088,#506070,#485868,#486078,#7898b8,#7890b0,#4=
+05068,#506060,#707870,#908888,#908088,#908890,#888080,#787870,#686868,#6060=
+60,#605860,#605860,#605860,#585858,#585860,#686068,#707078,#787880,#808088,=
+#887878,#787068,#787070,#787068,#787068,#787070,#807070,#807070,#807870,#80=
+7870,#807870,#807068,#807068,#787070,#787070,#787068,#787068,#787068,#80787=
+8,#807880,#909098,#c8c8d8,#c0d8f0,#b8d8f0,#80b0c8,#6090b0,#70a0c0,#88b8d8,#=
+98b8d8,#98b0d0,#88a0b8,#7090a8,#6888a0,#7890a8,#7890a8,#8098b0,#80a0b8,#80a=
+0b8,#8098b8,#7898b0,#8098b0,#80a0b8,#80a0b8,#8098b0,#80a0b0,#80a0b8,#8098b8=
+,#8098b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#486080" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#486080,#506890,#506898,#5870a0,#6070a0,#6078a0,#60=
+78a0,#6070a0,#5870a0,#5868a0,#5868a0,#5868a0,#5870a0,#5870a0,#5870a0,#58689=
+8,#506090,#505880,#485878,#485068,#485868,#485868,#485868,#485068,#405068,#=
+384860,#384860,#384860,#405070,#506888,#6880a0,#7090a8,#7898b0,#7898b8,#709=
+0b0,#6890b0,#6888a8,#5878a0,#507098,#486088,#405878,#304860,#304058,#304058=
+,#304058,#304058,#485870,#586878,#485060,#405060,#507090,#7898c0,#7090b8,#5=
+06080,#586870,#788080,#888888,#888890,#787880,#787878,#888888,#888890,#8888=
+90,#888890,#808088,#808080,#787878,#686870,#505058,#484850,#484850,#484850,=
+#505058,#606060,#606068,#686868,#686868,#686870,#686870,#686870,#686870,#68=
+6870,#686870,#707068,#687070,#687070,#687070,#707070,#707070,#686868,#70707=
+8,#687080,#788090,#b0c0d0,#b8d0e8,#b0d0f0,#88b0d0,#6098b8,#70a0c8,#80b0d0,#=
+88b0d0,#88a8c8,#8098b8,#7088a0,#608098,#688098,#7088a0,#7090a8,#7898b0,#789=
+8b0,#7898b8,#80a0b8,#88a0c0,#88a8c0,#88a0b8,#80a0b0,#80a0b0,#8098b8,#8098b8=
+,#8098b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506080" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506080,#506898,#507098,#5070a0,#587098,#587098,#58=
+70a0,#5870a0,#5870a0,#5870a0,#5870a0,#5870a0,#5878a8,#5878a8,#5878a0,#5870a=
+0,#506890,#506080,#485870,#405868,#405060,#405060,#485860,#405060,#384860,#=
+384860,#384860,#385070,#506888,#6880a0,#7088a8,#7898b0,#7898b8,#78a0b8,#709=
+0b0,#6888a8,#6888a8,#607898,#507090,#486080,#405070,#304060,#283850,#283848=
+,#283848,#283848,#485868,#485860,#405050,#384850,#507890,#7898c0,#7898c0,#6=
+88098,#586870,#788080,#808088,#808088,#787888,#788080,#687078,#606878,#6068=
+70,#505868,#485060,#404858,#384050,#384050,#384050,#384050,#384048,#383848,=
+#303848,#303850,#303848,#303848,#384050,#384058,#384050,#384050,#384050,#38=
+4050,#384050,#304050,#384050,#384050,#384050,#404850,#484850,#505058,#50506=
+0,#485068,#506078,#98a8c0,#a8c0d8,#a0c8e0,#80b0d0,#6098b8,#68a0c8,#78b0d0,#=
+88b0d0,#88a8c8,#7898b0,#6888a0,#608098,#6888a0,#7090a8,#7890b0,#7890b0,#789=
+8b8,#80a0c0,#88a8c8,#90b0d0,#90b0c8,#88a8c0,#80a0b8,#80a0b0,#80a0b8,#88a0b8=
+,#8898b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506088" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506088,#5068a0,#5070a0,#5070a0,#5878a8,#5878a8,#58=
+78a8,#5878a8,#5878a8,#5878a8,#6078a8,#6080b0,#6880b0,#6880b0,#6080b0,#5878a=
+8,#507098,#506088,#486078,#485868,#485060,#485060,#405058,#405060,#384860,#=
+304868,#385070,#405880,#507090,#6080a8,#6088b0,#6090b0,#6890b8,#6088a8,#608=
+8a8,#5880a0,#5880a8,#5078a8,#5078a0,#507090,#406080,#385068,#384860,#304050=
+,#283850,#283850,#485868,#485868,#404850,#384850,#506080,#687898,#586888,#4=
+85878,#405070,#384868,#384060,#384058,#384050,#304850,#304850,#384050,#3840=
+58,#404858,#404860,#404860,#485060,#485060,#485060,#484858,#485058,#505060,=
+#485060,#505060,#505860,#505868,#505868,#505868,#505868,#485060,#404858,#38=
+4858,#384858,#404858,#404858,#404858,#485060,#485060,#505860,#505860,#58586=
+8,#505868,#586880,#90a0b8,#a8c0d8,#a0c0e0,#80b0d0,#6098c0,#70a0c8,#80b0d8,#=
+88b0d0,#80a0c0,#7090a8,#608098,#587898,#608098,#6888a0,#6888a8,#6888a8,#688=
+8b0,#7090b8,#7898c0,#80a8c8,#88a8c8,#80a0c0,#7898b8,#80a0b8,#80a0c8,#88a0c8=
+,#90a0c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506088" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506088,#5068a0,#5870a0,#5878a0,#5878a8,#5878a8,#58=
+78a8,#5878a8,#5878a8,#5878a8,#6078a8,#6080b0,#6080b0,#6080b0,#6080b0,#5878a=
+8,#5870a0,#506890,#486080,#485870,#485868,#485860,#485060,#405060,#385068,#=
+405070,#405870,#486080,#486888,#487098,#4878a0,#4878a8,#4878a8,#4878a0,#507=
+8a8,#5880b0,#6088b8,#6090b8,#6890b8,#6890b0,#6080a0,#607890,#587088,#506878=
+,#485868,#405060,#505870,#586070,#485058,#404858,#485870,#384860,#304858,#3=
+84860,#384858,#404860,#485060,#505868,#586070,#586870,#607078,#606878,#6068=
+70,#506068,#485860,#405060,#405058,#485860,#485060,#485060,#485060,#505860,=
+#505868,#586070,#606870,#687078,#687880,#707880,#707888,#708088,#707880,#68=
+7078,#607078,#606870,#606870,#606870,#606870,#606870,#686870,#686870,#68687=
+0,#586870,#607080,#88a0b0,#a0b8d0,#98c0e0,#80b0d0,#68a0c0,#70a8d0,#88b8d8,#=
+88b0d0,#88a8c8,#80a0b8,#7090b0,#6888a8,#6888a0,#7090a8,#7090a8,#7090a8,#709=
+0b0,#7898b8,#80a0c0,#80a0c0,#80a0b8,#80a0b8,#80a0b8,#80a0b8,#88a8c8,#98b0d0=
+,#98b0c8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506088" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506088,#5070a0,#5070a0,#5878a0,#5878a8,#5878a8,#58=
+78a8,#5870a0,#5870a0,#5878a0,#6080a8,#6080a8,#6080a8,#6080a8,#6080b0,#6080a=
+8,#5870a0,#586890,#506080,#486070,#485868,#485860,#485060,#405060,#405068,#=
+485870,#485870,#406078,#406080,#406890,#386898,#386098,#3868a0,#4070a8,#507=
+8b0,#6088b8,#6090b8,#6898c0,#6898c0,#6898c0,#6890b0,#6880a0,#607090,#586880=
+,#486070,#405868,#586878,#606878,#505860,#404858,#485868,#304048,#506068,#4=
+85860,#506068,#687880,#687078,#687078,#687078,#607070,#607070,#606068,#5058=
+58,#404850,#404858,#405060,#485060,#405060,#384858,#384858,#384858,#405060,=
+#505868,#506068,#586870,#606878,#687078,#687078,#687878,#708080,#788080,#70=
+7878,#707878,#707878,#687078,#687078,#606870,#606868,#606868,#686870,#68687=
+0,#606870,#606880,#8098a8,#98b0c8,#90b8d8,#78b0c8,#6898c0,#78a8d0,#88b8d8,#=
+90b8d8,#98b8d8,#98b8d0,#88a8c0,#7898b0,#7890a8,#7898b0,#7890b0,#7898b0,#789=
+8b8,#80a0c0,#88a8c0,#88a8c0,#88a8c0,#90a8c8,#90b0c8,#90a8c8,#88a8c8,#90a8d0=
+,#98b0c8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506890" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506890,#5070a0,#5070a0,#5878a0,#5878a8,#5878a8,#58=
+78a0,#5070a0,#5070a0,#5070a0,#5878a0,#6080a8,#6080a8,#6080a8,#6080b0,#6080a=
+8,#5878a0,#586890,#506080,#486070,#485868,#485860,#485060,#405060,#405060,#=
+385060,#385060,#385068,#385870,#385878,#305880,#305888,#386090,#386090,#486=
+898,#5878a0,#6080a8,#6080a8,#5880a8,#5880a0,#507090,#486080,#485870,#405868=
+,#385060,#384860,#486070,#607088,#607080,#485060,#505868,#586870,#90a0a8,#8=
+09098,#809090,#808888,#707880,#707078,#687070,#606870,#606868,#585860,#5058=
+60,#586068,#606878,#708090,#607080,#405060,#405060,#405068,#485068,#485868,=
+#505868,#506070,#505868,#586870,#607078,#687070,#687878,#707878,#808888,#80=
+8880,#788880,#788088,#788088,#707880,#606878,#586070,#606068,#686870,#68687=
+8,#606878,#586880,#7888a8,#90b0c8,#90b8d8,#78a8c8,#6098c0,#78a8d0,#88b0d8,#=
+90b0d0,#88a8c0,#7898b0,#7898a8,#7898b0,#7898b0,#7898a8,#7898a8,#7898b0,#80a=
+0b8,#80a0b8,#88a8c0,#88a8c0,#90a8c8,#90b0c8,#98b8d0,#b0c8e0,#98b8d8,#98b0d0=
+,#98a8c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#586890" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#586890,#5870a0,#5078a0,#5878a0,#6080a8,#6080a8,#58=
+78a8,#5878a0,#5070a0,#5878a0,#5878a0,#6080a8,#6080a8,#6080a8,#6080a8,#6080a=
+8,#5878a0,#506890,#506880,#486070,#485868,#485860,#485060,#485060,#404858,#=
+384850,#284048,#284048,#304050,#304058,#284058,#284860,#304868,#304868,#385=
+068,#405870,#486080,#486080,#486080,#405878,#385068,#304050,#283848,#283848=
+,#283848,#284050,#405870,#587890,#6880a0,#506880,#506078,#607080,#90a0a8,#8=
+8a0a0,#889898,#889890,#889088,#788080,#707878,#687078,#687070,#687070,#6870=
+70,#687070,#606870,#606878,#687080,#586070,#506068,#505868,#485860,#485060,=
+#586068,#505860,#505868,#586068,#606870,#687078,#607070,#707880,#788088,#78=
+8080,#788080,#788088,#708088,#708088,#607078,#586870,#606870,#606870,#60687=
+8,#506070,#506070,#688098,#88a8c0,#88b8d0,#78a8c8,#6898c0,#78a8d0,#90b8d8,#=
+90b0d0,#88a8c0,#80a0b8,#8098b0,#7898b0,#8098b0,#8098b0,#8098b0,#8098b0,#789=
+8b0,#8098b0,#80a0b8,#88a0b8,#90a8c0,#90a8c8,#98b0d0,#b0c8e0,#a0b8d8,#a8b8d8=
+,#a8b8d0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506888" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506888,#5870a0,#5878a8,#5880a0,#6080b0,#6080a8,#60=
+78a8,#5878a0,#5878a0,#6080a0,#6080a8,#6080a8,#6880a8,#6880a8,#6888a8,#6080a=
+8,#5878a0,#506890,#506880,#486070,#485868,#485860,#485060,#405060,#405058,#=
+384850,#284048,#283848,#303848,#283848,#283848,#283848,#284050,#284050,#304=
+858,#405060,#485070,#485878,#485878,#405870,#384860,#304050,#304048,#304048=
+,#283850,#284058,#405878,#607898,#7898b8,#6880a0,#506080,#687890,#90a0b0,#9=
+8b0b8,#90a0a0,#90a098,#909898,#889088,#808880,#788080,#708080,#707878,#7080=
+78,#788080,#788888,#788088,#708088,#708080,#687878,#687078,#606870,#606870,=
+#606870,#606870,#606870,#607070,#687078,#687078,#707880,#788088,#808890,#90=
+98a0,#809098,#809098,#788090,#708088,#708088,#607078,#606870,#586068,#60687=
+0,#607078,#607080,#708898,#80a8c0,#88b0d0,#78a8c8,#6898b8,#78b0d0,#88b8d8,#=
+90b0d0,#90a8c8,#88a0b8,#80a0b0,#80a0b0,#8098b0,#8098b0,#7898b0,#7890a8,#789=
+8b0,#8098b0,#80a0b8,#88a0c0,#90a8c8,#90a8c8,#a0b8d0,#b0c8e0,#a0b8d0,#a8c0e0=
+,#b0c0d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506078" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506078,#586888,#587098,#587898,#6078a0,#607898,#60=
+7898,#607898,#607898,#607898,#607898,#607898,#607898,#6878a0,#6078a0,#60789=
+8,#587090,#506888,#506080,#506078,#485868,#485060,#485060,#485060,#405058,#=
+384850,#304048,#283848,#283850,#303850,#303848,#303848,#303850,#304050,#304=
+058,#405068,#485870,#485870,#485878,#485870,#385068,#304058,#304058,#304058=
+,#284058,#304860,#406078,#6080a0,#80a0d0,#7898c0,#6078a8,#6880a0,#8098a8,#9=
+8a8b8,#9098a0,#989898,#909090,#888888,#808888,#809090,#809090,#889090,#8088=
+90,#808888,#788888,#788088,#788088,#788088,#788088,#707880,#707880,#687078,=
+#687078,#687078,#687078,#687078,#707880,#707880,#808890,#98a0b0,#9098a0,#68=
+7078,#686878,#606870,#607078,#8898a8,#8898a8,#788090,#687078,#687078,#60707=
+8,#607078,#606878,#788898,#80a8c0,#80b0c8,#70a0c0,#6098b8,#78a8c8,#88b0d0,#=
+90b0d0,#90a8c0,#88a0b8,#80a0b0,#8098b0,#7898a0,#7890a0,#7890a0,#7890a8,#789=
+0a8,#7890b0,#8098b8,#88a0c0,#90a8c8,#98b0d0,#a0b8d8,#a8c0e0,#a8b8d8,#a8c0d8=
+,#b0c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#506070" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#506070,#506880,#586888,#587088,#587088,#586888,#58=
+6880,#586880,#506880,#506880,#506880,#586880,#586888,#586888,#586888,#50688=
+0,#506080,#486078,#506078,#506070,#505868,#485868,#485060,#404858,#404858,#=
+384858,#304050,#303848,#283848,#303848,#304050,#304050,#304050,#283848,#304=
+050,#384860,#485870,#485878,#486078,#485878,#405068,#304060,#284058,#304058=
+,#284858,#385068,#486080,#6080a8,#88b0d8,#88a8d8,#6078a8,#7890b8,#8090b0,#9=
+0a0b0,#889098,#989898,#989098,#909090,#909090,#909898,#909898,#889098,#8890=
+90,#808888,#788888,#788888,#788888,#788088,#707880,#707878,#707078,#707078,=
+#707078,#707078,#707878,#787880,#788080,#788088,#909898,#909898,#687070,#78=
+7880,#687070,#686870,#707080,#8890a0,#8890a0,#808898,#889098,#808898,#78808=
+8,#687880,#607078,#708898,#80a8c0,#80b0c8,#70a0c0,#6098b8,#70a0c0,#88b0d0,#=
+90a8c8,#88a0b8,#8098b0,#7890a8,#7890a0,#7890a0,#7888a0,#708898,#7088a0,#708=
+8a0,#7088a8,#8098b0,#88a0b8,#98b0c8,#98b0d0,#a0b8d8,#a8c0d8,#a8c0d8,#b0c8e0=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#586870" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#586870,#586878,#587080,#587080,#607078,#586878,#58=
+6878,#586878,#506078,#506070,#485870,#485870,#485870,#485870,#485870,#48587=
+0,#485868,#485868,#485868,#485868,#485060,#485060,#404858,#404858,#404858,#=
+384050,#303848,#283848,#283840,#283840,#283840,#283840,#283848,#283848,#283=
+850,#384860,#405870,#485870,#485878,#405878,#385068,#284058,#284058,#284058=
+,#284058,#305068,#486080,#6080a8,#88a8d0,#90b0d8,#6878a0,#7890b8,#8098b8,#8=
+090a8,#9098a8,#909898,#989090,#908888,#909090,#9898a0,#9898a0,#9098a0,#8890=
+98,#889090,#788888,#788088,#788080,#788080,#787880,#787880,#787880,#787878,=
+#787878,#787878,#787878,#808880,#808880,#888888,#888888,#888880,#808078,#78=
+7878,#787070,#787078,#787078,#707078,#808890,#888890,#808088,#808088,#80889=
+0,#808890,#708090,#7890a0,#80a8b8,#80a8c0,#70a0c0,#6098b8,#70a0c0,#80a8c0,#=
+80a0b8,#8098b0,#8098a8,#7890a8,#7890a0,#708898,#708898,#708898,#708098,#708=
+098,#7088a0,#8090a8,#88a0b8,#98a8c8,#a0b0d0,#a0b8d0,#a8b8d8,#a8c0e0,#b0c8e0=
+,#b8d0e0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#607078" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#607078,#607080,#607880,#687888,#687888,#607880,#60=
+7080,#607080,#586878,#506070,#485868,#485868,#485868,#485868,#405868,#40506=
+8,#405060,#405060,#405060,#405060,#405058,#405058,#404858,#384858,#384050,#=
+304050,#283848,#283040,#283840,#283040,#203040,#203040,#203040,#203040,#283=
+848,#384858,#405068,#405870,#405870,#405070,#384860,#283850,#203850,#283850=
+,#284058,#284058,#406078,#607898,#8098c0,#88a0c8,#687890,#7888a8,#8898b0,#7=
+88898,#9098a0,#909890,#888880,#908880,#909088,#909098,#a0a0b0,#98a0a8,#9098=
+a0,#889898,#889098,#808890,#788088,#788088,#808080,#808080,#808080,#808080,=
+#808080,#787878,#808078,#888888,#808078,#808880,#808080,#808078,#807878,#80=
+7878,#807870,#807870,#807878,#808078,#707078,#707078,#787878,#707078,#70787=
+8,#707888,#708088,#8090a0,#88a8c0,#80a8c8,#78a0c0,#6098b0,#68a0b8,#78a0b8,#=
+8098b0,#8090a8,#7890a8,#7890a0,#7090a0,#788898,#708898,#708098,#688090,#688=
+090,#708898,#8090a8,#88a0b8,#98b0c8,#a0b0d0,#a0b8d0,#a0b0d0,#a8c0d8,#b0c8e0=
+,#b8d0e0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#708088" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#708088,#708098,#708898,#708898,#708890,#688090,#68=
+8088,#607888,#607080,#586878,#506070,#506070,#506078,#506878,#506878,#50687=
+8,#506878,#506070,#506070,#506068,#506070,#506070,#506070,#506068,#405060,#=
+385058,#384850,#304050,#304050,#303848,#283848,#283848,#283848,#283848,#284=
+048,#304858,#385060,#385060,#405060,#405060,#384858,#284050,#283850,#284050=
+,#284050,#284058,#405870,#587090,#7088a8,#8090b0,#607080,#788898,#8898a8,#9=
+8a8b8,#b0b8c0,#989898,#909080,#888878,#889088,#909898,#b8c0c8,#b8c0c8,#a8b0=
+b8,#a0a8b0,#98a0a8,#909898,#888890,#888890,#888888,#808080,#808080,#808080,=
+#787878,#807880,#787878,#787870,#787878,#908888,#909088,#908880,#888880,#88=
+7870,#807870,#887870,#888070,#888880,#888888,#787878,#707070,#707070,#78787=
+8,#707078,#707880,#808898,#88a8c0,#80a8c0,#78a8c0,#6098b0,#70a0b8,#78a0b8,#=
+8098b0,#8098a8,#8098a8,#8090a8,#7890a8,#7890a0,#788898,#708898,#708090,#708=
+090,#708898,#7890a0,#8098a8,#90a8b8,#98b0c8,#a0b0d0,#a0b8d0,#a8c0d8,#b0c0d8=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#90a8b0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#90a8b0,#90a8b8,#90a8b8,#90a8b8,#90a8b0,#90a0b0,#88=
+a0b0,#88a0b0,#88a0a8,#8898a8,#8098a8,#8898a8,#8898a8,#88a0a8,#88a0b0,#88a0b=
+0,#88a0b0,#8898a8,#8098a8,#8090a0,#8090a0,#8090a0,#8098a0,#8090a0,#7890a0,#=
+788898,#708090,#688088,#687888,#607080,#587080,#586878,#586878,#506878,#506=
+878,#506878,#586878,#586878,#586878,#506878,#506078,#506078,#506070,#506070=
+,#485870,#506078,#586880,#708098,#90a0b0,#98a8b8,#708088,#90a0a8,#90a0a8,#9=
+8a8b0,#b8c0c8,#b0a8b0,#908890,#908880,#908880,#888078,#888880,#888888,#9090=
+90,#909898,#909898,#909098,#909090,#888888,#888088,#888088,#808080,#807878,=
+#787070,#787870,#807878,#888078,#989088,#a09890,#a09898,#a09890,#989088,#88=
+8078,#807878,#807878,#808078,#888080,#888880,#888880,#808078,#807870,#70707=
+0,#686870,#687070,#788090,#88a8b8,#88b0c8,#78a8c0,#6098b8,#70a0c0,#78a0b8,#=
+7898b0,#7898a8,#7890a8,#7890b0,#7890b0,#7890a8,#7090a8,#7088a0,#708898,#708=
+898,#788898,#7890a0,#8898b0,#90a0b8,#98a8c0,#a0b0c8,#a0b0d0,#a0b8d8,#a8b8d8=
+,#b0c0d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a8b8c8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a8b8c8,#a8b8d0,#a8b8d0,#a8b8c8,#a8b8c8,#a8b8c8,#a8=
+b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8c0c8,#a8c0c8,#a8c0c=
+8,#a8c0d0,#a8c0d0,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#=
+a0b8c8,#a0b0c0,#a0b0c0,#98b0c0,#98a8b8,#98a8b8,#90a8b8,#90a8b8,#98a8b8,#90a=
+8b8,#90a8b8,#90a8b0,#90a8b0,#90a8b0,#90a0b0,#90a0b0,#90a8b8,#98a8b8,#98a8b8=
+,#a0b0c0,#a8b8c8,#b0c0d0,#b0c0d0,#a8c0d0,#9098a8,#788088,#a0b0b8,#98a0b0,#a=
+0b0c0,#b8c0d0,#b8b8c0,#909090,#988888,#908880,#988880,#908880,#908880,#9088=
+80,#908880,#908880,#908880,#908880,#888080,#888078,#887870,#807870,#807870,=
+#807870,#888078,#a09890,#a8a098,#a09890,#908880,#989088,#b8b0a8,#a8a098,#90=
+8880,#888078,#888078,#888078,#888080,#787870,#807878,#888880,#888080,#88808=
+0,#707078,#686870,#788090,#88a8b8,#88a8c8,#78a0c0,#6098b8,#70a0b8,#78a0b8,#=
+7890a8,#7890a0,#7890a0,#7890a8,#7890a8,#7890a8,#7088a0,#7088a0,#708898,#788=
+898,#7888a0,#8090a0,#8090a8,#8898b0,#90a0c0,#98a8c8,#a0b0c8,#a0b0d8,#a0b0d0=
+,#a0b0c8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0c0c8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0c0c8,#a8c0d0,#a8c0d0,#b0c0d0,#b0c0d8,#b8c8d8,#b8=
+c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d=
+8,#b0c8d8,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d8,#=
+b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#a8c0d0,#a8b8c8,#a8b8c8,#a8b8c8,#a8b8c8,#a8b=
+8c8,#a8b8c8,#a8b8c8,#a8c0d0,#b0c0d0,#b0c8d8,#b8c8d8,#c0d0e0,#c0d0e0,#c0d0e0=
+,#c0d0e0,#b8c8d8,#a8b8c8,#a0b0c0,#a0b0c0,#788898,#9098a8,#a0a8b8,#98a0b0,#a=
+8b8c8,#b8c0d0,#b8b8c0,#a8a0a0,#908880,#988880,#988880,#989080,#989080,#9890=
+80,#989080,#989080,#988880,#989080,#908880,#908078,#888070,#888070,#908070,=
+#888078,#908878,#908878,#988880,#908878,#888070,#807870,#989088,#b0a8a0,#a8=
+a098,#989088,#988880,#807870,#686060,#686060,#686060,#787068,#787070,#78707=
+0,#706868,#706870,#808090,#80a0b8,#80a8c0,#78a0c0,#6090b0,#7098b8,#7898b0,#=
+7890a8,#7890a0,#8090a0,#8090a8,#8090a8,#7890a8,#7088a0,#708898,#708898,#788=
+8a0,#7890a0,#8090a0,#8090a8,#8898b0,#90a0c0,#98b0c8,#a0b8d0,#a8b8d8,#a0b8d8=
+,#a0b0c8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8e0,#c0c8d8,#c0d0e0,#c0=
+d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8c8d=
+8,#b0c0d0,#b0c0d0,#a8b8d0,#a8b8c8,#a8c0d0,#b0c0d0,#b0c0d8,#b8c8d8,#b8c8d8,#=
+b8c8d8,#b0c0d8,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c=
+0d0,#b8c8d8,#c0d0e0,#c0d0e0,#c8d8e8,#c0d0e0,#c0d0e0,#b8d0d8,#b8c8d8,#b0c0d0=
+,#b0b8c8,#a0b0c0,#98a8b8,#a0b0c0,#a0b0b8,#788890,#a8b0b8,#9098a8,#98a8b8,#b=
+0c0d0,#b0b8d0,#b0b8c0,#b0a8b0,#989090,#989088,#988880,#989080,#989080,#9890=
+80,#989088,#989088,#989088,#989088,#908880,#908878,#888878,#888078,#908078,=
+#908878,#908078,#888070,#888070,#888070,#888070,#888078,#888078,#888078,#88=
+8070,#887870,#807070,#786860,#786868,#706868,#686060,#706060,#706868,#78686=
+8,#787070,#706870,#808088,#88a0b8,#88a8c8,#78a0c0,#6090b0,#7098b8,#7898b0,#=
+7890a0,#7888a0,#788898,#8090a8,#8090a8,#7890a8,#7888a0,#708898,#788898,#788=
+898,#7888a0,#8090a0,#8090a8,#8898b0,#90a8c0,#a0b0c8,#a0b8d0,#a0b8d8,#a8b8d8=
+,#a0b0c8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c8d8e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c8d8e0,#c0d8e0,#c0d8e0,#c8d8e0,#c8d8e0,#c8d8e0,#c8=
+d8e0,#d0e0e8,#d0e0e8,#c8e0e8,#c8e0e8,#d0e0e8,#c8d8e8,#c8d8e8,#c8d8e8,#c0d0e=
+0,#c0d0d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#c0d0e0,#c0d0e0,#c0d0e0,#=
+c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8c8d8,#b8c8d8,#b8c8d8,#c0d0e0,#c8d8e8,#c8d=
+8e8,#c8d8e8,#c8d8e8,#c0d0e0,#b8c8d8,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0b8c8=
+,#a0b0c0,#a0b0c0,#a0b0c0,#a0b0b8,#8890a0,#98a8b0,#a8b0b8,#a0a8b8,#a8b0c8,#a=
+8b8c8,#b0c0d0,#b0b8c8,#b8b0b8,#a09898,#989088,#a09080,#a09080,#a09088,#a090=
+88,#a09088,#a09088,#989088,#989088,#989088,#908880,#908880,#908880,#988880,=
+#908878,#908878,#888070,#888070,#887870,#887870,#887870,#807068,#807068,#80=
+6868,#786860,#806860,#786860,#786868,#786868,#786870,#786868,#786868,#70706=
+8,#707070,#707070,#808890,#88a8c0,#88b0c8,#78a0c0,#6090b0,#7098b8,#7898b0,#=
+7090a0,#788898,#788898,#7888a0,#7888a0,#788898,#708898,#708898,#708898,#788=
+898,#788898,#7888a0,#8090a8,#8898b0,#90a0c0,#98a8c8,#98a8c8,#98b0d0,#a0b0d0=
+,#98a8c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#d0e0e8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#d0e0e8,#d0e0e8,#c8e0e8,#d0e0e0,#d0e0e0,#d0e0e0,#d0=
+d8e0,#d0e0e8,#d0e0e8,#d0e0e8,#d0d8e8,#d0d8e8,#d0d8e8,#d0e0e8,#d0e0e8,#d0d8e=
+8,#c8d8e0,#c8d8e0,#c0d0e0,#c0d0e0,#c8d0e0,#c8d8e0,#c8d8e8,#c8d8e8,#c8d8e0,#=
+c8d8e0,#c8d8e0,#c8d8e0,#c0d0e0,#c8d8e8,#c8d8e8,#d0e0f0,#d0e0f0,#c8d0e8,#b8c=
+8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b0c0d0,#a8b8c8,#a0b0c8,#a8b0c8,#a8b0c8,#a0a8c0=
+,#98a8b8,#a0a8b8,#a0b0c0,#a0a8b8,#9098a8,#98a8b0,#a8b0b8,#a8b0c0,#a8b0c8,#a=
+8b8d0,#b0b8d0,#b0b0c0,#b0b0b0,#a8a8a0,#a09090,#a09080,#a89088,#a09088,#a090=
+88,#a09088,#a09088,#a09088,#989088,#989088,#989080,#989080,#989080,#988880,=
+#908878,#908878,#908878,#888078,#888070,#887870,#887870,#807068,#807068,#80=
+6868,#806868,#806860,#806860,#786868,#786870,#787070,#787068,#787070,#78707=
+0,#787870,#707878,#809090,#88a8c0,#88b0c8,#78a0c0,#6090b0,#7098b8,#7898b0,#=
+708898,#788898,#788090,#788898,#7888a0,#708098,#708090,#708098,#708090,#788=
+898,#788898,#7888a0,#8090a0,#8090a8,#8898b8,#90a0c0,#8898b0,#8898b8,#a8b8d8=
+,#c8d8f0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#d0e0e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#d0e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0d8e0,#d0d8e0,#d0=
+e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0e0e8,#d0e0e8,#d0e0e8,#d0e0e8,#d0e0e8,#d0e0e=
+8,#d0e0e8,#d0e0e8,#d0e0e8,#d0d8e8,#d0d8e0,#d0d8e0,#c8d8e0,#c8d8e0,#c8d8e0,#=
+c8d8e0,#c8d8e0,#c8d8e0,#c8d8e0,#c8d8e8,#d0e0f0,#d0e0f0,#c8d8e8,#c0c8e0,#b0c=
+0d0,#b8c8d8,#b8c8d8,#b8c8d8,#b0b8c8,#a8b0c0,#a0a8b8,#a0b0c0,#a0b0c0,#98a8b8=
+,#90a0b0,#98a0b0,#b0b8c8,#a0a8b0,#a0a8b0,#a0b0b8,#a0b8c0,#c8a8b0,#c0b0b0,#b=
+8b0b0,#d8a0b0,#e0a8a0,#e0a8a8,#d8a0a0,#c89890,#b89078,#b89078,#c88880,#c888=
+80,#c88878,#c89078,#c89078,#b88878,#b08878,#a89080,#988880,#a09080,#a89888,=
+#a89898,#a89898,#a09890,#a09090,#908888,#908888,#908888,#908888,#988888,#88=
+8080,#807878,#807070,#787070,#787070,#787070,#787070,#807070,#807070,#80707=
+8,#787880,#707880,#8890a0,#90a8c0,#80b0c8,#70a8c0,#6098b8,#7090b8,#7890b0,#=
+708898,#708898,#708898,#788898,#788098,#708890,#708090,#708090,#788090,#788=
+098,#788098,#788898,#8090a0,#7890a8,#8098b0,#98a8c0,#c0d0e8,#d8e8f8,#d0e8f8=
+,#d8e8f0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#e0e8e8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#e0e8e8,#d8e8e8,#d8e8e8,#d8e8e8,#d8e8e8,#d8e0e8,#d8=
+e0e8,#d8e0e8,#d8e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0e0e=
+0,#d0e0e0,#d0e0e8,#d0e0e8,#d0d8e0,#d0d8e0,#d0d8e0,#c8d8e0,#c8d8e0,#c8d8e0,#=
+c8d8e0,#c8d8e0,#c8d8e0,#c8d8e8,#c8e0e8,#c8d8e8,#c0d0e0,#c0d0e0,#b8c8d8,#b0c=
+0d0,#b0c0d0,#b8c8d8,#b8c8d8,#b0b8c8,#a0b0c0,#a0a8b8,#a0a8b8,#a0a8c0,#98a8b8=
+,#90a0b0,#90a0b0,#9098a8,#98a0a8,#b0b0c0,#b8b0c0,#b09088,#b02830,#c01828,#d=
+81830,#e00820,#d81010,#d81010,#e01018,#e01018,#f00808,#f00808,#e80810,#e008=
+10,#e01018,#e01018,#d81018,#d00810,#c81018,#b02820,#b06050,#988878,#888078,=
+#908888,#988888,#888080,#706068,#707070,#989098,#909098,#9898a0,#9090a0,#90=
+9098,#888890,#909098,#909098,#888890,#787880,#808088,#807878,#787078,#78707=
+8,#787880,#788088,#8898a8,#90a8c0,#88b0c8,#70a8c0,#6098b8,#6890b0,#7890b0,#=
+708898,#708898,#708890,#788898,#788098,#788898,#788090,#788090,#788098,#788=
+898,#788898,#7888a0,#90a0b8,#b0c8e0,#c8e0f8,#c8e0f8,#d0e0f8,#d0e0f8,#c8e0f0=
+,#c8d8e8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#f0f8f0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#e8=
+f8f0,#e8f8f0,#e8f0f0,#e8f0f0,#e0f0f0,#e0e8e8,#e0e8e8,#e0e8e8,#e0e8e8,#e0e8e=
+8,#e0e8e8,#e0e8e8,#d8e8e8,#d8e0e8,#d8e0e0,#d0e0e0,#d0e0e0,#d0e0e0,#d0d8e0,#=
+c8d8e0,#d0d8e8,#d0d8e8,#c8e0e8,#c8d8e8,#c8d8e0,#c0d0e0,#c0d0e0,#b8c8d8,#b0c=
+0d0,#b8c0d8,#b8c8d8,#b8c8d8,#b0c0d0,#a8b8c8,#a0a8c0,#a0b0c0,#a0b0c0,#98a8b8=
+,#98a8b8,#90a0b0,#9098a8,#98a0a8,#b0a8b8,#c898a8,#e02830,#f00008,#f00808,#f=
+80800,#ff0000,#ff0000,#f80800,#f00808,#d81010,#f80010,#ff0008,#f80000,#ff00=
+00,#ff0808,#f00800,#f00808,#f80808,#f80800,#f00800,#b82820,#986868,#806870,=
+#705850,#685050,#504040,#584048,#706060,#685860,#787078,#787080,#808090,#78=
+7888,#787888,#787880,#707078,#707078,#686870,#585860,#585058,#505050,#50485=
+0,#505058,#505058,#707888,#88a0b8,#88b0c8,#70a0c0,#6098b8,#7090b8,#7890b0,#=
+7088a0,#708898,#708890,#708090,#788098,#788098,#708090,#788098,#788898,#809=
+0a8,#a8b8d0,#c8d8f0,#d0e0f8,#d0e8ff,#c8e0f8,#c8e0f8,#c8d8f0,#c0d8e8,#b8d0e0=
+,#b0c0d0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#f0f8f8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#f0f8f8,#f0f8f0,#f0f8f0,#f0f8f0,#f8f8f0,#f0f8f8,#f0=
+f8f8,#f0f8f0,#f0f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f=
+0,#e8f8f0,#e8f0f0,#e8f0f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f0f0,#e0e8f0,#=
+d8e8e8,#d8e0e8,#d0d8e8,#c8d8e8,#c8d8e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8c8d8,#b0c=
+0d0,#b8c0d0,#b8c8d8,#c0c8d8,#b8c0d8,#a8b8d0,#a8b0c8,#a8b0c8,#a8b0c0,#98a8b8=
+,#98a8b8,#90a8b0,#90a0a8,#a0a0a8,#b0a0b0,#c88898,#e01818,#f80000,#ff0000,#f=
+f0000,#ff0000,#f80808,#e01008,#d84838,#f8d0c0,#e09890,#c83038,#e00818,#ff08=
+08,#f80000,#ff0000,#f80008,#f80008,#f80000,#f80000,#c82020,#b88080,#b09898,=
+#a08888,#908078,#887878,#806870,#706060,#706060,#685860,#685868,#706070,#70=
+6870,#706878,#706870,#686068,#686070,#605868,#585060,#605860,#686068,#70687=
+0,#686870,#686870,#808898,#90a8c0,#88b0d0,#68a0c0,#5890b0,#7090b8,#7890b0,#=
+7088a0,#708898,#708898,#788098,#7880a0,#708098,#7888a0,#90a0b8,#b8d0e0,#d0e=
+8f8,#d0e8ff,#c8e0f8,#c0d8f0,#c0d8f0,#b8d0e8,#b8d0e8,#b0c8e0,#a8c0d8,#a8b8d0=
+,#a0b0c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#f0f8f8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#f0f8f8,#f0f8f8,#f0f8f8,#f0f8f8,#f0f8f8,#f0f8f8,#f0=
+f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f=
+8,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#e8f8f0,#e8f8f8,#=
+e8f8f8,#e0f0f0,#d0e0e8,#c8d8e8,#c8d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0c8e0,#b8c=
+0d0,#b8c0d0,#b8c8d8,#c0c8d8,#b8c8d8,#b0c0d0,#a8b8c8,#a8b0c8,#a8b0c0,#98a8b8=
+,#90b0b8,#98b0c0,#a8b8c0,#b0b0b8,#b0a8b0,#c88098,#d81820,#f80000,#f80000,#f=
+80000,#f80000,#f80808,#e80008,#e84050,#f8e8e0,#fff8f0,#f8f0e8,#ffd0d8,#ff78=
+70,#f00808,#ff0800,#f80008,#f80010,#f80008,#f80000,#d02818,#c88870,#b0a098,=
+#b0a8a8,#b0a8a8,#a09898,#a09090,#988890,#887880,#887078,#807078,#806878,#80=
+6878,#806878,#807078,#807080,#807888,#908898,#9890a8,#9898a8,#9090a0,#88889=
+8,#788088,#788090,#8898a8,#90a8c0,#88b8d0,#70a0c0,#6090b8,#7090b8,#7890b0,#=
+7088a0,#708898,#788898,#788898,#8088a0,#a8b8d0,#d0e0f8,#d0e8ff,#c8e0f8,#c8e=
+0f8,#b8d0e8,#b8d0e8,#b8c8e0,#a8c0d8,#b0c0d8,#a8c0d8,#a8b8d8,#a8b8d0,#98b0c8=
+,#98a8b8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#e8f8f0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#f0f0f0,#e8f0f0,#e8=
+f0f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f=
+0,#f0f8f0,#f0f8f8,#f0f8f0,#f0f8f0,#f0f8f0,#f0f8f0,#f8fff0,#f0f8f0,#f0f8f8,#=
+e8f8f8,#e0f0f0,#d0e0e8,#c8d8e8,#c8d0e0,#c0c8d8,#c0c8e0,#c8d0e0,#c0d0e0,#b8c=
+8d8,#b8c8d8,#c0d0e0,#c0d0e0,#c0c8e0,#c0c0e0,#b0c0d0,#a8b8d0,#a8b8c8,#a0b0c0=
+,#98a8b8,#a8b0c0,#b8b8c8,#b8b8c8,#b8b0c0,#c090a0,#d02018,#f00808,#f80800,#f=
+80000,#ff0000,#ff0808,#e80810,#d05040,#f8c8b0,#d07868,#d03830,#d81000,#f800=
+08,#ff0008,#ff0008,#f00800,#f80800,#f00800,#f80808,#d02828,#d88880,#b0a090,=
+#a8a8a0,#b0a8a8,#b0b0a8,#b0b0b0,#b0b0b0,#b0a8a8,#a8a0a0,#a098a0,#989098,#90=
+9098,#909090,#9898a8,#a0a0b0,#a0a0b0,#a0a0a8,#9898a8,#a0a8b0,#a0a8b8,#98a0b=
+8,#808898,#787890,#9090a0,#98b0c8,#88b0c8,#70a8c0,#6098b0,#7090b8,#7890b8,#=
+7088a8,#7088a0,#7898a0,#b0c0d0,#d0e0f0,#d0e0f0,#d0e0f0,#c8d8e8,#c0d0e8,#b8d=
+0e0,#b8c8e0,#b0c0d8,#b0c0d8,#a8b8d8,#a8b8d0,#a0b0d0,#98b8d0,#98b8c8,#98a8c0=
+,#90a0b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#d8e8e8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#d8e8e8,#d8e8e8,#d8e8e8,#e0e8e8,#e0e8f0,#e0e8f0,#e0=
+f0f0,#e0f0f0,#e0f0f0,#e0f0f0,#e0f0f0,#e8f0f0,#e8f0f0,#e8f0f0,#e8f8f0,#e8f8f=
+0,#e8f8f0,#e8f0f0,#e8f0f0,#f0f8f0,#f0f8f0,#f0f8f0,#e8f8f0,#e8f8f0,#e8f8f0,#=
+e0f0f0,#e0f0f0,#d8e0e8,#d0d8e8,#c8d8e8,#c0d0e0,#c0d0e0,#c8d0e0,#c8d8e8,#c0d=
+0e0,#c0d0e0,#c8d0e0,#c8d0e0,#c0d0e0,#c0c8e0,#b8c8d8,#b0c0d0,#a8b8c8,#a0b0c0=
+,#a0b0c0,#a0b0c0,#b0b8c8,#c0c0d0,#c0c0d0,#c8a0b0,#d82030,#f80820,#f80008,#f=
+80000,#f80800,#f80000,#f80008,#f00010,#e80810,#f80008,#ff0808,#f80800,#ff00=
+08,#ff0008,#ff0008,#ff0000,#ff0000,#f80000,#f01018,#b83030,#c8a098,#b0a8a0,=
+#b0a8a0,#b0b0a8,#b0b0a8,#b0b0a8,#b0a8a8,#a8a8a8,#a098a0,#a098a0,#a0a0a8,#a0=
+a0a8,#b0b0b8,#b0b8c0,#b0b8c0,#a8a8b0,#989098,#888090,#9090a0,#a8a8c0,#a8b0c=
+8,#a0a8c0,#8890a8,#a0a8b8,#98b0d0,#88b0d0,#70a0c0,#6098b8,#7098b8,#8098b0,#=
+98a8c0,#b8d0e8,#d0e8f8,#c8e0f0,#d0e0f8,#c8d8f0,#c0d8e8,#c0d0e8,#b8d0e0,#b0c=
+8d8,#b0c0d8,#a8b8d0,#a0b0c8,#98a8c0,#a0b0c8,#a0b0c8,#90b0c0,#90a8c0,#88a0b0=
+,#8898a8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#d0e0e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#d0e0e0,#d0e0e0,#d0e0e8,#d0e0e8,#d0d8e8,#d0d8e8,#d0=
+e0e8,#d0e0e8,#d0e0e8,#d0e0e8,#d0e0e8,#d0e0e8,#d0e0e8,#d8e0e8,#d8e0e8,#d8e8e=
+8,#d8e8e8,#d8e8e8,#e0e8e8,#e0e8f0,#e0e8f0,#e0f0f0,#e0f0f0,#e0f0f0,#e0f0f0,#=
+d8e8f0,#d8e8f0,#d8e0f0,#d0e0e8,#c8d8e8,#c8d8e0,#c0d0d8,#c0d0e0,#c8d8e8,#c0d=
+0e0,#c0d0e0,#c8d8e8,#c8d0e0,#c0c8d8,#c0c8e0,#c0d0e0,#b8c8d8,#b0c0d0,#a8b8c8=
+,#a0b0c0,#a0b0c0,#a8b0c0,#b8b8c8,#c0c0d0,#c8c0c8,#d09088,#c04848,#c81820,#d=
+80810,#d80810,#d80810,#e80810,#f00810,#e80810,#d01008,#d01008,#e80810,#e008=
+10,#d81010,#d01010,#d00810,#d01010,#d82020,#c03838,#e09890,#b8b098,#a8a8a0,=
+#b0a8a0,#a8a8a0,#a8a098,#a8a098,#a0a098,#989898,#989898,#9898a0,#a0a0a8,#a8=
+b0b8,#b0b8c0,#a8b8c0,#a8b0b8,#a0a0a8,#908890,#807880,#807888,#a098b0,#b0b8d=
+0,#b0c0d0,#a0b8c8,#a0b0c8,#98b0d8,#80b0d0,#70a0c0,#6098b0,#80a8b8,#b8d0e0,#=
+d0e0f8,#d0e0f0,#c8e8f8,#c0d8f0,#c0d0f0,#c0d0e8,#c0d0e8,#b8c8e0,#a8c0d8,#a0b=
+0c8,#98b0c0,#98a8c0,#90a8c0,#88a0b8,#90a8b8,#88a0b8,#88a0b8,#88a0b8,#90a0b0=
+,#9098a8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c8d8e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c8d8e0,#c8d8e0,#c8d8e8,#c8d8e8,#d0d8e8,#d0d8e8,#c8=
+d8e8,#d0e0e8,#d0e0e8,#d0d8e8,#c8d8e8,#d0d8e8,#d0d8e8,#d0d8e8,#d0d8e8,#d0d8e=
+8,#d0d8e8,#d0e0e8,#d0d8e8,#d0d8e0,#d0d8e0,#d0d8e0,#d0d8e0,#d0d8e0,#c8d8e0,#=
+c8d8e0,#d0e0e8,#d0e0e8,#d0e0e8,#c8d8e8,#c8d8e0,#c8d8e0,#c8d8e0,#c8d8e8,#c0d=
+0e0,#c0d0e0,#c8d8e8,#c8d8e8,#c0d0e0,#c0c8d8,#c0d0e0,#c0d0e0,#b8c8d8,#a8c0d0=
+,#a8b8c8,#a8b8c8,#a8b0c0,#a8b8c8,#b8c0d0,#c0c8d8,#c0c8d8,#c8c8d0,#d8c8d8,#e=
+8c8d0,#e0c0d0,#d8c0c8,#d0c0c8,#d8c0c8,#e0b8c8,#e8b8c8,#e8c0d0,#e8c0d0,#e8d0=
+e0,#f8d8e8,#e0c8d0,#e0c0d0,#e0c8d0,#f8e0e8,#e8e0e0,#c8c8d0,#b8b8c0,#b0b0b8,=
+#b8b0b0,#b0b0a8,#a8a8a0,#a0a0a0,#a0a0a0,#a0a0a0,#a8a8b0,#b0b0b8,#b0c0c8,#b8=
+c0c8,#b0c0c8,#a8b8c0,#a0a8b0,#9898a0,#888080,#786870,#706878,#9090a0,#b0b8d=
+0,#b8d0e0,#b8d0e0,#b0c8e0,#a8c0e0,#88b8d8,#70a0c0,#78a8c0,#a8c8e0,#c8e0f0,#=
+d0e0f0,#b8d0e0,#b0d0e0,#b0c8e0,#b8c8e0,#b0c8e0,#a8c0d8,#a0b0c8,#98b0c0,#90a=
+8c0,#90a8b8,#88a0b8,#8098a8,#88a0b8,#90a8c0,#88a0b8,#88a8b8,#88a0b8,#90a0b8=
+,#90a0b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c8d8e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c8d8e0,#c8d8e0,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8=
+d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e=
+8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d0e0,#c8d0e0,#c8d0e0,#c8d0e0,#c0d0e0,#=
+c8d8e0,#c8e0e8,#d0e8f0,#d8e8f0,#d0e8f0,#c8e0e8,#c8d8e8,#c8d8e0,#c8e0e8,#c8d=
+8e8,#c0d0e0,#c8d8e8,#c8d8e8,#c8d8e8,#c0d0d8,#c0d0e0,#c0d8e0,#c0d0e0,#b0c8d0=
+,#b0c0d0,#a8b8c8,#a8b8c8,#a0b8c8,#a8b8c8,#b0c0d0,#b8d8d8,#c0e0e0,#c0e0e8,#c=
+0d8e0,#c0d0d8,#c0c8d8,#c0d0d8,#b8d0d0,#b0c8c8,#b0b0c0,#a8a0b0,#b8b8c8,#c8c8=
+d8,#d8e0f0,#c8d8e0,#b8d0d8,#c0d8e0,#d0f0f0,#d8f0f0,#d0e8e8,#90a0a0,#a8c0b8,=
+#b8b8b8,#b8b8b8,#b8b8b8,#b0b0b0,#b0b0b0,#b0b0b8,#b0b8c0,#b8c0c8,#b8c0c8,#b0=
+b8c0,#a8b8c0,#a8a8b8,#a0a0a8,#888888,#787070,#686068,#686870,#808898,#a8b8d=
+0,#b8d0e8,#c0d8f0,#c0d0f0,#b0d0e8,#90c0d0,#70a0b8,#80b0d0,#b0c8f0,#c8d8f8,#=
+b0c0e0,#a8c0d0,#a8c8d8,#a8b8d0,#a0b0c8,#a0b0c8,#a0b0c8,#98a8c0,#90a8b8,#90a=
+0b8,#8898b0,#8098b0,#80a0b0,#90a8c0,#90a8c0,#90a8c0,#88a8b8,#88a0b8,#90a0b8=
+,#90a0b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c0d0d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c0d0d8,#c0d0d8,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c8=
+d8e0,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c0d8e0,#c0d8e0,#c0d8e0,#c0d8e0,#c0d8e=
+8,#c0d8e8,#c0d8e8,#c0d0e0,#c0d0e8,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#=
+c0d0e0,#c8e0e8,#d0e8f0,#d8e8f0,#d8e8f0,#d0e0e8,#c8d8e0,#c8d8e0,#c8e0e8,#c8e=
+0e8,#c0d8e0,#c0d0e0,#c8e0e8,#d0e0f0,#c0d0e0,#c0d0e0,#c8d8e8,#c0d0e0,#b8c8d8=
+,#b8d0d8,#b8c8d8,#b0c0d0,#a8b8c8,#a8b8c8,#a8c0d0,#b8c8d0,#d0d8e8,#d0d8f0,#c=
+0d0e8,#b8c8e0,#c0c8d8,#b8c0d0,#b0b8c8,#a0a8b8,#9090a0,#807888,#9088a0,#a8a8=
+c0,#c8d0e0,#d0e0f0,#c0d8e8,#c0d0e8,#d8d8f0,#e8e0f8,#e8e8f8,#90a0a8,#506860,=
+#c0c0c8,#d0d8d8,#c0c8c8,#c8c8c8,#c0c0c8,#b8c0c8,#b8c0c8,#b8c0c8,#b0b8c0,#a8=
+b0b8,#a0a8b0,#a0a0a8,#9890a0,#908890,#888888,#888890,#889098,#98a0b0,#a8b8d=
+0,#b8c8e0,#c0d0f0,#c0d8f0,#b8d0e8,#90b8d0,#70a0b8,#78a8c8,#a0c0e8,#c0c8f0,#=
+b0c0e0,#a8b8d0,#98b0c0,#a0b8c8,#98b0c0,#98a8c0,#90a8b8,#90a0b0,#88a0b8,#88a=
+0b8,#8098b0,#8098b0,#90a8c0,#90a8c0,#90a8c8,#90a8c0,#88a8b8,#88a0b8,#90a0b8=
+,#90a0b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c0d0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c0d0,#b0c8d8,#b8c8d8,#b8d0e0,#c0d0e0,#c0d0e0,#c0=
+d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e=
+0,#c0d0e0,#c0d0e8,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#=
+c0d0d8,#c8d8e0,#d8e8f0,#d8e8f0,#d8e8f0,#d8e8f0,#d0e8e8,#c8d8e8,#c8d8e0,#d0e=
+0f0,#d0e0e8,#c8d8e8,#c8d8e8,#c8e0e8,#d0e0e8,#c8e0e8,#d0e0e8,#d0e0f0,#b8c8d8=
+,#b0c8d8,#c8d8e8,#c0d8e8,#b0c0d8,#a8b8d0,#a8b8d0,#b0c0d0,#c0d0e0,#c8d8e8,#c=
+0d0e0,#b8c8d8,#b8c0d0,#b0b8c8,#a8a8b8,#9898a8,#808090,#706878,#707078,#9098=
+a0,#b8c0d0,#c8d8e8,#c0d0e0,#c0d0e0,#d0e0f0,#d8e8f8,#e0e8f8,#c8d8d8,#506868,=
+#606870,#b0b8c8,#c8d8e0,#c0d0d8,#c8d0d8,#b8c8d0,#b8c0d0,#b0c0c8,#a8b0c0,#a0=
+a8b8,#a0a8b0,#a0a0b0,#a0a0a8,#9898a0,#9098a0,#9098a0,#90a0b0,#a0b0c0,#a8b8d=
+0,#b0c0d8,#b8c8e0,#c0d8f0,#b8d0e8,#98c0d8,#78a0b8,#80a8c8,#98c0e0,#b0c8e8,#=
+b0c0d8,#a8b0c8,#a0a8b8,#98a8b8,#98a8b8,#98a8b8,#98a8b8,#90a8b8,#90a8c0,#88a=
+0b8,#8098b0,#88a8c0,#90a8c8,#90a8c0,#98a8c0,#98a8c0,#90a8c0,#90a8b8,#90a8b8=
+,#90a0b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0c0d0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0c0d0,#b0c0d8,#b8c8d8,#b8c8d8,#b8c8d8,#c0d0e0,#c0=
+d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8d0e0,#b8c8e0,#b8c8d8,#b0c8d=
+8,#b0c8d8,#b8c8e0,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8e0,#b8c8e0,#b8c8e0,#b8c8e0,#=
+b8c8d8,#d0e0e8,#d8e8f0,#d8f0f0,#d8f0f0,#d8f0f8,#d8f0f0,#d8e8f0,#c8d8e0,#d0e=
+0e8,#d0e8f0,#d0e0f0,#c8d8e8,#c8e0e8,#d0e0e8,#d0e8f0,#d8e8f0,#d8e8f0,#c8d8e0=
+,#b8c8d8,#c8d8e8,#d8e8f8,#c0d8e8,#b8c8d8,#b0c0d0,#b0c0d0,#b0c0d0,#a8b8c8,#a=
+8b8c8,#a8b8c8,#a8b8c0,#a8b0c0,#a0a8b8,#9098a0,#808088,#707078,#707080,#9098=
+a8,#b0c0d0,#c8e0f0,#c8d8e8,#c0d8e8,#c8d8e8,#d8e8f0,#e0f0f8,#d8e8f0,#a0b0b8,=
+#809098,#b8c0c8,#c8d0d8,#c8d0d8,#c0c8d0,#b8c8d0,#b8c0c8,#a8b8c0,#a0b0b8,#a0=
+a8b0,#98a8b0,#a0a8b0,#98a0a8,#9898a0,#909898,#9098a0,#9098a8,#98a8b8,#a0b8c=
+8,#a8b8d0,#b0c0d8,#b8d0e8,#b0d0e8,#98b8d0,#78a0b8,#80a8c8,#98b8d8,#a8c0e0,#=
+a8b8d0,#a0a8b8,#98a0b0,#98a8b8,#98a8b8,#98a8b8,#90a8b8,#90a0b8,#88a0b8,#80a=
+0b8,#90a8c0,#90b0c8,#98b0c8,#90a8c0,#98a8c0,#98b0c8,#98b0c8,#98b0c0,#98a8c0=
+,#90a8b8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d8,#b8c8d8,#b8d0e0,#b8d0e0,#c0d0e0,#c0d0e0,#c0=
+d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8d0e0,#b8c8e0,#b8c8d8,#b0c0d8,#a8c0d=
+0,#a8c0d0,#a8b8d0,#b0c0d0,#b0c0d0,#b0c8d8,#b0c8d8,#b8c8e0,#b8c8e0,#b8c8e0,#=
+b8c8e0,#d0e0f0,#d8f0f8,#e0f0f8,#e0f0f8,#e0f0f8,#e0f0f8,#d8f0f0,#d8f0f8,#d0e=
+0f0,#d0e0e8,#d8e8f0,#d0e8f0,#d0e0e8,#d0e0e8,#d8e8f0,#d8e8f0,#d0e0e8,#c8d8e0=
+,#c0c8d0,#c0d0d8,#d0e0e8,#d8e8f0,#c0d0e0,#c0d0e0,#b8c8d8,#b0c0d0,#a8b8c8,#a=
+8b8c0,#a0b0c0,#98a8b0,#a0a8b0,#98a0a8,#889098,#788088,#707080,#707888,#9098=
+a8,#b0c0d0,#c8d8e8,#c8d8e8,#c0d8e0,#c8d0e0,#d0e0e8,#e0f0f8,#d8e8f0,#c8d8e0,=
+#b0b8c0,#b8c0c8,#b0c0c8,#b8c0c8,#b8c0d0,#b8c0d0,#b0b8c8,#a8b0c0,#a0b0b8,#a0=
+a8b0,#a0a8b0,#98a0b0,#9098a0,#889090,#808888,#808890,#809098,#90a0a8,#98a8b=
+8,#a0b0c8,#b0c8d8,#b8d0e8,#b8d0e8,#98c0d8,#7098b8,#78a8c0,#90b8d0,#a0b8d0,#=
+a0b8c8,#a0b0c0,#98a8b8,#98a8b8,#98b0b8,#90a8b8,#90a8c0,#88a0b8,#88a0b8,#90a=
+8c0,#98b0c8,#98b0c8,#98b0c8,#98a8c0,#98b0c8,#a0b0c8,#a0b8d0,#a0b8c8,#a0b0c8=
+,#98a8b8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c0c8d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c0c8d8,#b8d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0=
+d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8d0e0,#b8c8e0,#b8c8e0,#b0c8d8,#b0c0d=
+8,#b0c0d8,#b0c0d8,#b0c0d8,#b0c8d8,#b0c8d8,#b8c8d8,#b8c8e0,#b8c8e0,#b8c8e0,#=
+b8c8d8,#d0e0f0,#d8f0f8,#e0f0f0,#e0f0f0,#e0f0f8,#e0f8f8,#e0f8f8,#e0f0f8,#e0f=
+0f8,#d8f0f0,#d8e8f0,#d8e8f0,#d0e0f0,#d0e0f0,#d0e0e8,#c0d0d8,#c0c8d0,#c0c8d0=
+,#c0c8d0,#c0c8d0,#b8c8d0,#c0c8d8,#b8c8d8,#b8c8d8,#b0c0d0,#b0c0c8,#a8b8c0,#a=
+0b0b8,#98a8b0,#90a0a8,#9098a0,#889098,#889098,#889098,#9098a0,#98a0b8,#a8b0=
+c0,#b0c0d0,#c8d8e8,#d0e0f0,#d0e0e8,#c8d8e8,#c8d8e0,#d8e8f0,#d8f0f0,#d8e8f0,=
+#b8c8d0,#8898a0,#a0b0b8,#a8b8c0,#b8c0d0,#b0c0c8,#b0b8c8,#a8b8c0,#a8b0b8,#a0=
+b0b8,#a0a8b0,#9098a8,#889098,#808888,#788888,#788888,#809098,#8898a8,#98a8b=
+8,#a0b8c8,#b0c0d8,#c0d0e0,#b0d0e8,#98c0d8,#7098b8,#78a0c0,#88b0d0,#98b8d0,#=
+a0b8c8,#a8b0c8,#a0b0c8,#a0b0c0,#98a8c0,#90a8c0,#88a0b8,#90b0c0,#98b0c8,#98b=
+0c8,#98b0c8,#98b0c8,#98b0c8,#98b0c8,#98b0c8,#a0b8d0,#a8c0d8,#a8c0d0,#a0b8d0=
+,#a0b0c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d8,#b8c8e0,#b8d0e0,#b8d0e0,#c0d0d8,#b8c8e0,#b8=
+d0e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8d0e0,#b8d0e0,#b8d0e0,#b8c8e0,#b8c8e0,#b8c8e=
+0,#b8c8e0,#b8c8e0,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8e0,#b0c8d8,#b8c8e0,#=
+b8c8d8,#d0e0f0,#d8f0f0,#e0f0f0,#e0f0f0,#d8f0f0,#d8f0f0,#e0f0f8,#e0f0f8,#e0f=
+0f8,#e0f0f8,#d8f0f8,#d8e8f0,#d8e8f0,#d0e0e8,#c8d8e0,#c0d0d8,#b8c8d0,#b0b8c0=
+,#b0b8b8,#b0b8c0,#b8c0d0,#b8c8d0,#c0c8d8,#b8c0d0,#b0c0c8,#a8b8c0,#a0b0b8,#9=
+8a8b0,#90a0a8,#8890a0,#889098,#8890a0,#9098a8,#98a0b0,#a0a8c0,#b0b8d0,#b0c0=
+d0,#b8c8d8,#c8d8e8,#d0e0f0,#d0e0f0,#d0e0e8,#d0d8e8,#d0e0f0,#d8e8f8,#d8f0f8,=
+#d8e8f0,#b0c0c8,#90a0a8,#a8b8c0,#b0c0d0,#b0c0c8,#b0b8c8,#a8b8c0,#a8b0c0,#a8=
+b0b8,#a0a8b0,#9098a8,#808890,#808888,#808888,#808888,#889090,#9098a0,#a0a8b=
+8,#a8b0c0,#b0b8d0,#b8c8e0,#a8c8e8,#98b8d8,#78a0c0,#78a8c8,#90b8d0,#98b8d8,#=
+a0b8d0,#a0b0c8,#98a8c0,#90a0b0,#8098b0,#88a0b8,#98b0c8,#a0b8d0,#a0b8d0,#a0b=
+8d0,#98b0c8,#98b0c8,#98b0c8,#98b0c8,#98b0c8,#a0b8d0,#a8c0d8,#b0c8d8,#b0c8d8=
+,#b0c0d0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d0,#b8c8e0,#b8c8e0,#b8c8d8,#b8c8d8,#b8c8d8,#b8=
+c8d8,#b8d0e0,#b8d0e0,#b8d0e0,#b8d0e0,#b8d0e0,#b8d0e0,#b8c8e0,#b0c8e0,#b8d0e=
+0,#b8d0e0,#b8c8e0,#b8c8e0,#b8c8e0,#b8c8e0,#b8c8e0,#b8c8d8,#b0c8d8,#b8c8d8,#=
+b0c8d8,#c8d8e8,#d8f0f8,#e0f0f8,#e0f0f8,#d8f0f0,#d8e8f0,#d8f0f0,#e0f0f8,#e0f=
+0f8,#e0f0f8,#e0f0f8,#e0f0f8,#d8f0f8,#d0e8e8,#d0e8e8,#d0e8e8,#d0e8f0,#c0d0d8=
+,#a8c0c8,#b0c0c8,#b0c0d0,#b8c8d8,#b8c0d0,#b0c0c8,#a8b8c8,#a0b0b8,#98a8b0,#9=
+0a0a8,#8898a0,#889098,#8898a0,#9098a8,#98a0b0,#98a8b8,#a0b0c0,#a8c0d0,#b8c8=
+d8,#c0d0e0,#d0e0f0,#d8e8f0,#d8e8f0,#d0e8e8,#d0e0e8,#d0e0e8,#d8e8f0,#e0f0f8,=
+#e0e8f0,#d8e8f0,#b0c8d0,#a8c0c8,#b0c8d0,#b0c0c8,#b0b8c0,#b0b8b8,#b0b0b8,#a8=
+b0b0,#a0a0a8,#9898a0,#889098,#809098,#809098,#809098,#889098,#98a0a0,#a8a8a=
+8,#a8a8a8,#a8a0a8,#b8b0b8,#a0b8c8,#90b0d0,#78a0c0,#88b8d8,#a8c8d8,#b0c0d8,#=
+a8b8d0,#90a8c8,#80a0c0,#88a0b8,#98b0c0,#a0b8d0,#a0b8d0,#a8b8d8,#a8b8d8,#a0b=
+8d0,#a0b0d0,#98b0c8,#98b0c8,#98b0d0,#a0b0d0,#a0b8d8,#b0c8d8,#b8d0e0,#b8d0e0=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c8d8e8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c8d8e8,#c8d8e8,#c0d0e0,#b8c8d8,#b8c8d0,#b8c8d8,#b8=
+d0d8,#b8d0d8,#b8d0d8,#b8c8d8,#b8c8d8,#b8c8e0,#b0c8d8,#b0c8d8,#b0c8d8,#b0c8d=
+8,#b0c8d8,#b0c8d8,#b0c8d8,#b0c8d8,#b0c8d8,#b0c8e0,#b0c8d8,#b0c0d8,#b0c0d8,#=
+b0c0d0,#c0d0e0,#d0e8f8,#d8f0f8,#d8f0f8,#e0f0f8,#d8e8f0,#d0e8f0,#d8e8f0,#d8f=
+0f8,#e0f0f8,#e0f0f8,#e0f0f8,#e0f0f8,#d8e8f0,#d0e0e8,#d0e0e8,#d0e0e8,#c8d8e0=
+,#c0c8d8,#b8c8d0,#b8c0d0,#b8c0d0,#b0c0c8,#a8b8c8,#a0b0c0,#98a8b0,#98a0a8,#9=
+098a0,#889098,#809098,#809098,#8890a0,#8898a8,#90a0b0,#98a8c0,#a8b8d0,#b8c8=
+d8,#c8d8e8,#d8e8f0,#d8e8f0,#d0e8f0,#d0e8f0,#d8e8f0,#d8e8f0,#d8e8f0,#e0f0f8,=
+#d8e8f0,#d8e8f0,#d0e0e8,#b8c0d0,#b0b8c0,#b0b0b8,#a8a8a8,#a8a0a8,#a8a0a8,#a8=
+a8b0,#a0a0a8,#9898a0,#909098,#889098,#889098,#889098,#909090,#989090,#a0909=
+0,#a09098,#988890,#a898a0,#90a8b8,#80a8c8,#70a0c0,#88b8d8,#b0d0e8,#c0d0e8,#=
+a8c0d0,#98b0d0,#a0b8d8,#a8c0d8,#a0b8d0,#a8b8d8,#a8b8d8,#a8b8d8,#a8c0d8,#a8b=
+8d8,#a0b8d0,#a0b0d0,#98b0c8,#98b0c8,#a0b8d0,#a8c0d8,#b8d0e0,#c0d0e8,#b8d0e0=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c8d8e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c8d8e0,#c8e0e8,#c8e0e8,#c8e0e8,#c8d8e0,#c8d8e0,#c0=
+d8e0,#c8d8e0,#c8d8e0,#c8d8e8,#c8d8e8,#c0d8e8,#c0d8e8,#c0d0e0,#b8d0e0,#b8c8d=
+8,#b0c8d8,#b0c0d8,#b0c0d8,#b0c0d8,#b0c0d8,#b0c0d8,#a8c0d0,#a8b8d0,#a8c0d0,#=
+a8c0d0,#c0d0e0,#d0e8f8,#d8e8f8,#d8e8f8,#d8e8f0,#d8e8f0,#d0e0f0,#c8d8e8,#d0e=
+0e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e0,#c0d0d8,#b8c8d0,#b8c8d0,#b0c0c8=
+,#b0c0c8,#b0c0c8,#b0c0c8,#b0c0c8,#b0b8c0,#a8b0b8,#a0a8b8,#98a0a8,#9098a0,#8=
+89098,#808890,#788890,#708088,#708090,#8090a0,#90a0b0,#a0b8c8,#b0c0d8,#c0d0=
+e0,#c8d8e8,#d8e8f8,#d8e8f0,#d8e8f0,#d0e8e8,#d0e0e8,#d0e8e8,#d8e8f0,#e0f0f8,=
+#d8e8f8,#d0e0e8,#c0d0d8,#b8b8c0,#b0a8b0,#a89898,#a08888,#a08888,#a09098,#a0=
+98a0,#a098a8,#989898,#889098,#888890,#808890,#808888,#888880,#908888,#a0909=
+0,#a09090,#988888,#a09098,#90a0b8,#80a0c0,#7098c0,#88b8d8,#b0d0e8,#c8d8f0,#=
+c8d8e8,#b8d0e8,#a8c0e0,#a8c0d8,#a8c0d8,#a8c0d8,#b0c0d8,#a8c0d8,#a8c0d8,#b0c=
+0d8,#b0c0d8,#a8c0d8,#a0b8d0,#a0b8c8,#a8c0d0,#b0c8e0,#c0d8e8,#c8d8e8,#c0d0e0=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c0d0d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c0d0d8,#c0d8e0,#c0d8e0,#c0d8e0,#c8d8e0,#c8d8e0,#c8=
+d8e0,#c8d8e0,#c0d0e0,#b8d0d8,#c0d0e0,#c0d0e0,#b8d0e0,#c0d0e0,#c0d8e8,#c8e0f=
+0,#d0e0f0,#d0e0f0,#d0e0f0,#c8e0f0,#c0d0e8,#b8c8e0,#b0c0d8,#a8c0d0,#b0c0d0,#=
+b8c8d8,#c0d0e8,#c8e0f0,#c8d8e8,#c0d8e0,#c0d0e0,#c0d0e0,#c0d0e0,#b8c8d8,#b8c=
+8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d0,#b0c8d0,#b0c0d0,#b0c0c8,#b0c0c8,#b0c0c8=
+,#b0b8c0,#a8b8c0,#a8b8c0,#a8b0b8,#a0a8b8,#98a8b0,#90a0a8,#8898a0,#809098,#7=
+88890,#788088,#707880,#707888,#788890,#8898a8,#a0b0c8,#b0c0d8,#c0d0e8,#c0d0=
+e8,#c8d8e8,#d8e8f8,#d8e8f0,#d8e8f0,#d0e8f0,#d0e0e8,#d0e0e8,#d8e8f0,#d8e8f8,=
+#d8f0f8,#d0e8f0,#c8d0d8,#b8b8c0,#a8a0a0,#988888,#907878,#907878,#908080,#98=
+8890,#989098,#888888,#808888,#808888,#808888,#808080,#888880,#908880,#98888=
+8,#989090,#989090,#a098a0,#98a8c0,#80a8c8,#70a0c0,#88b8d8,#b0d0e8,#c8d8f0,#=
+c8d8f0,#b8d0f0,#b0c8e8,#a8c0d8,#b0c0d8,#a8c0d8,#b0c0d8,#b0c0d8,#b0c0d8,#b0c=
+0d8,#b0c8e0,#b0c0d8,#a8c0d8,#a8c0d0,#b0c8d8,#b8d0e8,#c0d8e8,#c8d8e8,#c0d8e8=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d0,#b8c8d8,#b8c8d8,#b8d0d8,#c0d0e0,#c8d8e0,#c8=
+d8e8,#c0d8e8,#c8d8f0,#d0e0f0,#c8d8f0,#c8d8e8,#c0d8e8,#c0d0e0,#c0d0e0,#c8d8e=
+0,#c8d8e8,#c8d8e8,#d0e0e8,#d0e0f0,#d0e0f0,#c8d8e8,#c8d8e8,#c8d8e8,#c8d8e8,#=
+c0d8e8,#c0d0e0,#c0d0e0,#b8c8d8,#b8c8d8,#b0c8d0,#b0c0d0,#b0c0d0,#b0c0d0,#b0c=
+0d0,#b0c0d0,#b0c0c8,#b0c0c8,#a8b8c8,#a8b8c8,#b0c0c8,#b0c0c8,#b0c0c8,#b0c0c8=
+,#b0b8c8,#a8b8c0,#a8b0b8,#a0b0b8,#98a8b0,#98a0a8,#9098a0,#889098,#808890,#7=
+88888,#708088,#708088,#788090,#8090a0,#98a8c0,#b0c0d8,#c0d0e8,#c0d8e8,#c0d0=
+e0,#c8d8e8,#d8e8f8,#d8f0f0,#d8e8f0,#d8e8f0,#d0e0e8,#d0e0e8,#d8e8f0,#d8e8f0,=
+#d8e8f0,#c8d8e0,#c0c8d8,#b8b8c8,#b0a8b8,#988890,#887878,#807070,#887870,#90=
+8078,#888080,#808080,#808080,#808880,#808880,#808880,#808078,#888070,#88887=
+8,#989090,#a09898,#b0b0b8,#a0b8d0,#90b8d0,#78a8c8,#88c0e0,#b8d8e8,#c8e0f0,#=
+c8d8f0,#c0d0f0,#b0c8e8,#b0c8e0,#b0c0d8,#b0c0d8,#a8c0d8,#a8c0d8,#b0c8e0,#b0c=
+8d8,#b8c8e0,#b8d0e0,#b8d0e0,#b8c8d8,#b8c8e0,#b8d0e0,#c0d8e8,#c8e0e8,#c8d8e8=
+,#b8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d8,#b8c8e0,#b8d0e0,#b8c8e0,#b8c8d8,#b8c8e0,#b8=
+c8e0,#b8c8e0,#b8c8e0,#b8c8e0,#b8c8d8,#b8c8e0,#b8c8d8,#b8c8d8,#b8c8d8,#c0d0d=
+8,#c0d8e0,#c8d8e0,#c8d8e8,#c8e0e8,#c8d8e8,#c8d8e8,#c8d8e8,#c0d0e0,#b8c8d8,#=
+b8c8d8,#b8c8d8,#b0c0d0,#b0c0d0,#b0c0d0,#b0c0d0,#a8c0c8,#a8b8c8,#a8b8c8,#a8b=
+8c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c8,#b0c0c8,#b0c0c8,#b0b8c8,#b0b8c8=
+,#a8b8c0,#a8b0c0,#a8b0b8,#a0a8b0,#98a0b0,#90a0a8,#9098a0,#809098,#808890,#7=
+88088,#708088,#788890,#809098,#90a0b0,#a0b8c8,#b0c8e0,#c0d0e8,#c8d8f0,#c0d8=
+e8,#c0d8e8,#d0e8f0,#d8f0f8,#d8e8f0,#d8e8f0,#d0e0e8,#d0e0e8,#d0e0e8,#d8e8f0,=
+#d0e0e8,#c0d0d8,#b8c0d0,#b0b8c8,#b0b0c0,#a8a0a8,#908888,#887870,#887870,#88=
+7870,#807870,#808078,#808078,#888880,#888880,#888880,#908880,#888078,#88807=
+8,#909088,#a0a0a0,#b8b8c8,#a8c0d8,#90b8d8,#78a8c8,#88b8d8,#b0d8e8,#c8e0f0,#=
+c8e0f0,#c0d8f0,#b0c8e8,#a8c0d8,#a8b8d0,#a8c0d8,#a8c0d8,#b0c0e0,#b0c8e0,#b0c=
+8d8,#b8c8e0,#c0d0e8,#c0d8e8,#b8d0e0,#b8d0e0,#b8d0e0,#c8d8e8,#c8e0e8,#c8e0e8=
+,#c0d0e0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0c8d0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0c8d0,#b0c8d8,#b0c8e0,#b0c8e0,#b8c8e0,#b8c8e0,#b8=
+c8e0,#b8c8e0,#b8c8e0,#b8c8e0,#b0c0d0,#a8c0d0,#b0c0d8,#b0c0d8,#b0c0d0,#b0c0d=
+0,#b8c8d8,#c0d0e0,#c0d8e8,#c8d8e8,#c0d8e8,#c0d0e0,#b8c8d8,#b8c8d8,#b0c8d0,#=
+b0c0d0,#b0c0d0,#b0c0d0,#b0c0c8,#b0c0c8,#a8b8c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b=
+8c0,#a8b0b8,#a8b0b8,#a8b0b8,#a8b8c0,#a8b8c0,#a8b8c8,#a8b8c8,#a8b8c0,#a8b8c0=
+,#a8b8c0,#a0b0b8,#a0b0b8,#a0a8b0,#98a0a8,#9098a0,#809098,#788890,#788088,#7=
+88088,#788890,#789098,#8898a8,#98a8c0,#a8b8d0,#b0c8e0,#c0d0e8,#c0d8e8,#c0d0=
+e0,#c0d0e0,#d0e0e8,#d8e8f0,#d8f0f8,#d8e8f0,#d8e8f0,#d0e0e8,#d0e0e8,#d0e0e8,=
+#c8d8e0,#b8c8d8,#b0c0c8,#b0c0c0,#b0b8b8,#a8a8a8,#989090,#887878,#787070,#78=
+7068,#787870,#808078,#808880,#889088,#909890,#909888,#888880,#808878,#80807=
+8,#889088,#98a0a0,#b0b8c0,#a8c0e0,#90b8d0,#78a8c0,#88b8d0,#b8d8f0,#c8e0f0,#=
+d0e0f8,#c8e0f0,#b8d0e0,#b0c0d8,#a8b8d0,#a8b8d0,#a8c0d8,#b0c8e0,#b8d0e0,#c0d=
+8e8,#c0d0e8,#c0d0e8,#c8d8e8,#c0d8e8,#b8d0e0,#b8d0e0,#c0d0e0,#c8e0f0,#c8e0f8=
+,#b8d0e8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b0c0d0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b0c0d0,#b0c0d8,#a8c0d8,#a8c0d0,#a8c0d0,#a8c0d0,#b0=
+c8d8,#b8c8d8,#b8d0e0,#c0d0e0,#c8d8e8,#d0e0f0,#d0e0f0,#c8e0f0,#c8d8e8,#c8e0e=
+8,#c8e0f0,#c8e0e8,#c8d8e8,#c0d8e8,#c0d0e0,#b8c8d8,#b8c8d8,#b0c8d0,#b0c0d0,#=
+b0c0c8,#a8b8c8,#a8b8c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a8b=
+0b8,#a0b0b8,#a0b0b8,#a0b0b8,#a8b0c0,#a8b0c0,#a8b8c0,#a8b8c0,#a8b8c0,#a0b0c0=
+,#a0b0b8,#a0a8b8,#a0a8b8,#98a8b0,#90a0a8,#9098a0,#889898,#809098,#808890,#7=
+88890,#788898,#8098a0,#90a0b0,#a0b0c0,#a8c0d0,#b8d0e0,#c0d0e8,#c0d8e8,#c0d8=
+e0,#c0d0e0,#c0d8e0,#d0e0f0,#d8e8f0,#d8e8f0,#d8e8f0,#d8e8f0,#d0e0e8,#d0e0e8,=
+#c8d0e0,#b8c8d0,#b0c0c8,#b0c0c8,#b0b8c0,#b0b0b0,#a8a8a8,#989098,#808080,#80=
+8078,#808880,#889080,#889088,#909890,#90a098,#909890,#909888,#889088,#88908=
+8,#889890,#90a0a0,#a8b8c0,#a0b8d8,#90b8d0,#78a8c0,#88b8d0,#b0d8f0,#c8e0f0,#=
+d0e0f8,#c8e0f0,#c0d8e8,#b8c8e0,#b0c0d8,#a8c0d8,#b0c0d8,#b0c8d8,#b0c8d8,#b8d=
+0e0,#c0d0e0,#c8d8e8,#c8d0e8,#c0d8e8,#c0d8e8,#b8d8e8,#c0d0e0,#a8c8e0,#a0c0d8=
+,#a0b8d0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#b8c8d8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#b8c8d8,#b8d0e0,#b0c8d8,#b0d0d8,#b8d0e0,#b8d0e0,#c0=
+d8e0,#c0d8e0,#c0d8e0,#c0d8e0,#c0d8e0,#c0d0e0,#c0d0d8,#c0d0e0,#c8d8e0,#c8e0e=
+8,#c8d8e8,#c8d8e8,#c0d0e0,#b8d0d8,#b8c8d8,#b0c0d0,#b0c0d0,#b0c0c8,#a8b8c8,#=
+a8b8c0,#a8b0c0,#a8b0c0,#a8b0c0,#a0b0b8,#a0b0b8,#a0b0b8,#a0b0b8,#a0b0b8,#a0b=
+0b8,#a0b0b8,#a0b0b8,#a0b0b8,#a0b0b8,#a0b0c0,#a8b0c0,#a8b8c0,#a0b0c0,#a0b0b8=
+,#a0a8b8,#98a8b8,#98a8b0,#98a0b0,#9098a8,#8898a0,#8898a0,#8898a0,#8090a0,#8=
+090a0,#8898a8,#88a0a8,#90a0b8,#a0b0c0,#b0c0d8,#b8d0e0,#c0d8e8,#c0e0f0,#c8e0=
+f0,#c8d8e8,#c0d0e0,#c8d8e0,#d0e8f0,#d8f0f0,#d8f0f8,#d8f0f8,#d8e8f0,#d0e0e8,=
+#c8e0e0,#c0d0d8,#b8c8d0,#b8c0c8,#b0b8c0,#a8b8b8,#a0a8b0,#889898,#809090,#88=
+9898,#90a0a0,#98a0a0,#90a0a0,#90a0a0,#90a0a0,#98a0a0,#90a098,#98a098,#98a0a=
+0,#98a0a0,#90a0a8,#a0b0c0,#a0b8d8,#88b8d0,#78a8c0,#88c0d8,#b0d8e8,#c8e0f0,#=
+d0e0f0,#c8e0f0,#c0e0f0,#c0d0e8,#b8c8e0,#b8c8e0,#b8c8e0,#b8d0e0,#b8d0e0,#b8d=
+0e0,#b8d0e0,#c0d0e0,#c0d0e8,#c0d0e8,#c0d8f0,#b8d8e8,#b0d0e8,#a0c8e8,#98c0e0=
+,#a8c8e0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#c0d8e0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#c0d8e0,#b0c8d8,#c0d8e8,#c0d8e8,#c0d8e8,#c8e0e8,#c0=
+e0e8,#c8e0e8,#c0d8e8,#c0d8e8,#c0d8e0,#c0d8e0,#c0d0e0,#c0d8e0,#c8d8e8,#c8e0e=
+8,#c8d8e8,#c0d0e0,#b8d0d8,#b8c8d8,#b8c8d0,#b0c0d0,#b0c0c8,#a8b8c8,#a8b8c0,#=
+a8b0c0,#a0b0b8,#a0b0b8,#a0b0b8,#a0b0b8,#a0a8b0,#98a8b0,#a0a8b0,#a0a8b0,#a0a=
+8b0,#a0a8b0,#98b0b8,#98b0b8,#98a8b8,#a0b0b8,#a0b0c0,#a0b0c0,#98a8b8,#98a8b0=
+,#98a0b0,#98a0b0,#98a0b0,#90a0a8,#8898a0,#8898a0,#8898a0,#8898a8,#8898a8,#8=
+898a8,#88a0b0,#90a0b0,#90a8b8,#a0b0c8,#b0c0d8,#b8d0e0,#c0d8e8,#c0d8e8,#c0e0=
+e8,#c8e0f0,#c8e0e8,#c8e0e8,#c8e0e8,#c8e0e8,#d0e0f0,#d0e8f0,#d0e8f0,#d0e8f0,=
+#c8e0e8,#c8d8e0,#c0c8d8,#b8c0d0,#b0c0c8,#a8b8c0,#a0b0b8,#98b0b0,#98a8b0,#a0=
+b0b0,#a8b0b0,#a8b0b0,#a0b0b0,#a0a8b0,#98a8a8,#a0a8a8,#98a8a0,#a0a8a8,#a0a8a=
+8,#98a8a8,#98b0b0,#a0b8c8,#a0b8d8,#88b8d0,#78b0c0,#90c0d8,#b0d8f0,#c8e0f8,#=
+d0e0f0,#c8e0f0,#c8e0e8,#c0d8f0,#c0d0e8,#c0d0e8,#b8d0e8,#b8d0e8,#b8d0e8,#b8d=
+0e0,#b8c8e0,#b0c0d8,#b0c0d8,#b8d0e8,#b8d0e8,#b0d0e8,#a0c0e0,#88b8d8,#90b8d8=
+,#a0c0d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a8c0c8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a8c0c8,#a8c0d0,#a0c0d0,#a0c0c8,#a8c0c8,#a8c0d0,#a8=
+c0d0,#b0c8d8,#b0c8d8,#b0c8d8,#b0c8d8,#b8c8d8,#c0d8e0,#c8d8e8,#c8d8e8,#c0d8e=
+0,#c0d0e0,#c0d0d8,#b8c8d8,#b8c8d0,#b0c0d0,#b0c0c8,#a8b8c8,#a8b8c0,#a8b8c0,#=
+a0b0b8,#a0b0b8,#a0a8b0,#98a8b0,#98a8a8,#98a0a8,#98a0a8,#98a8a8,#98a8b0,#98a=
+8b0,#98a8b0,#98b0b8,#a0b0b8,#a0b0b8,#98b0b8,#a0b0c0,#98b0b8,#98a8b8,#90a0b0=
+,#8898a8,#8898a8,#8898a8,#8898a8,#8898a0,#8898a8,#90a0b0,#90a0b0,#90a0b0,#8=
+8a0b0,#88a0b0,#88a0b0,#98a8b8,#a0b8c8,#b0c0d8,#c0d0e8,#c0d8e8,#b8d8e0,#b8d0=
+e0,#c0d8e8,#c8e0e8,#c0d8e8,#c0d8e8,#c8d8e8,#c8e0f0,#c8d8f0,#c8d8f0,#c8d8f0,=
+#c0d8e8,#c0d8e0,#c0c8d8,#b8c0d0,#b8c0d0,#b0c0c8,#a8c0c8,#a8c0c0,#a8b8b8,#a8=
+b8b8,#a8b0b8,#a8b0b8,#a0b0b0,#98a8b0,#98a8b0,#a0a8a8,#a0a8a8,#a0a8a8,#a0a8a=
+8,#a0b0b0,#a0b0b8,#a0b8c8,#a0b8d8,#88b8d0,#70a8c0,#88c0d0,#b0d0e8,#c8d8f0,#=
+c8e0f0,#c8e0f0,#c8e0f0,#c0d8e8,#c0d0e8,#b8d0e8,#b8d0e8,#b8d0e8,#b0c8e0,#a8c=
+8e0,#a8c0d8,#a8c0d8,#a8c0d8,#a8c0e0,#a8c8e0,#98c0e0,#90b8d8,#88b8e0,#80b0d8=
+,#80a0c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b8c0,#98b8c8,#90b0c0,#90b0c0,#90b0b8,#98b0c0,#98=
+b8c0,#a0c0c8,#a0b8c8,#a0b8d0,#a8c0d0,#b0c8d8,#c0d8e8,#c0d8e8,#c0d8e0,#c0d0d=
+8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d0,#b0c0d0,#b0c0c8,#a8b8c8,#a8b8c0,#a0b0c0,#=
+a0b0b8,#98a8b8,#98a8b0,#90a8b0,#90a0a8,#90a0a8,#90a8b0,#90a0a8,#98a8b0,#98a=
+8b0,#98a8b8,#98a8b8,#98b0b8,#a0b0b8,#a0b0c0,#a0b0c0,#a0b0b8,#98a8b8,#90a0b0=
+,#8098a0,#8090a0,#8898a0,#8898a8,#90a0a8,#90a8b0,#90a8b8,#90a8b8,#90a8b0,#9=
+0a0b0,#90a0b0,#88a0b0,#98a8c0,#a8c0d0,#b8c8e0,#c0d0e8,#c0d0e0,#c0d8e0,#c0d8=
+e8,#c8e0e8,#c0d8e8,#c0d8e0,#c0d8e8,#c0d8e0,#c8e0f0,#c8e0f0,#c0d8e8,#b8d0e0,=
+#b8d0e0,#b8d0e0,#b8d0d8,#b8c8d8,#b8c8d0,#b8c8d0,#b0c8d0,#b0c0c8,#b0c0c8,#a8=
+c0c8,#a8c0c0,#a8b8c0,#a8b0b8,#a0a8b0,#98a8b0,#98a8a8,#98a8a8,#98a8a8,#98a8a=
+8,#98a8a8,#a0b0b8,#a8c0c8,#a0c0d8,#88c0d0,#78a8c0,#88b8d0,#a8c8e0,#c0d8f0,#=
+c8d8f0,#c8e0f0,#b8d8e8,#b0c8e0,#a8c0d8,#a8c0e0,#a8c0e0,#a0c0d8,#a0b8d8,#a0b=
+8d8,#a0b8d8,#a0c0d8,#a0c0d8,#a0b8d8,#a0b8d8,#98b8d0,#90b8e0,#80b0d8,#78a8d0=
+,#80a0c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b8c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b8c0,#98b8c8,#90b0c0,#90b0c0,#90b0b8,#98b0c0,#98=
+b8c0,#a0b8c8,#a0c0c8,#a8c0d0,#b0d0d8,#c8d8e8,#c8d8e8,#c0d8e0,#c0d0e0,#c0d0d=
+8,#b8c8d8,#b8c8d8,#b8c8d0,#b0c0d0,#b0c0c8,#a8b8c8,#a8b8c0,#a0b8c0,#a0b0b8,#=
+98b0b8,#98a8b0,#98a8b0,#90a0a8,#90a0a8,#90a0a8,#90a0a8,#90a0a8,#90a0a8,#90a=
+0b0,#90a8b0,#98a8b0,#98b0b8,#a0b0b8,#a0b0c0,#a0b8c0,#a0b0c0,#a0b0c0,#98a8b8=
+,#98a8b8,#90a0b0,#8898a8,#8898a8,#90a0a8,#98a8b0,#98a8b8,#98b0b8,#a0a8b8,#9=
+8a8b0,#90a0b0,#90a8b8,#a0b8c8,#b0c8e0,#b8d0e8,#c0d0e0,#b8d0e0,#b8d0e0,#c0d8=
+e8,#c8e0e8,#c0d8e8,#b8d0e0,#c0d8e0,#c8e0e8,#d0e8f0,#c8e0e8,#b8d0e0,#a0b8c0,=
+#b0c8d0,#b8d0e0,#b8d0d8,#b8d0e0,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d0,#b8c8d0,#b0=
+c0c8,#b0c0c8,#a8b8c0,#a0b0b8,#98a8b0,#98a0a8,#90a0a0,#90a0a0,#90a0a0,#98a0a=
+0,#98a8a8,#a0b0b8,#b0c0c8,#a0c0d8,#88c0d8,#70a8c0,#80b8d0,#a0c8e0,#c0d8f0,#=
+c8d8f0,#c0e0f0,#c0d8f0,#b8d0e0,#a8c0d8,#a0c0d8,#a0b8d8,#98b8d0,#a0b8d8,#a8c=
+0e0,#a8c0e0,#a8c8e0,#a8c8e8,#a8c8e0,#a0b8d8,#98b0d0,#a0c8e8,#90c0e8,#80b0d0=
+,#90b0d0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0c0,#98b0c8,#90b0c0,#90a8c0,#90b0c0,#90b0c0,#98=
+b8c0,#a0b8c8,#a8c0c8,#b0c8d8,#c0d8e8,#c8d8e8,#c8d8e0,#c0d0e0,#c0d0d8,#b8c8d=
+8,#b8c8d8,#b8c8d0,#b8c8d0,#b0c0d0,#a8b8c8,#a8b8c0,#a0b8c0,#a0b0c0,#a0b0b8,#=
+98a8b0,#98a8b0,#90a8b0,#90a0a8,#88a0a8,#88a0a8,#90a0a8,#88a0a8,#88a0a8,#90a=
+0a8,#90a0b0,#90a8b0,#98a8b0,#98b0b8,#a0b8c0,#a0b8c0,#a0b8c0,#a0b8c0,#a0b0c0=
+,#a0b0c0,#98a8b8,#98a8b8,#98a8b0,#90a0a8,#90a0a8,#90a0b0,#98a0b0,#98a0a8,#9=
+8a0a8,#98a8b0,#a0b0c0,#a8c0d8,#b8d0e8,#b8d0e0,#b8d0e0,#b8d0e0,#b8d0e0,#c0d8=
+e8,#c8e0f0,#c0d8e8,#b8d0e0,#c0d8e0,#c8e0f0,#d0e8f0,#c8e0f0,#a8c0d0,#b0c8d0,=
+#b8d0d8,#b8c8d8,#b0c8d8,#b0c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d8,#b8c8d0,#b0=
+c0d0,#b0c0d0,#a8b8c0,#a0b0b8,#98a8b0,#90a0a8,#8898a0,#809090,#889090,#88989=
+8,#90a0a0,#98a8b0,#a8b8c8,#98c0d8,#80b8d0,#70a8c0,#78b0c8,#98c0d8,#b8c8e8,#=
+c0d8f0,#c0d8f0,#b8d0e8,#b0c8e0,#a8c0d8,#98b8d0,#98b0d0,#90b0c8,#98b0d0,#98b=
+0d0,#98b8d8,#a0b8d8,#a0c0d8,#a8c0e0,#a0c0d8,#a0c0e0,#a0c0d8,#98c0e0,#98c0e0=
+,#a0c0d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#98b0c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#98b0c0,#98b0c8,#90b0c8,#90b0c0,#90b0c0,#98b0c0,#a0=
+b8c8,#a0c0c8,#b0c8d8,#c8d8e8,#d0e0e8,#c8d8e8,#c8d8e0,#c0d0d8,#c0d0d8,#b8c8d=
+8,#b8c8d0,#b0c8d0,#b0c0c8,#a8b8c8,#a8b8c0,#a8b8c8,#a0b8c0,#a0b8c0,#a0b0b8,#=
+98b0b0,#98a8b0,#90a8a8,#90a0a8,#88a0a8,#88a0a8,#88a0a8,#88a0a8,#88a0a8,#88a=
+0a8,#88a0a8,#90a0b0,#90a8b0,#98b0b8,#98b0c0,#a0b8c0,#a0b8c8,#a8b8c8,#a8b8c8=
+,#a8b8c8,#a8b8c8,#a0b8c0,#a0b0b8,#98b0b8,#98a8b0,#90a0a8,#9098a0,#9090a0,#9=
+098a0,#a0a0b0,#b0b8d0,#b8c8e0,#b8d0e8,#b8d0e0,#b0d0d8,#b8d0e0,#b8d0e0,#c0d0=
+e0,#c8e0f0,#b8d0e0,#b0c8d8,#c0d8e0,#d0e8f0,#d0e8f0,#c8e0e8,#a8c0d0,#b8d0d8,=
+#b8d0d8,#b0c8d8,#b0c0d0,#b0c0d0,#b0c0d0,#b8c8d0,#b8c8d8,#b8c8d8,#b8c8d8,#b0=
+c0d0,#b0c0d0,#a0b8c0,#98b0b0,#90a0a8,#8898a0,#809098,#809090,#809090,#80909=
+0,#889898,#98a8b0,#a8b8c8,#98c0e0,#80b8d0,#70a8c0,#78b0c8,#98c0d8,#b0c8e8,#=
+b8d0e8,#c0d8e8,#b8d8e8,#b0c8e0,#a8c0d8,#a0c0d8,#a0b8d8,#a0b8d0,#98b0d0,#90b=
+0c8,#90b0c8,#a0c0d8,#98b8d0,#a0c0d8,#a8c8e0,#b0d0e8,#b0d0e0,#b8d8f8,#b0d8f0=
+,#a0b8d0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0c0,#98b8c8,#98b8c8,#90b0c8,#98b0c8,#98b8c8,#a0=
+b8c8,#a8c0d0,#b8d0e0,#c8d8e8,#d0d8e8,#c8d8e0,#c8d0e0,#c0d0d8,#c0d0d8,#b8d0d=
+8,#b8c8d8,#b8c8d0,#b0c0d0,#a8c0c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a0b8b8,#=
+a0b0b8,#98a8b0,#90a8b0,#90a8a8,#88a0a8,#88a0a8,#88a0a8,#88a0a8,#88a0a8,#88a=
+0a8,#88a0a8,#88a0a8,#90a8b0,#90a8b0,#98b0b8,#a0b0c0,#a0b8c0,#a8b8c8,#a0b8c8=
+,#a0b8c0,#a8b8c8,#a8b8c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b0b8,#a0a8b0,#9898a0,#9=
+09098,#9090a0,#a0a8b8,#b0c0d0,#b8c8d8,#b8c8e0,#b0c8d8,#b0c8d8,#b8d0e0,#c0d8=
+e0,#c8d8e8,#b0c8d8,#b0c8d8,#c0d8e0,#c8e0f0,#c8e0e8,#c0d8e8,#b8d0d8,#b8d8e0,=
+#b8d0d8,#b0c8d0,#a8c0c8,#a8b8c8,#a8c0c8,#b0c0d0,#b0c0d0,#b8c8d0,#b8c8d0,#b0=
+c0d0,#b0c0c8,#a0b8b8,#98b0b8,#90a8b0,#88a0a8,#889898,#809898,#809090,#80909=
+8,#8098a0,#90a8b0,#a0b8c8,#98b8d8,#80b0c8,#70a0b8,#80b0d0,#a8c8e0,#b8c8e0,#=
+c0d0e8,#c0d8e8,#b8d0e8,#b8c8e0,#b0c8e0,#b0c8e0,#b0d0e8,#b8d8e8,#c0d8f0,#c0d=
+8f0,#c0e0f8,#c0e0f8,#c8e0f8,#c8e8f8,#c8e8f8,#c8e8f8,#c0e0e8,#a8d0e8,#a8d8e8=
+,#b8d8e8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0c0,#98b8c8,#98b8c8,#98b8c8,#98b8c8,#98b8c8,#a0=
+b8c8,#a8c0d0,#b8d0d8,#c0d0e0,#c0d0d8,#c0d0d8,#c0c8d0,#b8c8d0,#b8c8d0,#b8c8d=
+0,#b0c0d0,#b0c0c8,#a8c0c8,#a8b8c0,#a0b0b8,#a0b0b8,#98b0b8,#98b0b8,#98b0b8,#=
+98a8b0,#98a8b0,#90a8a8,#88a8a8,#88a0a8,#88a0a0,#80a0a0,#8098a0,#80a0a0,#88a=
+0a8,#88a0a8,#88a0a8,#90a8b0,#90a8b0,#90a8b0,#98a8b8,#98b0b8,#98a8b8,#98a8b8=
+,#98b0b8,#98b0b8,#98b0c0,#98b0b8,#98b0b8,#98b0b8,#98a8b0,#a0a8b0,#a0a0a8,#9=
+898a0,#888890,#788090,#8898a8,#98a8b8,#a0b0c8,#a0b8c8,#a8c0c8,#b0c8d0,#b0c8=
+d8,#b8d0e0,#a8c0c8,#a8c0d0,#b0c8d8,#b8d0e0,#c0d8e8,#b8d0e0,#b0c8d8,#b0c8d0,=
+#b0c8d0,#a8c0c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c8,#b0c0c8,#b0c0c8,#a8=
+b8c8,#a8b8c0,#a0b0b8,#98a8b0,#90a0a8,#88a0a0,#889898,#809898,#809090,#80909=
+0,#809098,#88a0a8,#98b0c8,#90b0c8,#78a8c0,#6898b8,#88b8d0,#b0d0e8,#c0d8f0,#=
+c8d8e8,#c8d8e8,#c0d8e8,#b8d0e0,#a8c0d8,#a8c0d8,#a8c0d8,#a8c0d8,#a8c0d8,#a8c=
+0d8,#a8c0d8,#a0c0d8,#a8c8e0,#b0d0e0,#b0d0e8,#a0c0d8,#98c0c8,#a0d0e0,#a0d0e0=
+,#a8c8d8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0c0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0c0,#98b0c0,#98b0c8,#98b0c8,#98b8c0,#a0b0c8,#a0=
+b8c8,#a8c0d0,#b0c8d0,#b0c8d0,#b0c8d0,#b0c8c8,#b0c0c8,#b0c0c8,#a8b8c8,#a8b8c=
+8,#a8b8c0,#a0b0c0,#a0b0b8,#98b0b8,#98a8b0,#90a0b0,#90a0b0,#90a8b0,#98a8b0,#=
+98a8b0,#90a8b0,#90a0a8,#90a0a8,#88a0a8,#8898a0,#8898a0,#8098a0,#8098a0,#809=
+8a0,#8098a0,#8898a8,#88a0a8,#90a0b0,#90a0b0,#90a0b0,#98a8b8,#98a8b8,#98a8b8=
+,#a0b0c0,#a0b0c0,#a0b0b8,#98b0b8,#98a8b8,#98a8b8,#98a8b0,#8898a0,#9090a0,#9=
+898a0,#989098,#909098,#888890,#9098a0,#98a8b0,#a0b0b8,#a0b0c0,#a8b8c8,#b0c0=
+d0,#a8c0c8,#a0b0c0,#a0b0c0,#b0c0d0,#b0c8d0,#b0c8d0,#b0c8d0,#b0c0d0,#b0c0c8,=
+#a8c0c8,#a8b8c0,#a0b8c0,#a0b0b8,#a0b0b8,#98b0b8,#a0b0b8,#a0b0b8,#a0b0c0,#a0=
+b0c0,#a0b0b8,#98a8b0,#90a0a8,#8898a0,#809898,#809098,#789090,#789090,#78909=
+8,#809098,#8898a8,#98a8b8,#88b0c8,#78a0b8,#6090a8,#80a8c8,#a0c0d8,#b0d0d8,#=
+c0d0d8,#c0c8d0,#b8c8d8,#a8c8d8,#a0b8d0,#a0b8c8,#a0b8c8,#98b8c8,#98b8c8,#98b=
+8c8,#98b8d0,#a0c0d8,#a0c8d8,#98b8d0,#90b0c8,#98b8d0,#98c0d0,#98c0d0,#a0c0c8=
+,#a0b8c0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a0b0b8" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a0b0b8,#98b0c0,#98b0c0,#a0b0c0,#a0b0c0,#a0b8c0,#a8=
+b8c8,#a8b8c0,#a8b8c0,#a8b8c0,#a8b8c0,#a8c0c0,#a8b8c0,#a8b8c0,#a0b8c0,#a0b0c=
+0,#a0b0c0,#98a8b8,#98a8b8,#98a8b8,#90a8b0,#90a0a8,#8898a8,#8898a8,#8898a8,#=
+88a0a8,#88a0a8,#88a0a8,#8898a0,#8898a0,#8098a0,#809898,#809098,#8090a0,#809=
+0a0,#8098a0,#8898a0,#8898a8,#90a0a8,#90a0b0,#98a8b0,#98a8b0,#98a8b8,#98a8b8=
+,#98a0b0,#90a0a8,#9098a0,#9098a0,#9098a0,#9098a0,#9098a8,#9090a0,#808088,#7=
+88088,#909098,#a0a0a0,#989898,#909098,#9090a0,#9098a0,#9898a8,#98a0b0,#98a0=
+b0,#98a0b0,#98a0a8,#98a8b0,#a0a8b8,#a0a8b8,#a0b0c0,#a8b0c0,#a8b8c0,#a8b8c0,=
+#a0b8c0,#a0b0b8,#98b0b8,#98b0b8,#98b0b8,#98a8b0,#98a8b0,#98a8b8,#98a8b8,#90=
+a8b0,#90a8b0,#90a0b0,#88a0a8,#8098a0,#809098,#789090,#788890,#708890,#70889=
+0,#708890,#8090a0,#88a0b0,#80a8b8,#7098b0,#5888a0,#7098b8,#88b0c0,#a0b8c8,#=
+b0c0c8,#b0c0c8,#b0c0d0,#a8b8d0,#98b0c8,#98b0c0,#90b0c0,#90a8c0,#90b0c0,#98b=
+0c8,#98b8c8,#98b8c8,#88a8b8,#80a8b8,#90b0c8,#90b0c8,#90b0c8,#90b0c8,#90b0c0=
+,#90a8b0);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#98a8b0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#98a8b0,#98a8b0,#a0a8b8,#a8b0b8,#c8d0d8,#a0a8b0,#98=
+a8a8,#a0a8b0,#a0a8b0,#98a8a8,#a0b0b0,#a0b0b8,#a0b0b8,#a0b0b8,#98a8b0,#98a8b=
+0,#98a8b0,#90a0b0,#90a0b0,#90a0a8,#90a0a8,#88a0a8,#8898a0,#8898a0,#8898a0,#=
+8898a0,#8898a0,#8898a0,#8098a0,#8090a0,#8090a0,#809098,#789098,#789098,#809=
+0a0,#8090a0,#8898a8,#8898a8,#88a0a8,#88a0a8,#8898a8,#8090a0,#809098,#788890=
+,#788088,#708088,#707880,#787880,#788088,#808090,#889098,#889098,#707880,#6=
+07078,#788890,#9098a0,#889898,#889098,#808890,#808898,#888898,#889090,#8890=
+90,#889098,#889098,#889098,#889898,#9098a0,#9098a0,#98a0a8,#a0a8b0,#a0b0b8,=
+#a0b0b0,#98b0b0,#98a8b0,#98a8b0,#98a8b0,#90a8b0,#90a0a8,#90a0a8,#90a0a8,#88=
+a0a8,#8898a8,#8898a0,#8898a0,#809098,#788890,#708888,#708088,#708088,#70808=
+8,#708088,#788898,#8898a8,#78a0b8,#6890a8,#588098,#6890a8,#80a0b8,#90b0c0,#=
+98b0c0,#a0b0c0,#a0b8c0,#a0b0c0,#98b0c0,#90a8c0,#90a8b8,#90a8c0,#98b0c0,#90b=
+0c0,#88a0b8,#8098b0,#80a0b8,#88a8b8,#88a8b8,#88a8b8,#80a0b0,#88a0b0,#88a0a8=
+,#8898a8);"></td></tr>
+    <tr><td width=3D"120" height=3D"2" bgcolor=3D"#a8b0b0" style=3D"width:1=
+20px;height:2px;padding:0;border:0;font-size:0;line-height:2px;background:l=
+inear-gradient(to right,#a8b0b0,#98a8a8,#98a0a8,#b0b0b8,#f8f8f8,#ffffff,#f0=
+f0f8,#b8c0c0,#a0a8a8,#a8b0b0,#a8b0b8,#a8b0b0,#a8b0b8,#a8b0b8,#a8b0b0,#a0b0b=
+0,#a0b0b0,#a0a8b0,#a0a8b0,#a0a8b0,#a0a8b0,#a0a8b0,#a0a8b0,#a0a8b0,#a0a8b0,#=
+a0a8b0,#a0a8b0,#a0a8b0,#98a8b0,#98a8b0,#98a8b0,#98a8b0,#98a8b0,#98a8b0,#98a=
+8b0,#98a8b0,#98a8b8,#98a8b8,#98a8b8,#98a8b0,#98a8b0,#98a0a8,#90a0a8,#90a0a8=
+,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#9098a0,#8=
+09090,#9098a0,#98a8a8,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#98a0a8,#a0a0a8,#a0a0=
+a8,#a0a0a8,#a0a0a8,#98a0a8,#a0a8a8,#a0a8a8,#a0a8a8,#a0a8b0,#a8b0b0,#a8b0b0,=
+#a8b0b8,#a8b0b8,#a8b0b0,#a8b0b0,#a8b0b0,#a8b0b0,#a8b0b0,#a0a8b0,#a0a8b0,#a0=
+a8b0,#a0a8b0,#98a8a8,#98a0a8,#98a0a0,#98a0a0,#90a0a0,#9098a0,#9098a0,#9098a=
+0,#9098a0,#98a0a8,#98a8b0,#90a8b8,#88a0b0,#8098a8,#88a0b0,#98a8b8,#a0b0b8,#=
+a0b0c0,#a0b8c0,#a0b8c0,#a0b0b8,#a0b0b8,#a0b8c0,#a0b0c0,#a0b8c0,#a0b0c0,#98a=
+8b8,#98a8b8,#98a8b8,#98b0b8,#98b0b8,#98b0b8,#98a8b8,#98a8b8,#98a8b0,#98a8b0=
+,#98a8b0);"></td></tr>
+</table>
+                    </a>
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/evrtinggood[.]html#PZzwZXJgNLMSRbFLcsBnqNwDbVVYWl&4AztzvMXjaA&346524/1606/=
+oqkywcekzn[.]home[.]php?sq=3D32-195982&lk=3D41356-8&page=3D628" class=3D"vi=
+deo-caption" target=3D"_blank">
+                        =F0=9F=91=89 Watch the video now to learn more.
+                    </a>
+                </div>
+
+                <p class=3D"paragraph" style=3D"text-align: center; font-si=
+ze: 15px; color: #475569;">
+                    The information is easy to follow and takes less than a=
+ minute to get started.
+                </p>
+
+               =20
+                <div class=3D"cta-container">
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/evrtinggood[.]html#ihavbUiFypOWGMvgYgnJmIpBPjIWtb&4aEkvToEaNE&346524/1606/=
+uwyspnpcbb[.]home[.]php?sq=3D32-195982&lk=3D41356-8&page=3D129" class=3D"ct=
+a-button" target=3D"_blank">
+                        Watch Before It's Gone &rarr;
+                    </a>
+                </div>
+            </div>
+
+           =20
+            <div class=3D"footer">
+                <p style=3D"margin: 0 0 8px 0;">
+                    You are receiving this email because you subscribed to =
+health and wellness updates.
+                </p>
+                <p style=3D"margin: 0;">
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/evrtinggood[.]html#oqFOqYcnLptpODmVlhqHlHvhNzgxNS&5fTfbviDGyr&346524/1606/=
+porfhesbgc[.]home[.]php?sq=3D32-195982&lk=3D41356-8&page=3D557">Unsubscribe=
+</a> &bull;=20
+                    To Unsubscribe Click <a href=3D"hxxps://storage[.]googl=
+eapis[.]com/worklinks/evrtinggood[.]html#cZHlQlVOlDqcZUDzAVfZwTBnvrFzSB&6gd=
+ZgwAyERf&346524/1606/hsysbcxfih[.]home[.]php?sq=3D32-195982&lk=3D41356-8&pa=
+ge=3D015">Here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+<table style=3D"display:none;"><HEaD/>
+
+<div style=3D"display:none;"><HEaD/>
+=09
+<object GVZFSJQEZMPOSBNMZJWCZXLAVBZGORSRHINUNCNOYPTFREZEXDWBDPWXQNBF>
+
+Dear UHPIAYNLGSKBSXJZWOGVGF wiwbwwfrleraywcgjordyi,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is lcjmktbhwejtbkvmvhszoxr=
+esinv.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+<title>
+
+emd=20
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi ucqukzwwxksnyznktz,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:=20
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi oklkakkvgbriirezyvthhzwf,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ehzeorlwwfdxihtqunkpgzeoed
+ Site ID: michjvtneddkdqvpdpezyhmbb
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+Team VMRPYHVNLHGULSQPPVVAWT
+
+Powered by BFGFGEEXMOQFUKQNWAFHVM=20
+
+</title>
+
+Dear VGFUKUCJVGJJBFEGKVLJWBAKW ukbnbrjjqurigercgomoxdmbas,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is zpjgyaggqklgultezpkkurw=
+hd.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+=3D=3D You need a budget, and your email needs confirmation. =3D=3D
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood FUCVDRTHBVJCDGJKSSPQNG,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+CVRCPRQXUGQLYYYHAPCWPJXBUKYWLMNIUETMZNUTOBOBLJRFGIPXCTUGEFQEUZSEJGNYSKFSAND=
+VYHOJOCAOWJHVVPVKQWFJOWKBCAGVOUKPUVLLLEHLCTUIDFYZJKADDISAHJZJVFVZACAYQMUWTL=
+LQJGBTBXKQCSWTIOAXWJUDXRQTEGUHYTRLDJRLEKNFIEFMNCVE
+
+ Hi KUGYRFUKZGJWBBPGADXFRR,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+qgjyalsrdyguwjcutsryibjaykkxhhtcrpwwottwlmtioliwkrkykpotvvuaedtvvamthkvxtnt=
+cygiekxqaeqikuzcisdyhvbndjuadvhhmkfqtkekpegnejfiierhdocfqbmdruuqzqwwekwrjun=
+gbifpogtahpqlfcqzsycezyhricnzulfecsworbwlwvssvkdur
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi HK94A0KJS3IX3ET5RLL6IN2HV,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ktrt
+ Site ID: bmfn
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+
+Team PKQAXRTBIWGJYWJJHROZTA
+Powered by CBZQTQTCFPWRAVBGABCYEV
+
+Login Name: WFREPVIDPAHDCSVLHSIFBN
+Password: EUGMLHZHIQBWGYXDXAJLRW
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: LAT
+Password: GNTARODNNTLCGWPAILRITM
+
+	UFS1MO3EQL9OQXZZAM C0YGDXB4GIDM99O A4ZMM48RHRODF EM7B5G6WVVVNX6LOEX XGRC6U=
+PEUKSDO6P H3XZK75JF9F2M TRAIB917DX7M42RVE9=20
+	KJ83H6P1MMSFOSS9I8 1QPVW38Y4ESQUGB A77OTSLHG8D54 9J2E6XDENIKABBMWAW 37IRB3=
+UO72NQXRW 6IQXEUPQZBTEG D503LUOB9I3GUNXIDH=20
+	APCY7E1QHPIAQNP TOOS8RFZH0Z0D S14SPMS7ALF5K5SCSO 95LOSLZJYVA7Y84 KB29XQW2I=
+VVRR U5UK8IF7DK6ZB0Q3WG ZV7HMEA1S8YW5BE
+	RNVO9LQB1O6WG RSYLZSUEC84L5N8FKT 0FV3F50R9GL19TM DNP63DA9NWBTM KAIOJ1I69PY=
+MBB65M8 MBH9MUTDVQI84P2 6PI24U2IKEFG5=20
+	GDDS7OJ1R8YM81ZWTU X37VIY4RNKHSCX9 WMELAJRVNVOC1 NM96NML7WDSJKSS7LE H91SUJ=
+QR7R0BORL TVAGVE7LU9AGJ QTZ3I091E0LA05BNF1=20
+	DDK4QFMQ8LYV2ME D00F9VN6J6DM6 SKQE9B75C97N9UT6Z8 DOUSQ1TI02DYB3I M4BGQEXZN=
+204P 3MDGQ7IXLRDB9QQFA2 ZT8XAK70BG1FSM9=20
+	GR9OSWYRTOBUG EWDHLG5DHH3O5B49L5 YWEF592JXUBZPVA Y4EHZI3VEY305 LWS1JLI8Y3A=
+PCATX1U 0QWGY1YB7FIC3RF ZDIO5H2HX5SOE=20
+	K4G2D6FIT8SJWOWZVW ZQLOGEDZG9AU3MS EGLHQQTBVXG5C QQSXRUA8CVCC3IHTDE N4BVPL=
+71DXPM7TC 1WXSUVMPY0HHJ O58B0L7GVJDT66J8JL=20
+	GQAKOCY9HU27XBR CT49ZSGDIJKYS FH3ZQRVBWKHGHI5EVK F7T2SUWD309X485 CPS3G7TWZ=
+941H 4ORUAPPVFJJ9UZN0S3 M1NAUY163VOUQQ4=20
+	EW1J9RX428M0X I18W6G76GKXX07TNDU JZNG2KZE5HSFEQ2 IS3J7I50AJPPT JYB5N5SIDLG=
+HRFWU5D QZSNZ03E150GFEL MEXYLZKQ09VL1=20
+	80JJGOJRZMWD3PHIQM XOBZBTIEGQAO3HE MN2FWI0D9G8C3 Z6AITZO53WWTWEWUX9 LEN5R7=
+Y7EGFOES2 29Z8R9WQ7F4DV 4JPP7ME2P4C12IPVRS=20
+	2HZQNNHO8YJBQH9 YFP48KOJ3T0JW OGSUSVPSKSGFMHRKGQ VAO5JVBAYONOHKV 8EN9BPYIE=
+JGKT WPOXQK86HRTD5KCX5B B79WBVKA6C4GS2Q=20
+	VD3DMBTK2EO28 1Q27FDK6V8NIQ30H7K SEDCX9AWJXX84MP 2HVBG41H2TTPA BIDNQ6J1YL9=
+HMG0LNG E1XSJHGARQ996L1 29GP520IQLS5F=20
+	P49UL0OHE2JZQ87IAS R9292HTZMN3WNX8 B2ZHO1O6AFNK7 UMT07E7GOD1DYWICD0 6RFXVZ=
+SM33LY9RL XU0495A1VXT55 0MKCETSE657PLKCG4N=20
+	HY1RVHEAHY5LUZK DR8LUFRXUJLH4 NJVFSGX0X4GUXAUCTF ILP7DOZVPA3GSHZ 7AK0I8FD5=
+FRFO PEIKJ7GBC5Q2GZ8J7Q 44B348123OIPM9J=20
+	D1P04LZI4UQDT 7FN565IW2ZE4PZAVKQ KF5ESDQ6U1U9JEL 5V7XP99XOPP2G B6PIJIKT4PA=
+K1PRX2C KA68OP7COZQTZT6 512WNUE8VO3L2=20
+	J622CBF67GYVDF1BCG 108JNA5HWAT9HPO NKKVYA2UAGIQW QB0IGBBVQWI5ECGK6T I2JBH9=
+SL2UEO3AL QJ6ITYDUR07AU ELZLJOYL53N72RU0L5=20
+	18CT56CG9KI1RYK IR2NU4YSKOM5U 8LSX71UQM162GOU0A9 AVOG7CTL0UN9DPT O8BXYKMUM=
+0AD4 U69FC1D43XEE07KYSQ WK9AOIAMA1X6W7L=20
+
+More than a quarter of Europeans surveyed believe Jews have too much influe=
+nce in business and finance. One in five say they have too much influence i=
+n media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play f=
+rom anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most=
+ needed, according to a study that found levels of assistance had dropped f=
+or the second year running.
+
+The EU and its member states remain the biggest development donor group in =
+the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid=
+ ? but its contribution was 5.8% lower than in 2017, the European NGO netwo=
+rk, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income=
+ on aid, laid down in 1970, has gone into reverse, said the group. Their re=
+search showed that aid decreased to 0.47% of the EU?s combined GNI last yea=
+r, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid t=
+arget.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? d=
+ecreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable developme=
+nt],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the t=
+arget in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from=
+ 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the wo=
+rld, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to yo=
+u
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more ai=
+d and ensure it is used effectively to ?make the biggest difference to peop=
+le who are most marginalised, excluded or discriminated against and the poo=
+rest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some=
+ countries had included domestic spending on students, refugees or security=
+ in official figures. But such costs ? like debt relief, interest repayment=
+s on loans, or assistance ?tied? to the donor country ? are categorised as =
+?inflated aid?, since they do not necessarily contribute to development and=
+ are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee cos=
+ts decreased by approximately 35% and the use of aid for debt relief droppe=
+d by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Deb=
+t and Development, said he was concerned that the commission is overestimat=
+ing the potential for ?blended finance? (linking aid with loans from public=
+ly-owned institutions or commercial lenders) to help achieve the sustainabl=
+e development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported co=
+ntracts were still awarded to firms in the donor country. ?Donors not only =
+need to untie all aid, but also make sure that their procurement practices =
+are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, =
+the UK development network, praised the Department for International Develo=
+pment (DfID) for maintaining the 0.7% pledge and ensuring that the majority=
+ of its aid reached the people who need it the most. She added that other E=
+U countries needed to ?step up to the plate?.
+EXAVKIXIUKIFAMJLQIOANKKUMSHBXMGSXUWCLGSGPXHCXRXUSWSFVRVLUWGASATNZPRQTBYTGMI=
+NZDDTARVSUPKBPHNELECWEGLVILLCODNXMZPZVTSUAXSTXXEHYSVLAFEFCKMMXDNILEVNAWQXOQ=
+QVQYEXTDMWAOTMADDOUFQNXAPASTSFIDBAHQGFYFGRWQDYKWTDJ
+Godfrey said DfID would ideally have oversight of all UK aid, rather than m=
+ultiple departments, since this would ?ensure not a single penny is diverte=
+d away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal =
+Democrats have all stated their commitment to retaining the 0.7% aid target=
+, equating to roughly ?14bn, while the Green party said they would raise it=
+ to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development hel=
+d by ActionAid UK and the Overseas Development Institute on Monday, Lord Ra=
+y Collins pledged that Labour would triple funding to ZQXDAXCGCGLEIIWMALSGW=
+HJEBPMWBLUQTQSDVQHSYXPAXQKXVRUGWZUSBRZNARALMFPZHWKKMXPAZCGAGRFIZXWWZKOMIJHM=
+ZXJKCSUPHSMJOEUPUBHWCYMQEEPHPPTPRFFMTMADDIORAKLEYMMZWFHDQONQWPPKFFYFLZAVGRF=
+MDAMGLKOWGFRBNYACMGAGYPBMRJEL roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said =
+her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but r=
+estated its commitment to the 0.7% target in the House of Commons earlier t=
+his month. It stopped short, however, of committing to the retention of DfI=
+D as a separate department VZRMEZOIYZTBMKBTPWCKVRAXKLQSVWMBJLKNZXZGQGPYPDJS=
+QIWNENDJEOZVKZSELZJTAYWQWBNFAVNCVAVSBCHPXLXABESIOETTHJIUSZKIZYDNPYCFVBKXCHM=
+TPVAONGMNJULBWXEHPJVLVQMRGWVFZEIVYUBPRUFTBLITLRKIQXVZSIBPGUZIJYGDSVZAPFMMTJ=
+BHI to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries repo=
+rt, also published this week, called on the world?s poorest nations to ensu=
+re external finance from all sources is ?directed to nation LTPDVDYQGYECRRQ=
+KBVVSUCFHQLRGOZCAACTASOXPVFOONPEETLGZNLIBHFCGDGPDWTWZXXUMITJLBUABFTVPWWCONI=
+HMIGHXUDMIYVYEGJZHQDKKWQACPMJEZVMGGBLIHINZMXUHWQTAHNCFCNQVBCRKSDAKVUQVOSPHV=
+UTUFJTNRDVUQBPPETXNUBYNSDBARFLKJIHRL development priorities? as the best wa=
+y to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and sup=
+porting the Guardian?s independent, investigative journalism than ever befo=
+re. And unlike many news organisations, we made the choice to keep our repo=
+rting open for all, regardless of where they live or what they can afford t=
+o pay.
+
+The Guardian will HWVBIYCGBSEAHODBUEVKTISWUNEEDCVMSMOHICFVSMNWUYEFKSFACEQIA=
+MIQDEJRTNYDKJYBOUUOZKUNARWDQBMMSQZCBVYOQVOCXCYMLBVWPIUXBKDULLIZSYJNNGCKCYZL=
+KOOFEWTACOPVQNTHOOUDWYCFELWRVYFMZLJXXLYWMWMIDZEBPTBOEBNLAKFVCJFKIPYCFEHWHEO=
+FJPMQUIIPVIYCODUCWBRPTTXTCJYZVSRWOSYBPYADXRSWGCRFCRMGARNDXKMELSJKJDDIUGQKHY=
+WXYPIPAQHQQGWNZLCBTPDURACWMEHUBXOBSDNFYXOWGLVARVKHMYMBRFZTVRIVXRJGCDYOMDXQF=
+DLGJZJOADOBMYMHYZUJHDKBCHFHMBZHQRHIZFDPHDUL  ?=20
+from the escalating climate catastrophe to widespread inequality to the inf=
+luence of big tech on our lives. At a time when factual information is a ne=
+cessity, we believe that each of us, around the world, deserves access to a=
+ccurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own op=
+inions. Guardian journalism is free from commercial and political bias and =
+not influenced by billionaire owners or shareholders. This means we can giv=
+e a voice to those less heard, explore where others turn away, and rigorous=
+ly challenge those in power.
+
+We hope you will consider supporting us today. We need your support UGMBZDW=
+DGMITHVLMYUZBKOIWQUQEMHTKHZCHVFSXMGJJTMUFTFMSQAJLDKLKONFJXIYKIBRWLDWMQGOFQW=
+LHGJFLUNZXZHBNLIYYBCWISXGJGBHZDEVUOOOHQOEDMEUTQGLUZCSVPVNAPQOIAEHFMDECIRKSC=
+YWSPNRENPVWAQVUIJJCHGKYRQEBLDDTQCVKTBDKBHSZ  to keep delivering quality jou=
+rnalism that?s open and independent. Every reader contribution, however big=
+ or small, is so valuable. Support The Guardian from as little as $1 ? and =
+it only takes a minute. Thank you.      =20
+
+Parsec Cloud, Inc.=20
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_14042074
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_14042074
+
+
+
+------=_Part_1_14042074--

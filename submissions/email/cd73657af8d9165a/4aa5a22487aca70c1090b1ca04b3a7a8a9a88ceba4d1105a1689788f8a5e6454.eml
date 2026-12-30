@@ -1,0 +1,165 @@
+ARC-Seal: i=2; a=rsa-sha256; t=1794963633; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=cG/4pKJQGaKkEKcB3NhbUVyeCny2TfEftpGTXlnZ94muxTl3VyeFXhhc840u+HVBz0
+         1xbVHKB/QiPOBSln/DHEMjhGDza0lTLsB/e4jzAT0rwU6ffbLT1A9E1mTzFSTDeGvO+9
+         dcamYSco+HNHDEwN4qUhwiTrW7oV8j5kB3D0xeFidyMHs0uw1y6BtsbFydx1eqxP0KGm
+         PjPo3GUcxsxLKKPseRJYQkF+4KjH/fqidrD78XkSkKohFwoEQ1En1GANsa36qm9hw3MH
+         TVOvXObOpoygjR7teToZaWM49jahM1GDxeba9B5IdfXnBI3fNKb0u+gHrYLELhtzIMVh
+         R8yQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=eQEg4vQYSBurMItp+nV+ithNckBtOjGhR+dnY5ky2Yg=;
+        fh=OyBJhkY9A7uaa9ZVKsFcCuYG0wwm1lKEl9tvwYVDNt8=;
+        b=SJj6ZIYs7eT8vyQg2Hl55r02bLJQn1jZkoU2vb6AlNgDJF4/rXxl4qlWQ8Z0j4aFLm
+         DeYkQzpm7SoXn1j23NBZ6q7YkjF4pB4qR2TVmmF1WEM3OrOgA3XFJO0B+TtuqN7JqH9w
+         P5EXup4Z+p5m0wyxpGOjwI5mbKtDg6QknteAuiLmEcBbI2hXcZER2ViO4qYfC8YIrWPv
+         36QCWMnsD64PgJIyHMJeoqJb34rR9X4DG6zahp6O0NzwQ9qhluu2wCUEDF2+ynxV9MTV
+         kmbEBYPKEM4mv+4XFTxRMJ9bhBk4W2MBPaq2Y90k78YsCqcOltky/w9plbSAvNR+uKpV
+         JZyw==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=redacted@moe-dl.edu.my header.s=google
+ header.b=hgKp+0+l;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@moe-dl.edu.my designates
+ 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@moe-dl.edu.my;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE)
+ header.from=moe-dl.edu.my;
+       dara=pass header.i=redacted@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@moe-dl.edu.my header.s=google
+ header.b=hgKp+0+l;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@moe-dl.edu.my designates
+ 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@moe-dl.edu.my;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE)
+ header.from=moe-dl.edu.my;
+       dara=pass header.i=redacted@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1794963633; cv=none;
+        d=google.com; s=arc-20260327;
+        b=MWZphZ4LTgEeGUFBZ/aas4Y85XUZjKuuTm91FT0QRArL1JhcojdJyynrzbMJu3ujeY
+         n6BO9cCUonDOTg6zYoL4Sdxk03kxJWSc/uycURVLgmx/V20Y33vPUTYH/fmgmt462c3O
+         X7uosOA2+rVQba5d/gFWd1tRefZqynxpod5Ge2XFz94ubyCSgwZkZO/NuJ3I3steAZoz
+         O6tsr4jua2j8u4W2cz8Mpjgf+n3P5WO8MYVdwoFBGA9JNRlNwGxOZc8BglLpLfCUm0qw
+         O48qLxY6Xh0U12vFRar+jtQK7YBK+mktTXkp1dkmzoytZn1xUALWSo0K9NwUHN03rdm9
+         Ck6w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=eQEg4vQYSBurMItp+nV+ithNckBtOjGhR+dnY5ky2Yg=;
+        fh=OyBJhkY9A7uaa9ZVKsFcCuYG0wwm1lKEl9tvwYVDNt8=;
+        b=sV8vrpzJuqQM8flMVZdWviLNg+9JMtYyaixrVkA5xJJrVvOknvJccUYr1L6vkVWSB7
+         xWM4JArvE/aQIS4QBCT2fuvBInmJYG+N6yz7hU7nlr/Z1hXR/Dm/xg4L4I1GevIzNqKv
+         MLaEh1ZvfyE/Ax8/Gr7smiFitdjwpxpO95wfLkRVxRd+W0hA0eAMb6aBcjFF0lHp2rCS
+         kCBFb321Tuari6tkQh1bZ2h/XyhmCVFG8yl35teJOQB+roJXCov71o/iTpBcAWbs1JPm
+         tfDZQhH9c3fdFK0hvD0xJxd5mBhS5LgLKwoye3k4U2yFNmHpnBIWg8Ktw246fKJv4Fh+
+         O1+g==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=moe-dl.edu.my; s=google; t=1794963633; x=1795568433;
+ dara=google.com;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=eQEg4vQYSBurMItp+nV+ithNckBtOjGhR+dnY5ky2Yg=;
+        b=hgKp+0+lori/AbpHILWYcra3szzSoZHdxaeSEjMiRCHq6NnGjH9DsSiCrt8lDmk7kc
+         9h/4zY+5NaUfkn9hb5tsGbb1RFYgnzV8eBjMz0KRtrg/b/RaNoCpZFLKP0t2YDhrsz11
+         gfjw225TMr5s78qGidAXdWV+9H6lJ0uAQ6RNE=
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1794963633; x=1795568433;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=eQEg4vQYSBurMItp+nV+ithNckBtOjGhR+dnY5ky2Yg=;
+        b=TCdM/Uy78nOe0UUOmvzr1Xm/QmFq1ob436I21BBqV7fe1F2bRbiXZYYruquwYfq08N
+         drIqiABCp+Qbq6a2V0AFsuAN7Kjt3brpzwBcKRGDpDwt2shQkJNsxz2IlAJFX7ef85KM
+         /Aelqzun+k5jpV+YVTLSNI+MYX7EFF47EZulF1agGI34KJ7wKexQd7ueB2z9h5ufDT9v
+         NiuzPCMXjsRXcELVNfvUlnHqc7XCXetZkiSZi/dsR4zOJPMtup3Rsx/3Q4w/QXznWtpu
+         QXEiT4lLvdENNtTgGGYr3JXvUDrFnR5LvJBDJvVSiPhuyRXsU9q2VMY6qhVdfiUjYY++
+         JnJQ==
+X-Gm-Message-State: APuU4Z9/zmXVrdwrSrb4F6/e6zQaLW/tvczX0hO6s/yRLAB6/ho2OfQx
+	7BnwOMpAoGlkRd85kaScJ0jDr04TLC5NiXFwgq1Z1+0bI3Qjp2LEZtvgYJYXsQV4WAyQ25fgBYc
+	TRKdWIstp30dh3psOiuL27xNzREz5dkyE1IxI9M/A9zpLN6zRNKBxT4kUug==
+X-Gm-Gg: AYBFou3KBJQiswKUPgHfO6bvc9c4hGFAyDIpsZsdRwUwlQpauXllalxMlDY2Ae4WfhZ
+	pBdmyTzyXZoqaQRtXmuy1YrGwsN0rTfLUDksfWBYgQeVuhB79NyIPLWY2sBPK8Zo/hNkDGuhDD5
+	LKs6CQ2zkYyGiACijLrAi2rVrVQ7d4BJB2/X7WMkSYb9CzhEJ4DbrlFj8iTqTAbONGD4Bc3Qzjx
+	9XD/n/SeWfQmWYhka2qPcHCaVD7Ze8YE1hZ7ltWVEJgN/GPXgAjIhvmNo2HuI8HdyBHKrSHB2ib
+	oBF9E/5pWlvOetr/KLbcchYy6c36zJzo5MztbQ3AlSkniLXadFn4qOWIE/dS66GhjVANN5O2kkS
+	0I4BHeKsPmrsO0dBZ/tRj6730+DMCac60JG3jPSMwF6FxJtkYVTtX5o3ivhyHldhuij2tKTPdBb
+	QexHLAyVE=
+MIME-Version: 1.0
+Sender: redacted@moe-dl.edu.my
+From: redacted@moe-dl.edu.my
+Date: Tue, 17 Nov 2026 19:00:32 -0600
+X-Google-Sender-Auth: v_yjezXJZ7rX2tX3yXIpWqEnjvY
+X-Gm-Features: AclHuK_jWoJy_5xBlOciUtAh572A2rUY9KrOIo4a6VYtIrNmkPsIV8LXveNK6Ps
+Message-ID: <redacted@mail.gmail.com>
+Subject: Re: You are Invited
+To: redacted@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000bcfbc506608289a6"
+
+--000000000000bcfbc506608289a6
+Content-Type: text/plain; charset="UTF-8"
+
+ Craigslist For Sex
+hxxps://sites[.]google[.]com/view/flirtynlocal-vv/home
+
+
+
+
+
+Sent from my iPhone
+
+--000000000000bcfbc506608289a6
+Content-Type: text/html; charset="UTF-8"
+
+
+ 
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+    background: white;
+  }
+
+  .message {
+    font-size: 40px;
+    font-weight: bold;
+    color: red;
+    margin-bottom: 25px;
+    overflow-wrap: anywhere;
+  }
+
+  .link {
+    font-size: 30px;
+    font-weight: bold;
+    color: blue;
+    overflow-wrap: anywhere;
+  }
+</style>
+</head>
+<body>
+
+<div class="message">
+Craigslist For Sex
+</div>
+
+<div class="link">
+<a href="hxxps://sites[.]google[.]com/view/flirtynlocal-vv/home">hxxps://sites[.]google[.]com/view/flirtynlocal-vv/home</a>
+</div>
+
+</body>
+</html>
+        <br><br><br><br><br>
+		 <p>Sent from my iPhone</p>
+      
+    
+
+--000000000000bcfbc506608289a6--

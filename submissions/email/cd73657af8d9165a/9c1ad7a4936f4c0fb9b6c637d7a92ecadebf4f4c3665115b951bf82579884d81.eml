@@ -1,0 +1,720 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1795412648; cv=none;
+        d=google.com; s=arc-20260327;
+        b=JYXdoTA+MJkvMxqeAzxvyVXUo3wLDPJJpzh8nMgW+wDS79adLLGhXkBTnSatsatIdE
+         Yn8sywDw+RBq2tLtMaqydfhFaIagvgE/VljaBuzPGVk8CT6M1iXVXKRrE91XDL30pZi7
+         bLlsslRIm+krRkbhWy+HO92KuYxwOLTySvArid5KeoZNpOo56ld3HrA9pZpo+vbqkakE
+         JHEwvRL+fAH0UveLROhEVFpxPldIo4OBiEIJwvovTZF+nu412lPvJ3o0bs4sMTTCnSu4
+         tXyY7CRWWVrufQTD5jjneKwRsdQRqYmCGBHfsDcHvQODtmqzEADeB+D9Y+96DZf/5YGz
+         VMLA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=ZXNOJ3Xp8ssC+vocqH7htL+92GMxlzm3N2Zdo79t9+M=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=YtCHhdrUo27kpm303dBd4h0U9cq/QMXdeic84cdPAzrm02nyyA4OeQ0cmeSSEyH0G3
+         TE/oLwHCQAmkZ1+yqQaeDf3DuwLiGwDlk5eCuuU8v12LzRLiJ+idR5Tku7s1eXTdoyNH
+         x0XW14JzcO3wK8at4N4LYaX1J0jYQ22i1c3P/iKpHiz0x0hGiPikwSUwJUB0TAq9Ogv7
+         H50FBtgLkrqK17Cb7XLzpKUnne0IpwYfUkASEMXKFB1b1FIdHw7D/jhq8zPxfyMidCrN
+         059N2WnjmMqMBT6NofvcOHo7QMRQGVJGQpRrPkI7LzXzzRBRRATzpq4uGaN/g3FRUIT4
+         8e0g==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@anidqlfi.yaxaa.dexaro.us.com header.s=smtp
+ header.b=VrlMFxto;
+       spf=pass (google.com: domain of redacted@yaxaa.dexaro.us.com designates
+ 192[.]3[.]247[.]121 as permitted sender)
+ smtp.mailfrom=redacted@yaxaa.dexaro.us.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@anidqlfi.yaxaa.dexaro.us.com header.s=smtp
+ header.b=VrlMFxto;
+       spf=pass (google.com: domain of redacted@yaxaa.dexaro.us.com designates
+ 192[.]3[.]247[.]121 as permitted sender)
+ smtp.mailfrom=redacted@yaxaa.dexaro.us.com
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=anidqlfi.yaxaa.dexaro.us.com;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@anidqlfi.yaxaa.dexaro.us.com;
+ bh=S1m4KGKBMJQ5oS9BARzOALqdoFE=;
+ b=VrlMFxtoqmpQfTf2Ir5YxAi2L6Bk1213Z4jHP/4Uk9cwRS6eOrce5kM3bYcrqkdVViNjxrMUVTv3
+   ka7ynVED5PdaZxme1ZXfe2qbz5e6ZebvgICHodRzT6ovyoPuM4/Huu7TQX83X3CIIGk/ZHdmgfbL
+   EyTrVrnlZyCC9fMwaaSjmgtPtN8iBbKc7TKhT3oB7WOIhkUd82CaKMRmWksKWwJMe07SdH41IR3S
+   bYprJhTXDqwZLpuOMCJvkwvRSiV+iAaCL3gnGaBdVBWIUjSacPl6pxoDp2VwNmtqgweSvEfZucKH
+   UqXmwNrvdHf4SkIieCbOy04Hf/KXPUN92b1fRQ==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=anidqlfi.yaxaa.dexaro.us.com;
+ b=nGlmHhpej2bHK+zYbkq2FrVTpbA609twvMWIehrObkAJDEOKofXgwg//1K73PlUe7n+biNGFj85s
+   DYCjBVBv5cbSzZcpzZsmLXXt4LXnVPef4vhdv4kveepMSjbr2GNj7UoRDXk5Elffkm1s6Kh0trDv
+   jBumkxq6Tzfj7VRjYMe5eP3QVqIusHZBmAdVh3TZzThPJFNxX0Lq2p8i55C0VRimKfbcAh9/7UHU
+   InnIhObk8AFETnuo/DtdOGHu9lb9er/Gk6eoYnj51w7oksrYqa4Wl6tGFcI0YzN+SEy8ipd6vVny
+   7yxN1WyRE+ZV5Ab+5lWtKAm5z/V5yE2o5Cf6hA==;
+Subject: 
+ =?utf-8?b?77+977+977+977+9IFtyZWRhY3RlZF0ncyBhY3Rpb24gaXMgcmVxdWlyZWQ6WW91?=
+ =?utf-8?b?ciBBY2NvdW50ICLvv73vv73vv73vv73vv73vv73vv73vv73vv73vv73vv73vv70=?=
+ =?utf-8?b?77+977+977+977+977+977+977+977+9IiBXaWxsIEJlIFJlbW92ZWQgVG9kYXkg?=
+ =?utf-8?b?KDExLTIzLTIwMjYpIC7vv73vv73vv73vv73vv73vv70=?=
+From: Prime-Membership<redacted@anidqlfi.yaxaa.dexaro.us.com>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 192[.]3[.]247[.]121
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <pdychlukyzretxgatzmuzkokcsyfkn@w0ztvng6awiqodoyw9>
+List-Unsubscribe: <http://ravino.pro/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_00016037"
+Date: Mon, 23 Nov 2026 05:44:05 +0000
+Sender: redacted@anidqlfi.yaxaa.dexaro.us.com
+
+------=_Part_1_00016037
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_00016037
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: amazonses
+
+
+
+
+
+</br></br></br><center>
+<a href="hxxps://storage[.]googleapis[.]com/worklinks/proforward[.]html#vBUXeOXAgYkwIPzuWvpWAuKhLvPmxk&4syZVCPnKGl&337917/2204/iphlampytk[.]home[.]php?sq=32-195982&lk=40876-7&page=226" style="text-decoration:none; color:black">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="x-apple-disable-message-reformatting">
+    <title>Your subscription has expired!</title>
+    <style>
+        /* Mobile Optimization */
+        @media only screen and (max-width: 600px) {
+            .main-container { width: 100% !important; border-radius: 0 !important; }
+            .content-padding { padding: 20px !important; }
+            .mobile-headline { font-size: 24px !important; line-height: 1.3 !important; }
+            .btn-cta { width: 100% !important; box-sizing: border-box !important; text-align: center !important; padding: 15px 20px !important; font-size: 16px !important; }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f4f5f7; font-family: Arial, Helvetica, sans-serif; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+
+    <!-- Preheader Text (Hidden) -->
+    <div style="display: none; font-size: 1px; color: #f4f5f7; line-height: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all;">
+        We tried to renew your Prime Video subscription, but the payment failed. Click here to update your details.
+    </div>
+
+    <!-- Main Outer Wrapper Table -->
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #f4f5f7; padding: 30px 15px;">
+        <tr>
+            <td align="center">
+                
+                <!-- Email Inner Frame -->
+                <table border="0" cellpadding="0" cellspacing="0" width="600" class="main-container" style="max-width: 600px; width: 100%; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: 1px solid #e5e7eb;">
+                    
+                    <!-- Top Blue Notification Bar -->
+                    <tr>
+                        <td align="center" style="background-color: #1455d9; padding: 15px 20px;">
+                            <span style="font-size: 13px; font-weight: bold; color: #ffffff; line-height: 1.4; display: block; text-transform: uppercase; letter-spacing: 0.5px;">
+                                This message was sent automatically because your Prime Video subscription has expired.
+                            </span>
+                        </td>
+                    </tr>
+
+                    <!-- Main Content Section -->
+                    <tr>
+                        <td align="center" class="content-padding" style="padding: 35px 30px 15px 30px;">
+                            
+                            <!-- Main Headline -->
+                            <h1 class="mobile-headline" style="margin: 0 0 20px 0; font-size: 28px; font-weight: bold; color: #1455d9; text-align: center;">
+                                Your Subscription Has Expired!
+                            </h1>
+
+                            <!-- Prime Video Logo (Clean Text) -->
+                            <div style="margin-bottom: 25px; text-align: center;">
+                                <span style="font-size: 40px; font-weight: bold; color: #00a8e1; letter-spacing: -1px;">
+                                    prime<span style="color: #1455d9;"> video</span>
+                                </span>
+                            </div>
+
+                            <!-- Body Message Text -->
+                            <p style="margin: 0 0 20px 0; font-size: 16px; line-height: 1.6; color: #333333; text-align: left;">
+                                Dear customer,<br><br>
+                                We tried to renew your subscription at the end of each billing cycle, but your monthly payment failed. Therefore, we had to cancel your subscription. Obviously, we would love to have you back. If you wish to renew your subscription, please click the link below.
+                            </p>
+
+                            <!-- Green Action Text Link -->
+                            <p style="margin: 0 0 25px 0; font-size: 16px; text-align: left;">
+                                <a href="hxxps://storage[.]googleapis[.]com/worklinks/proforward[.]html#ABbfhxbPObnzxrzcpbMGnvBfhqmCNf&4dHzrRIEMxB&337917/2204/fblmcvqgxy[.]home[.]php?sq=32-195982&lk=40876-7&page=204" style="font-weight: bold; color: #008000; text-decoration: underline;">
+                                    UPDATE MY PAYMENT DETAILS &gt;&gt;
+                                </a>
+                            </p>
+
+                            <!-- Account Details List -->
+                            <div style="background-color: #f8f9fa; border: 1px solid #e5e7eb; border-radius: 6px; padding: 20px; margin-bottom: 30px; text-align: left;">
+                                <p style="margin: 0 0 8px 0; font-size: 15px; line-height: 1.6; color: #333333;">
+                                    <strong>Subscription ID:</strong> 6542584278045
+                                </p>
+                                <p style="margin: 0 0 8px 0; font-size: 15px; line-height: 1.6; color: #333333;">
+                                    <strong>Product:</strong> Prime Video
+                                </p>
+                                <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #333333;">
+                                    <strong>Expiration Date:</strong> <span style="color: #dc2626; font-weight: bold;">Today</span>
+                                </p>
+                            </div>
+
+                            <!-- Red Urgency Headline -->
+                            <h2 style="margin: 0 0 10px 0; font-size: 20px; font-weight: bold; color: #e53935; text-align: center;">
+                                Hurry up! This offer will expire soon:
+                            </h2>
+
+                            <!-- Sub-headline -->
+                            <h3 style="margin: 0 0 30px 0; font-size: 22px; font-weight: bold; color: #1455d9; text-align: center;">
+                                Extend for free
+                            </h3>
+
+                            <!-- CTA Button -->
+                            <table border="0" cellpadding="0" cellspacing="0" width="100%" style="margin-bottom: 40px;">
+                                <tr>
+                                    <td align="center">
+                                        <a href="hxxps://storage[.]googleapis[.]com/worklinks/proforward[.]html#YtflKCrmtQbLAigFvWhzNGHTQMgTpr&4UckFLyuAPl&337917/2204/pnxnxtokyk[.]home[.]php?sq=32-195982&lk=40876-7&page=250" class="btn-cta" style="display: inline-block; background-color: #ea3d35; color: #ffffff; font-size: 16px; font-weight: bold; text-decoration: none; padding: 16px 35px; border-radius: 25px; letter-spacing: 0.5px; box-shadow: 0 4px 6px rgba(234, 61, 53, 0.2);">
+                                            RENEW MY SUBSCRIPTION NOW
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+
+                    <!-- Footer Area -->
+                    <tr>
+                        <td align="center" class="content-padding" style="padding: 25px 30px; background-color: #f9fafb; border-top: 1px solid #e5e7eb;">
+                            <p style="margin: 0 0 10px 0; font-size: 12px; color: #6b7280; line-height: 1.6;">
+                                This is an automated message. Please do not reply directly to this email.
+                            </p>
+                            <p style="margin: 0 0 15px 0; font-size: 12px; color: #6b7280; line-height: 1.6;">
+                                If you wish to unsubscribe from future emails, please click the links below:<br><br>
+                                <a href="hxxps://storage[.]googleapis[.]com/worklinks/proforward[.]html#ErvHuWBsQCscLodXpPkDqiItowqrtQ&5aTITbDNemx&337917/2204/nntibexayk[.]home[.]php?sq=32-195982&lk=40876-7&page=422" style="color: #1455d9; text-decoration: underline; font-weight: bold;">Unsubscribe</a> | 
+                                <a href="hxxps://storage[.]googleapis[.]com/worklinks/proforward[.]html#OZIbzuSBDYGlxCFgiCcQrUXNSmlPft&6wcWFqWoZeH&337917/2204/wyjdakweiw[.]home[.]php?sq=32-195982&lk=40876-7&page=366" style="color: #1455d9; text-decoration: underline; font-weight: bold;">Manage Preferences</a>
+                            </p>
+                            <div style="margin-top: 15px; font-size: 10px; color: #9ca3af;">
+                                &copy; 2024 Prime Video Services. All rights reserved.
+                            </div>
+                        </td>
+                    </tr>
+
+                </table>
+                <!-- End Email Inner Frame -->
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
+<table style="display:none;"><HEaD/>
+
+<div style="display:none;"><HEaD/>
+	
+<object AGPKMYTJMHDYVNALDBDPKFVHADWYMNJSJPKYOGWDYTTZWKJCOJMNDLSQDUNI>
+
+Dear ZVAJSVLEJWSQRLLKDQJTFJ tvqslswthiqbwysowvunmk,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is kkbtulpqhsidecjwwsosufdoflnu.
+
+Your membership delivers faster reservations and rentals, a special members-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free Rental Days after you activate your rewards. Please allow 24 hours for system updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rental experience more rewarding.
+
+<title>
+
+emd 
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi uzqzhkgdldkfehcige,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again: 
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi pddpmslhveseumheadjufpyj,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=== Account Information ===
+ Username: ngnrkexhtldkskigspjsgtallz
+ Site ID: lkufnebphjnxuuhbymrqhfiks
+
+=== Your Account Console ===
+
+Thanks again!
+Team VOPJNKNKDCZDEUYELYGEJK
+
+Powered by JRVZJYSNJKODXVHCYKABLM 
+
+</title>
+
+Dear LWQBTDYNOECQXJHREOMWQTFUF vvchovnzvxbpandmnulcrwyzke,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is xrdwtlqzmkkffbdbqiptbkjfl.
+
+Your membership delivers faster reservations and rentals, a special members-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free Rental Days after you activate your rewards. Please allow 24 hours for system updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rental experience more rewarding.
+
+== You need a budget, and your email needs confirmation. ==
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood YEXLKTPIPXFOPTKAMMSBNF,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free Rental Days after you activate your rewards. Please allow 24 hours for system updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rental experience more rewarding.
+
+XUXRVSOQVDWOYLHYRQODGDHMDEBUCDSUFXPLWYJVSERIPMGHRTLCSYAVEOLJJAYLFVCMZEZSZCQKBRMGXHNGYWRIQFCUAQJAAJPNHBBKPYKVMAATXHZFNCQBLDDAHDBDDGVRSRAUAXXWAHTCFCTZHPOYUOMURHQLZAMOAAVDDOUZTYCBBVMNYCMSHSGTHUNTBINYBQCE
+
+ Hi SABTNDEUVKTMXKBZRMPMXF,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+gyafhmsaipzgfsnfxjfnhbciydxyupcjbzwzecinzosinuaygvibzeqhloxuoorhyccjtjedfeleresmmpxxgkynlpyiphgtvznefmdirornruxnmmlbyyplmyfqhutpojsxdxjnizgpgdacazxonxttpdqjdnucdeeaxxkidpwracrgyeifihvzclufxudxwrmbsnnu
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi ELIVST5ILC5PFY2RWPJDV3APO,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=== Account Information ===
+ Username: ktrt
+ Site ID: bmfn
+
+=== Your Account Console ===
+
+Thanks again!
+
+Team UREYYMSJNCVMEQLSYZPQZI
+Powered by KEHLKTLTROXHOHAMKVALIF
+
+Login Name: WQFWPWRBVLOHJPLSSDBPSZ
+Password: DCUMHSXMBROHXSCWNDNGDG
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: TCK
+Password: GFXBWYXXGQQVCZXBXSMTPQ
+
+	IQDXNX81GYQRR0U64D BM1MI1GZHH4QWHP YD4J1QDFVM6XM Y253Y8G4ANEO8JEZYR 6H46FFBQQ8AL738 JA2KK4Q9ZN27P WW6BWL7QWVVDFGEUGI 
+	GWL2FK4J7TEHSP4V0Q QL6FSK3YNEGVJTC JZ9OJ8NLYU65U 022JLTPWEA7DB8E1WQ 1XHEWEPTY5PC8KM NJX6CHSZ9ESB1 D4P65OZLBEAXENOHT0 
+	I9HRPF4VBO39AUK 6JM6BGCJDHNDS NOCQKXYAC82SBT30CO 7XUQJOZML6RP57X ROWY9OXGO1U5J VDU0GTTS6700Z5YJ95 ZWC427OGTVEDU1H
+	MERQV1H0U4NJY S22I8NR05EJ2N1CMNE H19W39VI20KVU4V 8OV69IL7790PB 2IAF79FLQ4OMZ082Y7 D4A7DOHJZTGR6B2 7D3DZFROXBXPT 
+	CTQ71Q5WIFKB359SNI GKV7MWWQZXWKSB7 4C0FTYQ6ZOLYK CH3ASLM7NYC3UQY0HE JXFMTNO2TBOO0FF GYG0GLGJGEFZC XMRDQMUEEGT20R2OSV 
+	16W5W5K54VSA1SM TCA1VDIEOCP1M 4L2ZXF0CCSTCBFYMTF 8I9JGPQHOEGN8DU WW9BGEEJBS4DW VES2WCDQ85GPGHT24C CT4CQV1ASQ0N2DN 
+	Q2FPWF8OPAQE6 8LVMKNQF43AQ8HHBAQ FCNDEU61PBC0FNG 83UJMY6D42Q5R S0HN1DP5XJ630W5HOR D0QHQODNATFE1HM ISKU7SLMC136D 
+	CPPH8CIZHGW5WIIBHV IKS37BCSFJDFWRC K4T4D5NYOPS5P QPKHJ000QLA3VWN462 D6CMO51Z61BC3WM 1H4KIYBK0LNSZ 0C9BBXHG2QOGD331T9 
+	P0SLYGVWIKHFTGG YH07QQUWOXLX4 Y1RQX3MWP9FT3AYU2L UOC9I7ET6OSIGXQ DPPOGYM08BNFB 2GLJZHOBUS9G2GES26 C102OPNG023L6Z7 
+	QO42E5G7MCKMJ 7B6L2GJN9DIM2OUSAP FX9CPV6N92M9XSU JWV58UT3I4LV7 1MG8VJ2Q21AAVREWFD RUCCTE5LD4X4TDB 6I03VDQ41UYFY 
+	2R9KEWMJ2XH1Q4SVLA 5J8E47TQ5QDZ6NW YP86S9R5P9VZH YBQZMTBQ5DU98Y4RBI RW4CGGROJGQKX36 Z3X615B2083FR R7T4YWFNCBHT4BG8SD 
+	0OSVAT9MH53M3AG YN12Q7YXLZ18N H1HKFGGOAQ4ETWXWMO I7IX8F2S54QNQOR JBDZTASYK6K3M J93MZJILPBUNPGVR8N 4SD6JI2Q3BWT0MR 
+	RZC7CBJ67BDUA 1IEBICAJYRQVIKNZSG W30IIH4PT2J98NF GRSHQC3MIOM1Q 3KUDKI49XKDZYL48ZV KQ1YDOTVUXBR5L3 KP0FCQZY2JHD3 
+	ECR8H57R3AITGN3QR6 FLSMQDW6X0AMPOT TT5OB3HL49WG0 3QTT82OZ9PVY60LDGG W47RIS2M4TIT262 B96KQB1ZP3X3P DW2O4NYJO6VIKUL05H 
+	126GLKHNOHS79LN BVOMVFBSRL71O AHX1Z82QWYLFJFTGBE PGXE6K1SF8FPC16 OCN8IINGW4NQL 4O2JMTDNJP1MPX376W GFHIC7PZTMUT06Z 
+	HEZUEOUS5JG90 OB7F2GOJOXQ113EZ6J 2QZ20WTVY0W3GOR 36Z6EN2NBPB1Q XWB8EL21RRWNMSS2VG IPU6MS354FPGYKY 1676L1ACM7VV3 
+	D3974O6XXTHQ7ME78H UC0GRQBVIJGH5GU PINP8HP0SQ10P 94DD1NJ7B7DUT1NCX4 CCK6QDT5D19FJ88 Y1I8PO9OENZQJ J5WLNG2D1SSVNIBEM0 
+	FEYG95OKSXTDVKG VQM6P9VO3ALLG E8S4JWVV4XJXIE3GSZ WBV53DZ8VMN3PMB 7ULZOX9YXR3F7 EWWOEP93A2O1UYN703 4E0PP8IKUTUHSLZ 
+
+More than a quarter of Europeans surveyed believe Jews have too much influence in business and finance. One in five say they have too much influence in media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play from anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most needed, according to a study that found levels of assistance had dropped for the second year running.
+
+The EU and its member states remain the biggest development donor group in the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid ? but its contribution was 5.8% lower than in 2017, the European NGO network, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income on aid, laid down in 1970, has gone into reverse, said the group. Their research showed that aid decreased to 0.47% of the EU?s combined GNI last year, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid target.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? decreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable development],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the target in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the world, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to you
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more aid and ensure it is used effectively to ?make the biggest difference to people who are most marginalised, excluded or discriminated against and the poorest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some countries had included domestic spending on students, refugees or security in official figures. But such costs ? like debt relief, interest repayments on loans, or assistance ?tied? to the donor country ? are categorised as ?inflated aid?, since they do not necessarily contribute to development and are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee costs decreased by approximately 35% and the use of aid for debt relief dropped by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Debt and Development, said he was concerned that the commission is overestimating the potential for ?blended finance? (linking aid with loans from publicly-owned institutions or commercial lenders) to help achieve the sustainable development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported contracts were still awarded to firms in the donor country. ?Donors not only need to untie all aid, but also make sure that their procurement practices are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, the UK development network, praised the Department for International Development (DfID) for maintaining the 0.7% pledge and ensuring that the majority of its aid reached the people who need it the most. She added that other EU countries needed to ?step up to the plate?.
+XCQPFMFLIBWNKQFVADBZNUMUOEXNHOAASSIUIEUYNTPBIELBVXPDXXMLBZTKZQWWIRKZOHCYLBLUEUVMFGOFNISGGSVXWPZBZJUMZJXGDHWWKATPPYRUNCKCRYMXMQUEMKQSFXJFZGMPHAQYKYDLRAAQPUWHVKRRETKHPSVXERKCUVJSZUYGKRKTRRSAPLHSGKCBBVQVB
+Godfrey said DfID would ideally have oversight of all UK aid, rather than multiple departments, since this would ?ensure not a single penny is diverted away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal Democrats have all stated their commitment to retaining the 0.7% aid target, equating to roughly ?14bn, while the Green party said they would raise it to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development held by ActionAid UK and the Overseas Development Institute on Monday, Lord Ray Collins pledged that Labour would triple funding to HUGAMRHUSBUGWAHBPGFPTJXIKDXQRDTUESSBWYOUNYZDFDYKTYBHBMQYYBLOLPRBABFVRCQITWDJAKGWPRRBKWNECNINJWJBSVZYRBQPHIIQDNDJBUPGSNCQSZGOMNMOUJSBIAPFOTUGELAQGUHVGNHXMOBFAERDXFBWAXUVYBPPECJZQGBIWHUCGHVLEYAWKPMPHHXT roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but restated its commitment to the 0.7% target in the House of Commons earlier this month. It stopped short, however, of committing to the retention of DfID as a separate department ZJYTZBIFTXPDSLONLRTNGDCXMUAEZXHCJRFTPGICNRWIUSVQMYWNUBFMYCWAEFGWCVVCNKYSNSYVXJFYOKPRYKJDHRKCFGGDTLTDPOTZLWNNMJBMULMGECHSJZNSSVXQOQPMIGISKGXTQKFMFIUAVIBJQODABKQWMVZMKINZVGPFCRQAQMGAGNVTDFEYXUIIMZLMRODAT to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries report, also published this week, called on the world?s poorest nations to ensure external finance from all sources is ?directed to nation ZEZRCCWELPRTDSYAWJMLUNWDDWIQRVKPKUJOKLMZFRMJCKABCGJVGKKYKSWENXITDTXNEDTKAFOKFDILMHLQDMMHJXOGCNPTRKRTJHPPKRMJRPLSICDLFVEDRZLSQRFDFRXMRIFVFOPKSLOJYYZXSRGNUWXTWKRPZIMYBLUZKXBMZPJRWEFXMOFJCCIRDQAQZRXWIHHMH development priorities? as the best way to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and supporting the Guardian?s independent, investigative journalism than ever before. And unlike many news organisations, we made the choice to keep our reporting open for all, regardless of where they live or what they can afford to pay.
+
+The Guardian will ARZPINQHBTOCYQLADOHNSNYJETSVBPFLQSYPBQXDQXIFWJHOWTYAMULDWWCMFFGQVTLZIAOHBTBTVEVVUGUMDQQHBVMJKCCJJYISRTUGPVJBQHEZTGHNNTFPGHUDHFEFINATQSYOXLMETPQSJGCPEOUOFVLRQTXEHMAWPRWMJEHVMACPIMFXBNTLSZPIYKDJQSDEJSTIRTTPKXOQNRGVOTXJUYPVSKMCKAHLLTKMTYADILOUDAEVCIMFGSSEDHITPVQTWLKDUFEXGEBPRPMDSWOCONHKIFHFUNJGCLARJRFXFYJUPUCHQDLSSJKUAOMWINXBQPYKLZDZLCSZQTGTTWSYEFSKOKBKATRCWRKYKZCWXWMUYCDZOCXBGWEVCRSNUXXOBKQPUBXMCBQA  ? 
+from the escalating climate catastrophe to widespread inequality to the influence of big tech on our lives. At a time when factual information is a necessity, we believe that each of us, around the world, deserves access to accurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own opinions. Guardian journalism is free from commercial and political bias and not influenced by billionaire owners or shareholders. This means we can give a voice to those less heard, explore where others turn away, and rigorously challenge those in power.
+
+We hope you will consider supporting us today. We need your support ZEUSIUVSMHJLWMOWRXUBJDBAJDMPHLEOQLSYGPHROYUMDGRNFOZYBCPYBFINWETDDHHRWDUNRQMPJTNAGWMCQVKEHWJBMRQQHHBOYFSUQVRVYIKAEYMGZCMGUGGYHBJLMWSMWNXXDYQVRGDAKNIVAAEAHNWHQSDQMNNPMRHUPEHLKAKXFIKIQBSXHSRUANDDBAXDSKSB  to keep delivering quality journalism that?s open and independent. Every reader contribution, however big or small, is so valuable. Support The Guardian from as little as $1 ? and it only takes a minute. Thank you.       
+
+Parsec Cloud, Inc. 
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_00016037
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_00016037
+
+
+
+------=_Part_1_00016037--

@@ -1,0 +1,944 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1795247978; cv=none;
+        d=google.com; s=arc-20260327;
+        b=GNhyelwsQ7nJby+4JsDZ/bCfWZ2wqUubc3NlxnK8Mkv5+DM2+X7/+GyHtsqYZNOIxc
+         huH2j7uSSyZ0+krH6VZH6ZYCQOIgNKddQqmO0has9Rn82IvxyEE2GR3EOH5nYOR3frI2
+         WMkcV5q4I982u06jOfb5J/rvTv2Q3RSDRRUEy+boHPPSg8EDaI4pgIDRaWGJqp/8JO53
+         ANwgm9x0WDwf/qYNllRl02eY0QKBiHXgSvgWWAoSF15QNs2qERl5SGRsf8Jy4oNuFVFq
+         J4w53GCvktPFyeqWAKXYFtRBDSQFsYmWRtQxXKKbzQ3QxXGsYV+xjztb/SUISNjRCMju
+         konw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=eRFNVP6vN10AVekfCZmjPiMnsCEQQzr2bxa9BchkC6A=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=bfoL0Zy6p4qxX/Tazt2UPvhPG6HILsdq6UZiuwloxlsk+rkwdrEU+cZxPREtQWfr4u
+         nvWkn0FP0XWM422CtA4hIDZAXD6LujTtY95Xl6ELZpNdpUaohDw6OUH1dfuD9RiByxZq
+         jOi0UiUE0w6/uK1JdV6+10QENBBaGKxF6o0FJK4YhJDIXBwubQogTyyNcLAClcjTX9nc
+         WloMStet331AifX+1D87IFQbN45sVx7X5IhYTYeRtz8eeOb8Lg6ErqAyu8J9rBwLXaE6
+         EI8c8JeNk8j/YJ+Jh1H1vorGErsvuwh/hxzv0CPSzDo06Oy3opJiyVSzUf6D9ErmjfBl
+         WZnA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@bdkctqgv.upmailga.ucpwardly.my.id
+ header.s=smtp header.b=fbAm4iVP;
+       spf=pass (google.com: domain of redacted@upmailga.ucpwardly.my.id
+ designates 157[.]85[.]98[.]125 as permitted sender)
+ smtp.mailfrom=redacted@upmailga.ucpwardly.my.id
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@bdkctqgv.upmailga.ucpwardly.my.id
+ header.s=smtp header.b=fbAm4iVP;
+       spf=pass (google.com: domain of redacted@upmailga.ucpwardly.my.id
+ designates 157[.]85[.]98[.]125 as permitted sender)
+ smtp.mailfrom=redacted@upmailga.ucpwardly.my.id
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=bdkctqgv.upmailga.ucpwardly.my.id;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@bdkctqgv.upmailga.ucpwardly.my.id;
+ bh=h7YVe1pCD2MvX9AVEiPGb3+uM10=;
+ b=fbAm4iVP9eVO4lB8J8wl5SLV0Mtl0QLb4ZrJuExK5bb1lokzQPPgAkOmE4iCa7OwOd1/aeF1H17Q
+   tVwl/RxYM+1HFg/b2HjTRlhQisOMSX+h46y7FPMGKLXL01ygaIXQ99huY04mxV07UgOGEqcAQ1ip
+   gIW//E1PYNznmI4DhbpTT9bQliGz6ldrva+NFGZIYl5sUYdAulLI3xkBntEd/5xvYqAjEhmQD21Q
+   JMjpRQ4bqvnksGW0TJ1TLTJ/VLlsxXb2myyRWfOxvFM0OmTb+6ugspbEN3aDQfPpwLN6J2Czq4mH
+   2xEe+QLnMGXZUNhqRvHKCrJ2ncqdnkk0l3583g==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=bdkctqgv.upmailga.ucpwardly.my.id;
+ b=KWzrvnusAZOzXbMJL6xDLOPctzDclE4a3KNdX4VlVbhE8ZmglDEqYytDw4W1TirAtiWZug+jHbDV
+   g44+XrF0M1yLYJ49ddRgEgIdZwZaxI360UbQDDHw6DFemwz50E7K3/j8hGJWTpkoEk2f+jK6swjB
+   cNOhELXmzLq7EryNBGLn+a4O1iVXmETutAZzUd3v7XqrRCcdn0qmqxzMdQCnN5iw8rAnGcZg4T6O
+   gO/UtsLRrrq93MJVz//wAfZCdQ6uWDz4kHmsC428pDoSup2RDT2zK9O2FoY/JucNEv6BpymNu71j
+   CvfcPAT0tvYHuyo1/MXpqXztIVd62JbH3qGuzA==;
+Subject: 
+ =?utf-8?b?77+977+977+977+9VGhlIEZpbmFsIEZpeCBmb3IgRUQuLi4gRG9uJ3QgSGVzaXRh?=
+ =?utf-8?b?dGUg77+977+977+977+9LCBSZWNsYWltIFlvdXIgUG93ZXIgTk9XISDvv73vv70=?=
+ =?utf-8?b?77+977+977+977+977+977+9?=
+From: SodaPeak   <redacted@bdkctqgv.upmailga.ucpwardly.my.id>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 157[.]85[.]98[.]125
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <otdjcigjnsolytvsahqfuwpnruxicp@ce3jo1y4popiq0lrkh>
+List-Unsubscribe: <http://sarivomora.web.id/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_80092512"
+Date: Sat, 21 Nov 2026 07:55:39 +0000
+Sender: redacted@bdkctqgv.upmailga.ucpwardly.my.id
+
+------=_Part_1_80092512
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_80092512
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+
+
+
+
+</br></br></br><center>
+<a href=3D"hxxps://storage[.]googleapis[.]com/worklinks/proforward[.]html#o=
+PuXtLIpmxCQByRStTyUehMboFiCIq&4PZwoIUOTji&336437/1424/xtfurkvwrj[.]home[.]p=
+hp?sq=3D32-195982&lk=3D47156-7&page=3D185" style=3D"text-decoration:none; c=
+olor:black">
+
+
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+  <meta charset=3D"UTF-8">
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <meta name=3D"x-apple-disable-message-reformatting">
+  <title>Exclusive: The Secret to All-Night Stamina</title>
+  <style>
+    @media only screen and (max-width: 600px) {
+      .main-container { width: 100% !important; border-radius: 0 !important=
+; }
+      .content-padding { padding: 20px !important; }
+      .mobile-headline { font-size: 28px !important; }
+      .btn-cta { width: 100% !important; box-sizing: border-box !important;=
+ text-align: center !important; font-size: 18px !important; }
+      .video-box { padding: 40px 15px !important; }
+      .video-text { font-size: 18px !important; }
+    }
+  </style>
+</head>
+<body style=3D"margin: 0; padding: 0; background-color: #0d0d0d; font-famil=
+y: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,=
+ sans-serif; -webkit-font-smoothing: antialiased;">
+
+  <!-- Preheader Text (Hidden) -->
+  <div style=3D"display: none; font-size: 1px; color: #0d0d0d; line-height:=
+ 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hi=
+de: all;">
+    Discover the simple morning ritual that has men over 40 feeling invinci=
+ble.
+  </div>
+
+  <!-- Outer Wrapper -->
+  <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" st=
+yle=3D"background-color: #0d0d0d; padding: 40px 15px;">
+    <tr>
+      <td align=3D"center">
+       =20
+        <!-- Main Container -->
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"60=
+0" class=3D"main-container" style=3D"max-width: 600px; width: 100%; backgro=
+und-color: #1a1a1a; border-radius: 12px; overflow: hidden; border: 1px soli=
+d #333333; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+         =20
+          <!-- Top Red Accent Bar -->
+          <tr>
+            <td style=3D"background-color: #e63946; height: 6px; font-size:=
+ 0; line-height: 0;">&nbsp;</td>
+          </tr>
+
+          <!-- Header Alert -->
+          <tr>
+            <td align=3D"center" style=3D"padding: 30px 20px 10px 20px;">
+              <div style=3D"display: inline-block; border: 1px solid #e6394=
+6; color: #e63946; padding: 6px 15px; border-radius: 4px; font-size: 12px; =
+font-weight: bold; letter-spacing: 2px; text-transform: uppercase;">
+                =E2=9A=A0=EF=B8=8F Exclusive Men's Briefing
+              </div>
+            </td>
+          </tr>
+
+          <!-- HUGE Headline (Premium Style) -->
+          <tr>
+            <td align=3D"center" class=3D"content-padding" style=3D"padding=
+: 20px 40px 20px 40px;">
+              <h1 class=3D"mobile-headline" style=3D"margin: 0; font-size: =
+34px; font-weight: 800; color: #ffffff; line-height: 1.2; font-family: 'Geo=
+rgia', serif;">
+                She Won't Let You Sredactedp Tonight...
+              </h1>
+            </td>
+          </tr>
+
+          <!-- Sub-headline -->
+          <tr>
+            <td align=3D"center" class=3D"content-padding" style=3D"padding=
+: 0 40px 25px 40px;">
+              <p style=3D"margin: 0; font-size: 18px; color: #a0a0a0; line-=
+height: 1.5;">
+                Discover the <strong style=3D"color: #ffffff;">"SodaPeak"</=
+strong> secret that turns you into a relentless machine.
+              </p>
+            </td>
+          </tr>
+
+          <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+          <!-- VIDEO PLACEHOLDER (REPLACED IMAGE) -->
+          <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+          <tr>
+            <td align=3D"center" class=3D"content-padding" style=3D"padding=
+: 0 40px 30px 40px;">
+              <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks/profo=
+rward[.]html#jJIcwqQvDSZpkTkGecqOsRYNSbgDsu&4ssGSTtAHbQ&336437/1424/skgoknq=
+kob[.]home[.]php?sq=3D32-195982&lk=3D47156-7&page=3D199" target=3D"_blank" =
+style=3D"text-decoration: none; display: block;">
+               =20
+                <!-- Video Box Design -->
+                <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" b=
+order=3D"0" style=3D"background-color: #050505; border: 2px solid #333333; =
+border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0=
+.8);">
+                  <tr>
+                    <td class=3D"video-box" align=3D"center" valign=3D"midd=
+le" style=3D"padding: 60px 20px; background: linear-gradient(135deg, #1a1a1=
+a 0%, #000000 100%);">
+                     =20
+                      <!-- Play Button (Red Circle) -->
+                      <div style=3D"width: 85px; height: 85px; background-c=
+olor: #e63946; border-radius: 50%; line-height: 90px; text-align: center; m=
+argin: 0 auto 20px auto; box-shadow: 0 0 25px rgba(230, 57, 70, 0.6);">
+                        <span style=3D"color: #ffffff; font-size: 40px; mar=
+gin-left: 6px;">&#9654;</span>
+                      </div>
+                     =20
+                      <!-- Video Text -->
+                      <div class=3D"video-text" style=3D"color: #ffffff; fo=
+nt-size: 22px; font-weight: bold; letter-spacing: 1px; text-transform: uppe=
+rcase;">
+                        Watch The Secret Video
+                      </div>
+                     =20
+                      <div style=3D"color: #a0a0a0; font-size: 14px; margin=
+-top: 10px; font-weight: normal;">
+                        Click to play presentation
+                      </div>
+                     =20
+                    </td>
+                  </tr>
+                </table>
+               =20
+              </a>
+            </td>
+          </tr>
+          <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+
+          <!-- Body Text -->
+          <tr>
+            <td align=3D"center" class=3D"content-padding" style=3D"padding=
+: 0 40px 30px 40px;">
+              <p style=3D"margin: 0 0 15px 0; font-size: 16px; color: #d1d1=
+d1; line-height: 1.6; text-align: left;">
+                You don't need expensive blue pills. You don't need awkward=
+ pumps.=20
+              </p>
+              <p style=3D"margin: 0 0 15px 0; font-size: 16px; color: #d1d1=
+d1; line-height: 1.6; text-align: left;">
+                You just need this simple morning ritual to get <strong sty=
+le=3D"color: #e63946;">maximum performance, unstoppable stamina, and rock-s=
+olid confidence</strong> for hours.
+              </p>
+              <p style=3D"margin: 0; font-size: 16px; color: #d1d1d1; line-=
+height: 1.6; text-align: left;">
+                Go the distance. Every single time.=20
+              </p>
+            </td>
+          </tr>
+
+          <!-- HUGE CTA Button -->
+          <tr>
+            <td align=3D"center" class=3D"content-padding" style=3D"padding=
+: 0 40px 35px 40px;">
+              <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%">
+                <tr>
+                  <td align=3D"center">
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/proforward[.]html#xvfGDLWGAiSqIuMmQBARhzTPzYaIKp&4MoLHkTuEnh&336437/1424/c=
+kkonzpuwe[.]home[.]php?sq=3D32-195982&lk=3D47156-7&page=3D865" target=3D"_b=
+lank" class=3D"btn-cta" style=3D"display: block; background-color: #e63946;=
+ color: #ffffff; font-size: 20px; font-weight: 800; text-decoration: none; =
+padding: 20px 30px; border-radius: 8px; text-transform: uppercase; letter-s=
+pacing: 1px; box-shadow: 0 4px 15px rgba(230, 57, 70, 0.3);">
+                      =E2=96=B6 WATCH THE VIDEO NOW
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Urgency Alert -->
+          <tr>
+            <td align=3D"center" class=3D"content-padding" style=3D"padding=
+: 0 40px 40px 40px;">
+              <div style=3D"background-color: #2b1314; border: 1px solid #e=
+63946; color: #e63946; padding: 12px 20px; border-radius: 6px; font-size: 1=
+4px; font-weight: bold; text-transform: uppercase; display: block;">
+                =F0=9F=9A=AB Video Access Closes In 10 Minutes =F0=9F=9A=AB
+              </div>
+            </td>
+          </tr>
+
+        </table>
+
+        <!-- Footer / Unsubscribe -->
+        <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"10=
+0%" class=3D"main-container" style=3D"max-width: 600px; margin-top: 25px; t=
+ext-align: center;">
+          <tr>
+            <td style=3D"font-size: 12px; color: #666666; line-height: 1.6;=
+">
+              <p style=3D"margin: 0 0 5px 0;">651 Valley Rd, Hockessin, DE =
+19707</p>
+              <p style=3D"margin: 0;">
+                <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks/pro=
+forward[.]html#pyFsVECuAfUODIqUivHEQdFHmhgOzW&5BLSKVzeoFs&336437/1424/xzkoy=
+qcoxy[.]home[.]php?sq=3D32-195982&lk=3D47156-7&page=3D140" style=3D"color: =
+#888888; text-decoration: underline;">Unsubscribe</a>
+                &nbsp;|&nbsp;=20
+                <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks/pro=
+forward[.]html#OUdhjRchOPLLsfVkbmJjXPLnfrRsup&6BdXxSjXfeJ&336437/1424/kxepx=
+dzygl[.]home[.]php?sq=3D32-195982&lk=3D47156-7&page=3D002" style=3D"color: =
+#888888; text-decoration: underline;">Manage Preferences</a>
+              </p>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
+<table style=3D"display:none;"><HEaD/>
+
+<div style=3D"display:none;"><HEaD/>
+=09
+<object EFECPRLSNGNVMLKUCXZVPDATCXSAYRAZBUAUMGEWJIUQIHXWNOHFDRWYWAIJ>
+
+Dear RAYTKVGCCNYRKSTYCVAWTL xjfugpugqpxulvjteigpuu,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is jolzjbmszztqkwqvkmalxsx=
+ucaef.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+<title>
+
+emd=20
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi qdhszvtntgklfxpogk,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:=20
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi pvmfbkgzupfnfgikevwoupet,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: snzzalbwtttiqebpgbdmxyogwp
+ Site ID: qtucawxuacxyrcfklkjubhyxx
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+Team PUXUZNQHGHMUDZGMUKWNVI
+
+Powered by DQLMHRHGFPRGYHRTCZUKTU=20
+
+</title>
+
+Dear GRQVXGZCBTOVFXUOAGLVJBRCS bglseylajwwodqdumsepmqkupm,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is lkivgqsltxviqtavuefbocv=
+op.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+=3D=3D You need a budget, and your email needs confirmation. =3D=3D
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood UXEBBVUYBAKPWGUKJFETBL,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+EJJKBIBQJAMGRIIONJVLZWGMLGOXHAWJJBAPPLTEYAUOLMJZVWVVOLIJVUYJUGHODQNJAECVEZU=
+ZTGGRIYHGDEHDMNZJSVJHDVIUSIPGCMWHJFBRUETQKIPDQUHNWFVBMKMATLSJKGFIRFDXXZDVOS=
+GFTBBMOZEPBWZVKQQHQSHPNTFKBPXSWSOWZIEWBKDJXPVKDWFU
+
+ Hi YIFTTXPSUGPDHZKORIFJMH,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+eyitmqahmnbfopfomeitsgjzetiymsbqizrnkffeiyzglldvrvuhdafbxtwejfspkwqmtnuvxpw=
+tqvgrnmlhiayupxwartlcpfyunmhosctexsluokrfgkfywxxiuxaycbrypmtgcskdsruhgkyktr=
+gukykmpbvcrptxbdiihkrboiwzslptgzcblenyzwlwixnwhgse
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi ZRMMP7SIHK61J94YCR75YG2M1,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ktrt
+ Site ID: bmfn
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+
+Team NEQGMOTSFFPKDCDXRNENJB
+Powered by YIZKPLXMAGHNYWBIRERNMB
+
+Login Name: OPMPVUJLIBXZIVBDVTBEVZ
+Password: EDFAYBZPTNUFCSDCZUDCZW
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: WVD
+Password: GFZYUZCRGQERXUYFVNDFRE
+
+	BPV3X5OMIS366HDWYG 78OCSX00I3Z7IAJ RT38KVGLTZJSY OC32O8U9VWT59A8LE6 UFI8UO=
+O07MWTK5I WWFHJRFX25B3T EO21N5MJQ1W6UZQQA5=20
+	HIVOGXHVXJV1UPWWQN I0BJ5PVFDFG30YS 707VU4FJTROLZ 7HT6MG6C65POM3FWMG DUJ1T8=
+2LK7DAU2L J8MQJ4F5DQZ4C HRZBMS5XLGJB9RMMPM=20
+	V28ICCORS69I7BQ 93PSE5NZSDMIO SWNIMP3EYZMYM6B4AB Q395JQTM0NMZDBO X5QVT1UOJ=
+WRH6 BNXTY3MOXWWA1E6WU4 5K690T351FNR7UK
+	HCWOQT3NSENB6 418TLR98DXOXK66UFC 4JHHEFUE2E604MB NITDXYUTZE6LG 6R2Q7CCOOE0=
+SX38JMS 1FFVPGXRHBQIEKD D3RDGNNN3N5PL=20
+	BH08DO1JHRSJ4BTIWE ZVSPNWVOOKXB7MG BJY8YQ8P8EQ3Q 8DILLPBQ0BMTASLPHO NUZLQN=
+FVDXBLH7H V5X7UFU3PITSD 7GP0AZ8W7RB4PVMGQ5=20
+	N17Z8S043RDQ0OX X568WXE4WB124 Q4KDD6DH00MAN4WB1Y CL1RJAOIJBLSALP YW4YQJCS8=
+D3S5 02GZRC08B2HOJMSZH3 IVGWFAFYTOG4I5N=20
+	SS61IF0IXILQH NF27X6ORT232I3Z4JR 6BW2GMCVQP8V0F8 T6ERRB36DV3QZ 2NZ2O5GQT19=
+NY6KN3Q FWAOT0YRPW8C49X M61YANPT87J58=20
+	52PKA7P0ULRON0GV9G 4V88JNS7JA20V7R 42NVJ0YUYISFX WCGGBVKICDWSPVU0AY O8ZSRI=
+ENJ3RJSEH 5Q5AVTYT8T1VE CR8RQ2KVWQI542LRV7=20
+	CKKG90JPRRGXRZU 56YOVA48FKNF6 2BDEY060RTOHQMLGX9 33K0UV1VPDY4ELR BSRAT9IS3=
+RKR7 KU8P2UP1VV2XWS49VA T7MQKYH1XF8DFEJ=20
+	Z65X6U7W8YP6A 3KVJ2AI48439UD035H SHIZRCN5WGQXETT AWL1F719G7TQW PN8S2Q03C9U=
+MCF8FN5 TL2DAK9GIIW1VG1 UTFETEDNG6FYI=20
+	UAX8H7LZR0A9CCG2Z3 2HG9ZGTTQCYGR3W K01O179GRGZAZ 7PS03CXDWVGWVBDA0A 5KQFUD=
+3FP5AFRXG MKCVRCLK7EP46 DIQI1JJ2VK2XYUAX46=20
+	Z8W6O3GBZ8885IF 60I7SMD66HY37 5H10SHN08YU5BCEI53 YR8JH0MBC8OLOBM G900CBIFY=
+S0E2 PNOCFEO56Z0WRXFC7K VLQ965ZI5CAHGG3=20
+	FAYOR9HFKYVMV 5FZJUL3Y7O53ST3BIW ZMG43NZI5JG0WE0 F98L6SCDGNQKD SGVV8E6TCG4=
+Y56MZUZ VNT9HPITGF55Q9R GTBLXEOYYVVPM=20
+	RKMPUKAW917HL9PHFW CLF5WHQ5KKOKJPI EN0F5CPLBZD2P OLWUU8LOBD74DVTLAY NTJ299=
+UNVVJUVYU NFUEOO1JJ2UL4 4J235WC26X0JHAA13P=20
+	AIO133246MMM01R JJPDDKI0J0EYU M8DCXQC8HWP6MI0PFM L0D80S8COZ1Z69G P8TKX6IVF=
+IN7E 7Q194TZNPX1GSNPZCR MZENKXAKH47QGHS=20
+	YGH4WGKWR2YYQ MTHI5087I1EIVIMU34 WYZ3U4JCAFNDPSI C3F3XRCDWFUZR R5FW4KODK5D=
+YMF5KOO X7NEDVC7WGZM5FN 9NCDQUASD3X0R=20
+	N0YKY6TKIVC8DFB3WI BIQOV4YK5WJNTWO R638V5CPZTB6E JI5A0OCCY4RZP8B38Y OIO6DU=
+6AJ0AODB0 O7H5S250Z83YC 8Y3D4LVG7TTER7VBW1=20
+	LRYZEVLJ7KVFVVE 0VU2UTJGHMNEB Z23X6M0DJG9UCBBO3L K5O7JZ8FICXGA6U 7CMO1WUCK=
+893C 1IBX9EEOHO2G0GE178 LXM5DCZ85ZQ5GQQ=20
+
+More than a quarter of Europeans surveyed believe Jews have too much influe=
+nce in business and finance. One in five say they have too much influence i=
+n media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play f=
+rom anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most=
+ needed, according to a study that found levels of assistance had dropped f=
+or the second year running.
+
+The EU and its member states remain the biggest development donor group in =
+the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid=
+ ? but its contribution was 5.8% lower than in 2017, the European NGO netwo=
+rk, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income=
+ on aid, laid down in 1970, has gone into reverse, said the group. Their re=
+search showed that aid decreased to 0.47% of the EU?s combined GNI last yea=
+r, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid t=
+arget.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? d=
+ecreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable developme=
+nt],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the t=
+arget in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from=
+ 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the wo=
+rld, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to yo=
+u
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more ai=
+d and ensure it is used effectively to ?make the biggest difference to peop=
+le who are most marginalised, excluded or discriminated against and the poo=
+rest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some=
+ countries had included domestic spending on students, refugees or security=
+ in official figures. But such costs ? like debt relief, interest repayment=
+s on loans, or assistance ?tied? to the donor country ? are categorised as =
+?inflated aid?, since they do not necessarily contribute to development and=
+ are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee cos=
+ts decreased by approximately 35% and the use of aid for debt relief droppe=
+d by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Deb=
+t and Development, said he was concerned that the commission is overestimat=
+ing the potential for ?blended finance? (linking aid with loans from public=
+ly-owned institutions or commercial lenders) to help achieve the sustainabl=
+e development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported co=
+ntracts were still awarded to firms in the donor country. ?Donors not only =
+need to untie all aid, but also make sure that their procurement practices =
+are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, =
+the UK development network, praised the Department for International Develo=
+pment (DfID) for maintaining the 0.7% pledge and ensuring that the majority=
+ of its aid reached the people who need it the most. She added that other E=
+U countries needed to ?step up to the plate?.
+SSTQHMRJYHLCBWRKMEZFXAGNTTBISHTJFFOUEQYPGCBNYCJBVXTFEIATPVGNGMGJAPGNVRMDESP=
+WWIRRROYVHAZSFEIDRHHSEKOQZDLFERBPUKLKUYIGKGFCARXGBAHPDVNKGOUAMMTWQBDFAVTFNA=
+MFRWXMLYPOEMDQPRAITAEEHHJFOJXAGVIKQHUXQXUPKZSVSVUMF
+Godfrey said DfID would ideally have oversight of all UK aid, rather than m=
+ultiple departments, since this would ?ensure not a single penny is diverte=
+d away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal =
+Democrats have all stated their commitment to retaining the 0.7% aid target=
+, equating to roughly ?14bn, while the Green party said they would raise it=
+ to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development hel=
+d by ActionAid UK and the Overseas Development Institute on Monday, Lord Ra=
+y Collins pledged that Labour would triple funding to YOFPMFBIYRTMSQZYXFSBB=
+TALRVTSJCATGBPHIEIYTPDNMWUPYWPDDKCCUZMRKXBYCOYREVSXEASIYWDLOMAYFPEIITNICCQM=
+RSKWNBLSXKUWDUKOYODXZCMDEIABQMNAYCINGLSZIEAUXJXGCKSOFXRJEVDJIKLIZLWISBAIYGY=
+ZJMLMLIWURPFQAHRCGXCZOSYNQVUF roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said =
+her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but r=
+estated its commitment to the 0.7% target in the House of Commons earlier t=
+his month. It stopped short, however, of committing to the retention of DfI=
+D as a separate department YGKNYFNMIINCVJVIBTQOPWBVOSDLCRGFHCFYUMMFSYLEVXTV=
+GEFFTDCZTKKCFTEALXZYOBXWQPNQGMXWBCAMPXWSIRFVCDWZMWWQGNIQQBPFYHZMGEBKXZHDIQX=
+TMIZKYKSICCZNDTKTPNRUPVIQZPCIHPWSPYMEMCCEISTVKOEWBOKVWKFZASZABDGPTLOEZONMHT=
+OMP to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries repo=
+rt, also published this week, called on the world?s poorest nations to ensu=
+re external finance from all sources is ?directed to nation FNUHQLZNEGMJRVQ=
+VIOOGMFMEOUNOHFDYERUCUIRVVYKHBTRGHHEOLOLLHCGVKEFOAPOKFKUYVWESAFVJUCNFJPKQAV=
+JAQSOVOAREIEGLVWPHFATJUEJGICTQANBIHTIBWONFHPARPMBIVOLXXCNGHXBXPFKHPVISRTITJ=
+QPACYHJXVUVBNHIYPRRSVSESKYFBHNHSVVYS development priorities? as the best wa=
+y to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and sup=
+porting the Guardian?s independent, investigative journalism than ever befo=
+re. And unlike many news organisations, we made the choice to keep our repo=
+rting open for all, regardless of where they live or what they can afford t=
+o pay.
+
+The Guardian will GHIWESPSUEZYWUZAWPCXZBSRDBPIWYHLKXVOYCDSYBQHRPKTRXHWSJVSM=
+RLDJECAJGQRFMXJYPIEFEPZUOEEPAZOGBDBOANBRRHYEHLKPRGOBIMVTYSTTRRQPHVTFQOVDPRO=
+GDRCHPIHJHRFWTLBMBBRRQYSZPIQPXFTLLGNQFUBGFOYZCFAOHYGRJWDJKIWGTTIINFYLCMDUQA=
+SLUEVYHKGVNKEEEMKFGMWTSAPCTATZVKGOHPVOLPEBQJRWLZVGDIVAQOVMKLZRTNBHWDBFNJHKE=
+UHXVLYQYRGSRISRSCMUILEVHHUUQFBEPAMHQLMTXIPJKOIDNDKIUHDTIJBVWIZPIKIQTYJGXZMQ=
+MHIYBQBNRVHFVGPCEOWDEVWQHUYDBZQOYVEZUMMZPCT  ?=20
+from the escalating climate catastrophe to widespread inequality to the inf=
+luence of big tech on our lives. At a time when factual information is a ne=
+cessity, we believe that each of us, around the world, deserves access to a=
+ccurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own op=
+inions. Guardian journalism is free from commercial and political bias and =
+not influenced by billionaire owners or shareholders. This means we can giv=
+e a voice to those less heard, explore where others turn away, and rigorous=
+ly challenge those in power.
+
+We hope you will consider supporting us today. We need your support VKRLWGG=
+UUDIODNKSRFKPXVKYEMWMWTBKYYHCXQCGXFOHQXHNJHHUQOAIQALLTCQQMPCAGKIFNCKYITEOPY=
+FMEYEYLNTHAOONJCCOOFLUUCJCEFJCSKVIKFEWIATCKKGMYUEMRSEWIOYSCWSWUGWGTLELQNCYU=
+RFJIVJADVUOAGKRGIHOUQPXTITYLTLNWTXPEQFFXPSV  to keep delivering quality jou=
+rnalism that?s open and independent. Every reader contribution, however big=
+ or small, is so valuable. Support The Guardian from as little as $1 ? and =
+it only takes a minute. Thank you.      =20
+
+Parsec Cloud, Inc.=20
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_80092512
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_80092512
+
+
+
+------=_Part_1_80092512--
