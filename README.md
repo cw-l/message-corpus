@@ -2,7 +2,18 @@
 
 A public corpus of redacted spam, scam, and phishing messages (emails and text messages) for security research, awareness training, and classifier development.
 
-All samples are real-world messages. Contributor PII has been redacted and URLs have been defanged before publication.
+All samples are real-world messages. Before publication, contributor PII is
+redacted on a best-effort basis and URLs in message text are defanged. In
+emails, address local parts are redacted and IP addresses are defanged. Some
+identifying details may remain; see the [Disclaimer](#disclaimer).
+
+---
+
+## Dataset statistics
+
+<!-- DATASET-STATS:START -->
+_Statistics will appear here after the first workflow run._
+<!-- DATASET-STATS:END -->
 
 ---
 
@@ -36,8 +47,19 @@ Each sample is a redacted `.eml` file. Per sample:
 - Routing headers (`Received:`, `Return-Path:`, etc.) are stripped
 - Contributor email address and name variants are replaced with
   `redacted@redacted.com` / `redacted`
+- Other email addresses in retained headers and body text have the local part
+  redacted and the domain kept (`redacted@example.com`)
+- `To:`, `Cc:` and `Bcc:` display names are removed. Other display names, such
+  as in `From:`, `Reply-To:` and `Sender:`, are kept (apart from contributor
+  name variants) because impersonation is useful for research
 - URLs in body text are defanged (`hxxps://`, `[.]` notation)
-- Email structure, HTML lure, and attachments are otherwise preserved
+- IPv4 and IPv6 addresses in body text and retained headers are defanged
+  (`192[.]0[.]2[.]1`, `2001[:]db8[:][:]1`)
+- Email structure, HTML lure, and attachments are preserved apart from the
+  changes above. Because headers and body are modified, DKIM signatures will
+  not verify
+- The file name is the SHA-256 of the **original**, unredacted `.eml`, so it
+  does not match a hash of the published file
 
 ### Text messages
 
@@ -59,8 +81,7 @@ contributor's own number is not included anywhere in the data.
 submissions/
   email/
     <addr-hash>/          <- opaque contributor ID (hash)
-      <version>/          <- tool version that produced these outputs
-        <sha256>.eml      <- redacted sample
+      <sha256>.eml        <- redacted sample
   <service>/              <- message service, e.g. imessage
     <recipient-hash>/     <- opaque contributor ID (keyed hash), no PII
       <version>/          <- extractor version that produced these outputs
@@ -81,6 +102,10 @@ particular purpose.
 - **Redaction is best-effort.** Despite automated redaction and manual
   verification, residual PII may remain. Do not use these samples to identify
   or contact any individual.
+- **Email redaction has known gaps.** Third-party domains are kept, and a
+  domain with very few users may identify a person. Names in body text, subject
+  lines and kept display names, encoded addresses (such as `alex%40example.com`),
+  and the contents of non-text attachments may not be redacted.
 - **Sender identifiers are preserved in text messages.** Sender numbers and
   addresses are kept because they are useful for research, but they may be
   spoofed or may belong to innocent third parties. Do not treat a sender
@@ -89,7 +114,7 @@ particular purpose.
   the underlying domains and paths are preserved. Do not re-fang and visit URLs
   without appropriate precautions.
 - **Attachments are preserved in emails.** Some samples may contain attachments
-  (e.g. calendar invites). No executables, Office documents, or PDFs are
+  (e.g. calendar invites). Attachments are not filtered automatically. No executables, Office documents, or PDFs are
   knowingly included, but exercise caution when opening samples.
 - **Use responsibly.** Do not use these samples to train models intended for
   malicious purposes, to harass individuals, or for any unlawful activity.
@@ -110,6 +135,4 @@ If you find any of the following, please open a GitHub issue:
 
 ## Tools
 
-- Emails are processed using
-  [eml-contrib-ng](https://github.com/cw-l/eml-contrib-ng).
 - Text messages are extracted from the contributor's Apple Messages database.

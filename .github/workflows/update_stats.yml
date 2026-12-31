@@ -1,0 +1,123 @@
+name: Update dataset statistics
+
+on:
+  push:
+    paths:
+      - 'submissions/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # latest branch tip, even for queued runs
+          fetch-depth: 0               # history is needed for the diff
+
+      - name: Count samples and update README
+        run: |
+          python3 <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True)
+
+          def kind(path):
+              p = Path(path)
+              if p.parts[:2] == ("submissions", "email") and p.suffix == ".eml":
+                  return "email"
+              if p.parts[1] != "email" and p.suffix == ".json":
+                  return "text"
+              return None
+
+          readme = Path("README.md")
+          content = readme.read_text()
+          pattern = r"<!-- DATASET-STATS:START -->.*?<!-- DATASET-STATS:END -->"
+          block = re.search(pattern, content, flags=re.S)
+          if not block:
+              raise SystemExit("README statistics markers not found")
+
+          # Compare against the commit counted last time (stored in the README).
+          head = git("rev-parse", "HEAD").strip()
+          last = re.search(r"counted-through: ([0-9a-f]{40})", block.group())
+          if last and subprocess.run(
+              ["git", "cat-file", "-e", last[1] + "^{commit}"]
+          ).returncode == 0:
+              base = last[1]
+          else:  # first run or rewritten history: everything counts as added
+              base = git("hash-object", "-t", "tree", "/dev/null").strip()
+
+          # Nothing new (manual or queued run): keep the previous figures.
+          if last and subprocess.run(
+              ["git", "diff", "--quiet", base, head, "--", "submissions"]
+          ).returncode == 0:
+              print("No submission changes since last count")
+              raise SystemExit(0)
+
+          total = {"email": 0, "text": 0}
+          added = dict(total)
+          modified = dict(total)
+
+          for path in git("ls-files", "-z", "--", "submissions").split("\0"):
+              if path and kind(path):
+                  total[kind(path)] += 1
+
+          fields = git("diff", "--name-status", "--no-renames", "-z",
+                       base, head, "--", "submissions").split("\0")
+          for status, path in zip(fields[::2], fields[1::2]):
+              k = kind(path)
+              if k and status == "A":
+                  added[k] += 1
+              elif k and status == "M":
+                  modified[k] += 1
+
+          rows = "\n".join(
+              f"| {label} | {total[k]:,} | {added[k]:,} | {modified[k]:,} |"
+              for k, label in (("email", "Email samples"),
+                               ("text", "Text message samples"))
+          )
+          rows += (
+              f"\n| **All samples** | **{sum(total.values()):,}** "
+              f"| **{sum(added.values()):,}** | **{sum(modified.values()):,}** |"
+          )
+          replacement = (
+              "<!-- DATASET-STATS:START -->\n"
+              "| Metric | Total | Added | Modified |\n"
+              "|---|---:|---:|---:|\n"
+              f"{rows}\n\n"
+              "_Added and modified are since the previous update._\n"
+              f"<!-- counted-through: {head} -->\n"
+              "<!-- DATASET-STATS:END -->"
+          )
+
+          readme.write_text(
+              content[:block.start()] + replacement + content[block.end():]
+          )
+          print(rows)
+          PY
+
+      - name: Commit updated statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Update dataset statistics"
+            git pull --rebase
+            git push
+          fi
