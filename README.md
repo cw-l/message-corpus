@@ -14,12 +14,12 @@ identifying details may remain; see the [Disclaimer](#disclaimer).
 <!-- DATASET-STATS:START -->
 | Metric | Total | Added | Modified |
 |---|---:|---:|---:|
-| Email samples | 1,510 | 1,510 | 0 |
-| Text message samples | 9 | 9 | 0 |
-| **All samples** | **1,519** | **1,519** | **0** |
+| Email samples | 1,539 | 29 | 241 |
+| Text message samples | 9 | 0 | 0 |
+| **All samples** | **1,548** | **29** | **241** |
 
 _Added and modified are since the previous update._
-<!-- counted-through: 424acb8e295bea069a8bde65bbd01e3c4483fbb0 -->
+<!-- counted-through: 55ae3d29aee1f944cf39635cc59b7f394738984e -->
 <!-- DATASET-STATS:END -->
 
 ---
