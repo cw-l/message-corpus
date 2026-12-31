@@ -12,7 +12,14 @@ identifying details may remain; see the [Disclaimer](#disclaimer).
 ## Dataset statistics
 
 <!-- DATASET-STATS:START -->
-_Statistics will appear here after the first workflow run._
+| Metric | Total | Added | Modified |
+|---|---:|---:|---:|
+| Email samples | 1,510 | 1,510 | 0 |
+| Text message samples | 9 | 9 | 0 |
+| **All samples** | **1,519** | **1,519** | **0** |
+
+_Added and modified are since the previous update._
+<!-- counted-through: 424acb8e295bea069a8bde65bbd01e3c4483fbb0 -->
 <!-- DATASET-STATS:END -->
 
 ---
