@@ -1,0 +1,306 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 35[.]237[.]243[.]136) smtp.mailfrom=keypathedu.com;
+ dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=keypathedu.com;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:6FA35396676D2F211A45D6061E0555358F6A4682AC4F8F24724462BCA298A7F6;UpperCasedChecksum:6A308673F173B1EF0885EB44AD7EE7C2688C61B5951666CE4C7A735B66DD3DEC;SizeAsReceived:297;Count:7
+From: Cloud Status Team <redacted@keypathedu.com>
+To: redacted@redacted.com
+Subject: Unsuccessful renewal attempt on your account
+Message-ID: <redacted@keypathedu.com>
+Date: Fri, 25 Dec 2026 11:31:55 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 25 Dec 2026 11:31:55.9330
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ a4a9e2a8-be18-4d40-27a3-08df627aae47
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ BN3PEPF00022BD6:EE_|EA2P220MB1070:EE_|SJ2P220MB1373:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ BN3PEPF00022BD6.namprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/25/2026 8:31:25 AM
+X-MS-Office365-Filtering-Correlation-Id: a4a9e2a8-be18-4d40-27a3-08df627aae47
+X-Sender-IP: 35[.]237[.]243[.]136
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|3025599003|970799063|32020799003|1290799033|34130799006|30140799009|119000799009|261223233016899003|10300799038|6019299003|9400799043|6100799021|3069299007|33080799006|46080799009|260826003000599003|260928210016899003|32080799009|2700799033|1680799066|9000799056|60050799012|5139299004|261105174916899003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 25 Dec 2026 11:31:55.8438
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ a4a9e2a8-be18-4d40-27a3-08df627aae47
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ BN3PEPF00022BD6.namprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: EA2P220MB1070
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:01.5346996
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0755.007
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!doctype html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Payment Failure for Cloud Storage Renewal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+      table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+      img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100% !important;
+        height: 100% !important;
+        background: #eef2f7;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+        color: #0f172a;
+      }
+
+      .wrapper { width: 100%; padding: 36px 16px; }
+      .container {
+        max-width: 540px;
+        width: 100%;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+      }
+
+      .top-bar {
+        height: 5px;
+        background: linear-gradient(90deg, #dc2626 0%, #2563eb 100%);
+      }
+
+      .header {
+        padding: 28px 28px 18px;
+        text-align: center;
+        border-bottom: 1px solid #f1f5f9;
+      }
+      .logo {
+        display: block;
+        margin: 0 auto 14px;
+        max-width: 96px;
+        height: auto;
+      }
+      .badge {
+        display: inline-block;
+        padding: 5px 12px;
+        border-radius: 999px;
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        color: #b91c1c;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+      }
+      .headline {
+        font-size: 22px;
+        font-weight: 700;
+        color: #0f172a;
+        margin: 0;
+        line-height: 1.3;
+        letter-spacing: -0.015em;
+      }
+
+      .body-pad { padding: 24px 28px 8px; }
+
+      .alert {
+        background: #fff5f5;
+        border: 1px solid #fecaca;
+        border-left: 4px solid #dc2626;
+        padding: 16px 18px;
+        border-radius: 10px;
+        font-size: 14px;
+        color: #1e293b;
+        line-height: 1.55;
+        margin-bottom: 22px;
+      }
+      .alert-title {
+        display: block;
+        font-size: 14px;
+        font-weight: 700;
+        color: #991b1b;
+        margin-bottom: 4px;
+      }
+
+      .section-label {
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #64748b;
+        margin: 0 0 10px;
+      }
+
+      .details-card {
+        width: 100%;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        margin-bottom: 22px;
+        border-collapse: separate;
+        border-spacing: 0;
+      }
+      .details-row td {
+        padding: 12px 16px;
+        font-size: 14px;
+        line-height: 1.4;
+        border-bottom: 1px solid #e2e8f0;
+      }
+      .details-row:last-child td { border-bottom: 0; }
+      .detail-key { color: #64748b; font-weight: 500; width: 42%; }
+      .detail-val { color: #0f172a; font-weight: 600; text-align: right; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+
+      .copy {
+        font-size: 14px;
+        color: #475569;
+        line-height: 1.65;
+        margin: 0 0 22px;
+      }
+
+      .cta-wrap { text-align: center; padding: 4px 0 24px; }
+      .btn {
+        background: linear-gradient(180deg, #3b82f6 0%, #2563eb 100%);
+        color: #ffffff !important;
+        text-decoration: none;
+        display: inline-block;
+        padding: 14px 28px;
+        border-radius: 10px;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+      }
+
+      .signoff {
+        border-top: 1px solid #f1f5f9;
+        padding: 20px 28px 26px;
+        text-align: center;
+        font-size: 13.5px;
+        color: #475569;
+        line-height: 1.6;
+      }
+      .signoff strong { color: #0f172a; }
+
+      .footer {
+        max-width: 540px;
+        margin: 16px auto 0;
+        font-size: 12px;
+        color: #64748b;
+        line-height: 1.6;
+        text-align: center;
+        padding: 0 12px;
+      }
+      .footer a { color: #475569; text-decoration: underline; }
+
+      @media screen and (max-width: 560px) {
+        .wrapper { padding: 16px 10px; }
+        .header, .body-pad, .signoff { padding-left: 18px; padding-right: 18px; }
+        .headline { font-size: 19px; }
+        .details-row td { display: block; width: 100% !important; text-align: left !important; padding: 8px 14px; }
+        .detail-key { padding-bottom: 2px !important; font-size: 12px; }
+        .detail-val { padding-top: 0 !important; border-bottom: 1px solid #e2e8f0; }
+      }
+    </style>
+  </head>
+  <body>
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="wrapper" width="100%">
+      <tr>
+        <td align="center">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="container">
+            <tr>
+              <td class="top-bar"></td>
+            </tr>
+            <tr>
+              <td class="header">
+                <img src="hxxps://www[.]ni03hfph[.]com/686/offers/16448/thumb/logo[.]png" alt="Cloud Logo" class="logo">
+                <div class="badge">Action Required</div>
+                <h1 class="headline">Payment Failure for Cloud Storage Renewal</h1>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="body-pad">
+                <div class="alert">
+                  <span class="alert-title">Your Payment Method Has Expired</span>
+                  We're unable to renew your Cloud Storage. Please update your payment information to avoid disruption to your service. If your storage is full, you can upgrade your plan to ensure you have enough space for your files and backups.
+                </div>
+
+                <p class="section-label">Account Details</p>
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="details-card">
+                  <tr class="details-row">
+                    <td class="detail-key">Subscription ID</td>
+                    <td class="detail-val mono"><span id="sub_id"></span></td>
+                  </tr>
+                  <tr class="details-row">
+                    <td class="detail-key">Product</td>
+                    <td class="detail-val">Cloud Storage Space</td>
+                  </tr>
+                  <tr class="details-row">
+                    <td class="detail-key">Expiration Date</td>
+                    <td class="detail-val"><span id="exp_date"></span></td>
+                  </tr>
+                </table>
+
+                <p class="copy">
+                  Without enough storage space, you may lose access to store and sync your data across devices. Cloud provides secure storage for your photos, videos, documents, and more \u2014 all accessible from any device.
+                </p>
+
+                <div class="cta-wrap">
+                  <a href="hxxps://storage[.]googleapis[.]com/mahayaqutaaaa/lis" target="_blank" rel="noopener noreferrer" class="btn">Update Payment Information</a>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="signoff">
+                Thank you for using Cloud Storage service!<br>
+                Best regards,<br>
+                <strong>Cloud Customer Support</strong>
+              </td>
+            </tr>
+          </table>
+
+          <div class="footer">
+            To stop messages regarding this offer, <a href="hxxps://storage[.]googleapis[.]com/unsubsecrayb/lis" target="_blank" rel="noopener noreferrer">unsubscribe here</a>.
+          </div>
+        </td>
+      </tr>
+    </table>
+
+    <script>
+      const subId = "IC-" + Math.floor(1000000000 + Math.random() * 9000000000);
+
+      const today = new Date();
+      const options = { year: 'numeric', month: 'long', day: 'numeric' };
+      const expDate = today.toLocaleDateString('en-US', options);
+
+      document.getElementById("sub_id").textContent = subId;
+      document.getElementById("exp_date").textContent = expDate;
+    </script>
+  </body>
+</html>

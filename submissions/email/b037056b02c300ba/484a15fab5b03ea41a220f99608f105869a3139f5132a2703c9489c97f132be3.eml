@@ -1,0 +1,401 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 34[.]81[.]220[.]1) smtp.mailfrom=searsoptical.com;
+ dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none
+ header.from=searsoptical.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:7229D17D3922B14285FF04173C46A435889E2AE1DD917F0C7F304F8B055B9FF0;UpperCasedChecksum:AD81F96DA104F60CC45A92476FC4B07F2E827E616330FAA53EACD34514FC887C;SizeAsReceived:866;Count:20
+From: Thomas Gallagher <redacted@searsoptical.com>
+To: redacted@redacted.com
+Subject: One resource on recall habits
+Date: Fri, 25 Dec 2026 23:13:52 +0000
+Message-ID: <redacted@searsoptical.com>
+Reply-To: redacted@searsoptical.com
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <https://searsoptical.com/unsubscribe>,
+ <mailto:redacted@searsoptical.com?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: campaign9973:searsoptical.com
+X-Report-Abuse: Please report abuse to redacted@searsoptical.com
+X-Report-Abuse-To: redacted@searsoptical.com
+X-Auto-Response-Suppress: OOF, AutoReply
+X-Entity-Ref-ID: 7ccf8b8c8b5c48a6
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 20
+X-MS-Exchange-Organization-ExpirationStartTime: 25 Dec 2026 23:13:54.2576
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 064eb116-db46-40d2-74cb-08df62dcbec1
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ AM1PEPF000C1ADA:EE_|PH7P220MB1846:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ AM1PEPF000C1ADA.eurprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/25/2026 11:38:27 AM
+X-MS-Office365-Filtering-Correlation-Id: 064eb116-db46-40d2-74cb-08df62dcbec1
+X-Sender-IP: 34[.]81[.]220[.]1
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|5139299004|10300799038|261105174916899003|60050799012|34130799006|260826003000599003|32020799003|260925184616899003|260928210016899003|1290799033|32080799009|261223230116899003|970799063|5149299006|5099299006|11119299006|9400799043|6100799021|93100799006|1680799066|9000799056|7112599012|1602099012|30041999003|18021999003|6022199012|1380799030|56899033|1360799030|1370799030|3412199025|7310799015|4302099013|440099028|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 25 Dec 2026 23:13:53.6015
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 064eb116-db46-40d2-74cb-08df62dcbec1
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ AM1PEPF000C1ADA.eurprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH7P220MB1846
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.6446296
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0755.007
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9710001)(9610028)(9520007)(10115022)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Restoration Protocol | Dr. Gupta's Natural Breakthrough</title>
+    <style>
+        /* Modern reset & base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f5f2eb 0%, #e8e2d4 100%);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1.5rem;
+            line-height: 1.6;
+            color: #1e2b3c;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Main card - professional, soft shadow, generous spacing */
+        .card {
+            max-width: 880px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 36px;
+            box-shadow: 0 25px 50px -10px rgba(0, 0, 0, 0.15), 0 10px 20px -8px rgba(0, 0, 0, 0.1);
+            padding: 3rem 2.8rem;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(255, 248, 235, 0.8);
+            backdrop-filter: blur(2px);
+        }
+
+        /* Typography \u2013 modern, bold, clean */
+        h1, h2, h3, p {
+            font-family: inherit;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 1.4rem;
+            color: #2a3a4b;
+            font-weight: 400;
+            letter-spacing: -0.01em;
+        }
+
+        .highlight {
+            font-weight: 700;
+            color: #b45f2e;
+        }
+
+        /* Styled lead paragraph \u2013 dramatic opening */
+        .lead {
+            font-size: 1.35rem;
+            font-weight: 450;
+            line-height: 1.5;
+            color: #1e2e3f;
+            padding-left: 0.25rem;
+            border-left: 5px solid #c87e4b;
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Emphasis for the "2-ingredient" breakthrough */
+        .breakthrough {
+            background: #fef7e9;
+            padding: 1.8rem 1.8rem;
+            border-radius: 24px;
+            margin: 1.8rem 0 1.8rem 0;
+            border: 1px solid #f0dbc0;
+            box-shadow: inset 0 1px 4px rgba(255, 255, 255, 0.9), 0 6px 12px -6px rgba(0, 0, 0, 0.08);
+            font-size: 1.25rem;
+        }
+
+        .breakthrough p {
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .breakthrough strong {
+            color: #9b4b1f;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+        }
+
+        /* CTA Button \u2013 modern, high-contrast, hover effect */
+        .cta-button {
+            display: inline-block;
+            background: #b85e2b;
+            color: white !important;
+            font-weight: 700;
+            font-size: 1.3rem;
+            padding: 1rem 2.8rem;
+            border-radius: 60px;
+            text-decoration: none;
+            text-align: center;
+            letter-spacing: -0.2px;
+            box-shadow: 0 18px 30px -10px rgba(184, 94, 43, 0.5);
+            transition: all 0.25s ease;
+            margin: 0.5rem 0 1rem 0;
+            border: none;
+            border-bottom: 3px solid #8e451c;
+            line-height: 1.3;
+            word-break: break-word;
+        }
+
+        .cta-button:hover {
+            background: #9f4c22;
+            transform: translateY(-3px);
+            box-shadow: 0 25px 35px -8px rgba(184, 94, 43, 0.6);
+            border-bottom-color: #733715;
+        }
+
+        /* Image container \u2013 clean, modern, subtle radius */
+        .image-container {
+            margin: 2.2rem 0 1.8rem 0;
+            text-align: center;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 15px 25px -10px rgba(0, 0, 0, 0.15);
+            border: 1px solid #f0e4d2;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.01);
+        }
+
+        /* Secondary CTA link \u2013 styled like a button but lighter */
+        .secondary-cta {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #b85e2b;
+            text-decoration: none;
+            border-bottom: 2px solid rgba(184, 94, 43, 0.4);
+            padding-bottom: 3px;
+            transition: all 0.2s ease;
+            display: inline-block;
+            margin: 0.5rem 0 1.8rem 0;
+        }
+
+        .secondary-cta:hover {
+            color: #7e3c18;
+            border-bottom-color: #7e3c18;
+            transform: translateY(-2px);
+        }
+
+        /* Divider */
+        .divider {
+            margin: 2rem 0 1.2rem 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #e5d6c4, transparent);
+            border: none;
+        }
+
+        /* Unsubscribe & footer \u2013 professional, discreet */
+        .footer-links {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a {
+            color: #7a8b9b;
+            text-decoration: none;
+            border-bottom: 1px dotted #b7c2cd;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: #b85e2b;
+            border-bottom-color: #b85e2b;
+        }
+
+        /* Badge-like marker for authenticity */
+        .researcher-badge {
+            display: inline-block;
+            background: #1f2d3c;
+            color: #f2e8dc;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            padding: 0.3rem 1rem;
+            border-radius: 50px;
+            margin-bottom: 0.8rem;
+            border: 1px solid #c0a178;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .card {
+                padding: 2rem 1.5rem;
+                border-radius: 28px;
+            }
+
+            p {
+                font-size: 1.1rem;
+            }
+
+            .lead {
+                font-size: 1.2rem;
+                padding-left: 1rem;
+                border-left-width: 4px;
+            }
+
+            .breakthrough {
+                padding: 1.3rem;
+                font-size: 1.1rem;
+            }
+
+            .cta-button {
+                font-size: 1.1rem;
+                padding: 0.9rem 1.8rem;
+                width: 100%;
+                box-shadow: 0 12px 20px -8px rgba(184, 94, 43, 0.5);
+            }
+
+            .secondary-cta {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* Remove default link decorations */
+        a {
+            text-decoration: none;
+        }
+
+        /* Ensure text inside links is white for CTA */
+        .cta-button, .cta-button:visited {
+            color: #ffffff !important;
+        }
+
+        /* Better readability for bold */
+        strong, b {
+            font-weight: 700;
+            color: #1e2b3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- Subtle authenticity badge (modern touch) -->
+        <div class="researcher-badge">\U0001f9e0 Neurological breakthrough</div>
+
+        <!-- Lead sentence with strong visual hook -->
+        <p class="lead">
+            Imagine walking into a room and completely forgetting why you are there, or struggling to find familiar words while talking to your family.
+        </p>
+
+        <!-- Main narrative -->
+        <p>
+            Cognitive decline slowly steals your independence\u2014turning simple joys like cooking, following conversations, or driving alone into frustrating, anxious moments while medications only add unwanted side effects.
+        </p>
+
+        <p>
+            Thousands of older Americans spent years assuming memory lapses were just an unavoidable part of getting older.
+        </p>
+
+        <!-- Highlighted bold statement -->
+        <p style="font-size:1.35rem; font-weight:700; color:#b85e2b; letter-spacing:-0.02em; margin-top:1.2rem;">
+            But you don't have to live in fear of losing your memories anymore.
+        </p>
+
+        <!-- Breakthrough box \u2013 key selling point -->
+        <div class="breakthrough">
+            <p style="font-weight:600; margin-bottom:0.4rem;">
+                <span style="background: #c87e4b20; padding: 0.2rem 0.5rem; border-radius: 12px; color: #b85e2b;">Confirmed by top neurological researchers</span>
+            </p>
+            <p style="font-weight:500;">
+                A simple <strong style="color:#9b4b1f; font-size:1.4rem;">2\u2011ingredient cinnamon and honey ritual</strong> flushes out parasitic brain toxins and restores razor\u2011sharp focus in 45 days.
+            </p>
+        </div>
+
+        <!-- Image container (clean, rounded) -->
+        <div class="image-container">
+            <a href="hxxps://storage[.]googleapis[.]com/ktkftayadakfffjh/li" target="_blank" rel="noopener">
+                <img src="hxxps://www[.]ni03hfph[.]com/686/offers/21739/c/62935/assets/yellowdrink[.]png" alt="Dr. Gupta Honey Protocol \u2013 natural memory support" loading="lazy">
+            </a>
+        </div>
+
+        <!-- Emotional close -->
+        <p style="font-style: italic; font-size:1.25rem; color:#2e4055; margin-bottom:1.6rem;">
+            <span style="font-style: normal; font-weight:700; color:#1e2b3c;">Memory lapses don't need to run your life anymore</span>\u2014<strong>get your sharp mind back.</strong>
+        </p>
+
+        <!-- Primary CTA button (prominent) -->
+        <div style="text-align: center;">
+            <a href="hxxps://storage[.]googleapis[.]com/ktkftayadakfffjh/li" class="cta-button" target="_blank" rel="noopener">
+                Get Your Life Back: Watch the Natural Method Now &gt;&gt;
+            </a>
+        </div>
+
+        <!-- Secondary text link (fallback / urgency) -->
+        <div style="text-align: center; margin-top: 0.8rem;">
+            <a href="hxxps://storage[.]googleapis[.]com/ktkftayadakfffjh/li" class="secondary-cta" target="_blank" rel="noopener">
+                \u27a4 Watch the 2\u2011ingredient honey protocol
+            </a>
+        </div>
+
+        <!-- Divider for visual separation -->
+        <hr class="divider">
+
+        <!-- Unsubscribe / footer (modern minimal) -->
+        <div class="footer-links">
+            <a href="hxxps://storage[.]googleapis[.]com/ktkftayadaunsubkfffjh/li" target="_blank" rel="noopener">
+                Unsubscribe
+            </a>
+        </div>
+
+        <!-- Small disclaimer/trust note (optional, but adds professionalism) -->
+        <p style="font-size:0.75rem; color:#99a9b9; margin-top:1rem; text-align:center; letter-spacing:0.2px;">
+            *Results may vary. Consult with a healthcare professional before starting any new regimen.
+        </p>
+    </div>
+</body>
+</html>

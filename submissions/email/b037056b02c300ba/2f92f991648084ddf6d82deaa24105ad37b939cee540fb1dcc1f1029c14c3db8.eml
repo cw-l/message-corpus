@@ -1,0 +1,360 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 34[.]81[.]220[.]1) smtp.mailfrom=pqsystems.com;
+ dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none header.from=pqsystems.com;compauth=fail
+ reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:3B0BC077143D5CF517E7BC1AB6D2129730A9D42C0027FE8DE1D9CE5820EC0246;UpperCasedChecksum:4E535AD96D9505340782204F15027901BB1C623BB66EF1D9E31DBAB2CF4B527C;SizeAsReceived:829;Count:20
+From: Benjamin Cho <redacted@pqsystems.com>
+To: redacted@redacted.com
+Subject: A brief guide to rosemary and clarity
+Date: Fri, 25 Dec 2026 23:13:57 +0000
+Message-ID: <redacted@pqsystems.com>
+Reply-To: redacted@pqsystems.com
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <https://pqsystems.com/unsubscribe>,
+ <mailto:redacted@pqsystems.com?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: 961458675f9c:pqsystems.com:bulk
+X-Report-Abuse: Please report abuse to redacted@pqsystems.com
+X-Report-Abuse-To: redacted@pqsystems.com
+X-Auto-Response-Suppress: All
+X-Entity-Ref-ID: d2b25c2d27854b76
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 20
+X-MS-Exchange-Organization-ExpirationStartTime: 25 Dec 2026 23:13:58.7386
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ aa0ba787-1066-420b-34d1-08df62dcc16d
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ AM1PEPF000C1ADC:EE_|LV8P220MB1651:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ AM1PEPF000C1ADC.eurprd02.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/25/2026 11:13:58 PM
+X-MS-Office365-Filtering-Correlation-Id: aa0ba787-1066-420b-34d1-08df62dcc16d
+X-Sender-IP: 34[.]81[.]220[.]1
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|5149299006|5099299006|970799063|6100799021|9000799056|261223230116899003|9400799043|1680799066|10300799038|11119299006|5139299004|46080799009|28130799009|2700799033|261105174916899003|1290799033|60050799012|32080799009|260826003000599003|32020799003|34130799006|260928210016899003|260925184616899003|56899033|6022199012|4302099013|440099028|3412199025|7310799015|1380799030|1360799030|1370799030|7112599012|30041999003|1602099012|2406899039;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 25 Dec 2026 23:13:58.0872
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ aa0ba787-1066-420b-34d1-08df62dcc16d
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ AM1PEPF000C1ADC.eurprd02.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: LV8P220MB1651
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.0254994
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0755.007
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9710001)(9610028)(9520007)(10115022)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!DOCTYPE html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brain Cleansing Ritual \u2013 Natural Cognitive Support</title>
+  <style>
+    /* Modern, professional base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(145deg, #f4f7fc 0%, #e9eef4 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      line-height: 1.5;
+      color: #1e2b3a;
+    }
+
+    /* Main card \u2013 clean, elevated, attention-grabbing */
+    .card {
+      max-width: 720px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 36px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 8px 20px -8px rgba(0, 20, 40, 0.15);
+      padding: 2.5rem 2.5rem 2rem;
+      transition: transform 0.2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(2px);
+    }
+
+    /* Headline with modern gradient accent */
+    .headline {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 1.25rem;
+      color: #0b1c2e;
+    }
+
+    .headline span {
+      background: linear-gradient(135deg, #1e4b7a, #2b6a9e);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: inline-block;
+    }
+
+    /* Subhead / lead text */
+    .lead {
+      font-size: 1.15rem;
+      color: #2c3f57;
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      border-left: 5px solid #2b6a9e;
+      padding-left: 1.25rem;
+      background: #f0f6fe;
+      padding: 1rem 1.5rem;
+      border-radius: 16px;
+      border-left-width: 6px;
+    }
+
+    /* Emphasis blocks */
+    .symptom-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem 1.5rem;
+      margin: 1.5rem 0 1.2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .symptom-list li {
+      font-size: 1.1rem;
+      font-style: italic;
+      color: #2a4b6e;
+      background: #eef4fa;
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .symptom-list li::before {
+      content: "\u2022";
+      color: #2b6a9e;
+      font-weight: 700;
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    /* Main body text */
+    p {
+      margin-bottom: 1.25rem;
+      font-size: 1.05rem;
+      color: #2a3b4e;
+    }
+
+    /* Call-to-action buttons \u2013 modern & tactile */
+    .cta-primary {
+      display: inline-block;
+      background: linear-gradient(105deg, #1e4b7a 0%, #2b6a9e 100%);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 1.2rem;
+      padding: 1rem 2.5rem;
+      border-radius: 60px;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      box-shadow: 0 15px 25px -8px rgba(30, 75, 122, 0.4);
+      transition: all 0.25s ease;
+      border: none;
+      cursor: pointer;
+      margin: 0.5rem 0 1.5rem;
+      text-align: center;
+      width: fit-content;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .cta-primary:hover {
+      background: linear-gradient(105deg, #1b3f66, #245e8c);
+      box-shadow: 0 20px 30px -8px rgba(30, 75, 122, 0.6);
+      transform: translateY(-2px);
+    }
+
+    /* Inline text link \u2013 subtle but noticeable */
+    .inline-link {
+      color: #1e4b7a;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: rgba(30, 75, 122, 0.4);
+      transition: color 0.2s, text-decoration-color 0.2s;
+    }
+
+    .inline-link:hover {
+      color: #0d2f50;
+      text-decoration-color: #0d2f50;
+    }
+
+    /* Image wrapper \u2013 rounded, clean shadow */
+    .image-wrapper {
+      margin: 1.5rem 0 1rem;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.15);
+      transition: box-shadow 0.3s;
+      max-width: 100%;
+      background: #d9e5f0;
+    }
+
+    .image-wrapper:hover {
+      box-shadow: 0 25px 35px -10px rgba(0, 0, 0, 0.2);
+    }
+
+    .image-wrapper img {
+      display: block;
+      width: 100%;
+      height: auto;
+      transition: transform 0.4s ease;
+    }
+
+    .image-wrapper:hover img {
+      transform: scale(1.01);
+    }
+
+    /* Footer / unsubscribe \u2013 subtle, professional */
+    .footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #dbe4ed;
+      display: flex;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    .unsubscribe-link {
+      color: #6b7f94;
+      text-decoration: none;
+      border-bottom: 1px dotted #b0c2d4;
+      transition: color 0.2s;
+    }
+
+    .unsubscribe-link:hover {
+      color: #1e4b7a;
+      border-bottom-color: #1e4b7a;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 550px) {
+      body {
+        padding: 1rem;
+      }
+      .card {
+        padding: 1.8rem 1.5rem 1.5rem;
+        border-radius: 28px;
+      }
+      .headline {
+        font-size: 1.7rem;
+      }
+      .lead {
+        font-size: 1rem;
+        padding: 0.9rem 1.2rem;
+      }
+      .cta-primary {
+        font-size: 1rem;
+        padding: 0.9rem 1.8rem;
+        width: 100%;
+      }
+      .symptom-list li {
+        font-size: 1rem;
+        padding: 0.3rem 1rem;
+      }
+    }
+
+    /* Small helper for text emphasis */
+    .bold-natural {
+      font-weight: 700;
+      color: #1e4b7a;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- ATTENTION GRABBING HEADLINE \u2013 modern gradient, clean -->
+    <h1 class="headline">
+      <span>This 2\u2011Minute Brain Cleansing Ritual</span><br>
+      is Reversing Cognitive Decline in Thousands of Americans Over 55
+    </h1>
+
+    <!-- Subhead / lead paragraph \u2013 professional & trustworthy -->
+    <div class="lead">
+      A world\u2011renowned psychologist has made a shocking discovery about Alzheimer's \u2014 and it's completely changing what we know about memory loss\u2026
+    </div>
+
+    <!-- Main benefit statement with inline natural link (bold, contextual) -->
+    <p style="margin-bottom: 0.8rem;">
+      This <strong class="bold-natural">100% natural ancient rosemary recipe</strong> 
+      <a href="hxxps://storage[.]googleapis[.]com/ktkftayadadghffjh/li" class="inline-link" target="_blank" rel="noopener">reactivates the brain\u2019s natural cleaning system</a>, 
+      reversing memory loss at the source.
+    </p>
+
+    <!-- Symptom list \u2013 modern, scannable, italicized but professional -->
+    <ul class="symptom-list">
+      <li>Ending brain fog</li>
+      <li>Forgetting people\u2019s names</li>
+      <li>Misplacing your car keys</li>
+    </ul>
+
+    <!-- Core benefit paragraph -->
+    <p>
+      All with just a simple remedy that flushes out the toxic protein that\u2019s been poisoning your brain for years \u2014 completely undetected.
+    </p>
+
+    <!-- Primary call-to-action button \u2013 modern, high-contrast -->
+    <a href="hxxps://storage[.]googleapis[.]com/ktkftayadadghffjh/li" class="cta-primary" target="_blank" rel="noopener">
+      \U0001f33f Learn the easy steps to make this natural rosemary drink at home
+    </a>
+
+    <!-- Visual reinforcement \u2013 image with rounded corners & subtle depth -->
+    <div class="image-wrapper">
+      <img src="hxxps://www[.]ni03hfph[.]com/686/offers/21737/c/62925/assets/rosemary[.]png" alt="Natural rosemary remedy \u2013 brain cleansing ritual" loading="lazy">
+    </div>
+
+    <!-- Secondary text link (consistent with CTA) -->
+    <p style="margin: 1.2rem 0 0.5rem; font-size: 0.95rem; color: #3e546a;">
+      <a href="hxxps://storage[.]googleapis[.]com/ktkftayadadghffjh/li" class="inline-link" target="_blank" rel="noopener" style="font-weight: 600;">
+        \U0001f449 Click here to discover the simple rosemary recipe
+      </a>
+    </p>
+
+    <!-- Unsubscribe footer \u2013 clean, professional, low-key -->
+    <div class="footer">
+      <a href="hxxps://storage[.]googleapis[.]com/ktkftayadaunsubdghffjh/li" class="unsubscribe-link" target="_blank" rel="noopener">
+        Unsubscribe
+      </a>
+    </div>
+  </div>
+</body>
+</html>

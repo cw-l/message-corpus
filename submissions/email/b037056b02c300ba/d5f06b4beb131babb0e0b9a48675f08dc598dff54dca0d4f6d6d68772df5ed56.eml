@@ -1,0 +1,552 @@
+Authentication-Results: mx.microsoft.com 1; spf=fail (sender IP is
+ 35[.]230[.]126[.]64) smtp.mailfrom=weathercall.net;
+ dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none
+ header.from=weathercall.net;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:6E8152AB7B06388A806DD829E192E1C6B83227E9D85EA2ECC65DFD9E282142EC;UpperCasedChecksum:B16326592F0782196189E893940E55F15EDE8C28F5A829C13D734105EF39945E;SizeAsReceived:873;Count:19
+From: Device Guard Dispatch <redacted@weathercall.net>
+To: redacted@redacted.com
+Subject: A note about your security subscription
+Date: Thu, 24 Dec 2026 16:42:13 +0000
+Message-ID: <redacted@weathercall.net>
+Reply-To: Device Guard Dispatch <redacted@weathercall.net>
+Content-Type: text/html; charset="utf-8"
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <mailto:redacted@weathercall.net?subject=unsubscribe>,
+ <https://weathercall.net/unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: 5860e765:1798130533:weathercall.net
+X-Report-Abuse: Please report abuse to redacted@weathercall.net
+X-Report-Abuse-To: redacted@weathercall.net
+X-Auto-Response-Suppress: OOF, AutoReply
+X-Entity-Ref-ID: 768fffe4dbe14c64
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 19
+X-MS-Exchange-Organization-ExpirationStartTime: 24 Dec 2026 16:42:14.3915
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ bc92580c-7093-443e-b6e3-08df61dcdd54
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ BN1PEPF0001854B:EE_|PH9P220MB533225:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ BN1PEPF0001854B.namprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/24/2026 2:49:19 PM
+X-MS-Office365-Filtering-Correlation-Id: bc92580c-7093-443e-b6e3-08df61dcdd54
+X-Sender-IP: 35[.]230[.]126[.]64
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|60050799012|261105174916899003|970799063|260928210016899003|1290799033|32020799003|3025599003|261223230116899003|34130799006|260826003000599003|5099299006|6019299003|2700799033|41010799009|260925184616899003|54080799006|7009299003|9400799043|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 24 Dec 2026 16:42:14.1556
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ bc92580c-7093-443e-b6e3-08df61dcdd54
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ BN1PEPF0001854B.namprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PH9P220MB533225
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.4817035
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0731.010
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ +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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html lang=3D"en"><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Security Alert =EF=BF=BD Modern</title>
+    <style>
+        /* ---------- MODERN RESET ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #0b0e14 0%, #1a1f2b 100%);
+            font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, Hel=
+vetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1.5rem;
+            margin: 0;
+            color: #eef2f6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ---------- CARD / WRAPPER ---------- */
+        .email-wrapper {
+            max-width: 620px;
+            width: 100%;
+            background-color: #0f131c;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -8px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba=
+(255, 215, 0, 0.15);
+            transition: transform 0.25s ease, box-shadow 0.3s ease;
+            backdrop-filter: blur(2px);
+        }
+
+        .email-wrapper:hover {
+            box-shadow: 0 35px 60px -10px #000000, 0 0 0 2px rgba(255, 215,=
+ 0, 0.25);
+        }
+
+        /* ---------- HAZARD STRIP (MODERN ACCENT) ---------- */
+        .hazard-strip {
+            height: 8px;
+            width: 100%;
+            background: repeating-linear-gradient(
+                90deg,
+                #ffd966 0px,
+                #ffd966 8px,
+                #0a0c10 8px,
+                #0a0c10 16px
+            );
+            opacity: 0.95;
+            border-bottom: 1px solid #ffd96640;
+            box-shadow: 0 2px 12px #ffd96640;
+        }
+
+        /* ---------- HEADER (MODERN DARK + ACCENT) ---------- */
+        .header {
+            background: #0b0e14;
+            padding: 2rem 1.5rem 1.8rem;
+            text-align: center;
+            border-bottom: 1px solid #2e3545;
+            position: relative;
+        }
+
+        .header-content {
+            display: inline-block;
+            background: #151b26;
+            padding: 1.2rem 2.5rem;
+            border-radius: 80px;
+            border: 1px solid #ffd96680;
+            box-shadow: 0 12px 30px -8px #000000b3, 0 0 0 1px #ffd96630, 0 =
+0 20px #ffd96630;
+            transform: none;
+            transition: all 0.2s ease;
+        }
+
+        .header-title {
+            font-size: 2rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #ffd966;
+            line-height: 1.1;
+            text-shadow: 0 2px 10px #ffd96660, 0 2px 4px #00000080;
+            margin: 0;
+            font-feature-settings: "tnum";
+        }
+
+        .header-subtitle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            color: #cbd5e1;
+            text-transform: uppercase;
+        }
+
+        /* Blinking dot \u2013 modern pulse */
+        .blink-dot {
+            width: 12px;
+            height: 12px;
+            background: #ff3b3b;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 10px #ff3b3b, 0 0 20px #ff3b3b80;
+            animation: pulse 1.5s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        /* ---------- CONTENT ---------- */
+        .content {
+            padding: 2.5rem 2rem 2rem;
+        }
+
+        .headline {
+            text-align: center;
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+            line-height: 1.3;
+            text-wrap: balance;
+        }
+
+        .headline .accent {
+            color: #ffd966;
+            position: relative;
+            display: inline-block;
+        }
+
+        .sub-headline {
+            text-align: center;
+            font-size: 1rem;
+            color: #9aa6b8;
+            margin-bottom: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 0.2px;
+        }
+
+        /* ---------- STATUS CARD (GLASS MODERN) ---------- */
+        .status-card {
+            background: rgba(25, 32, 45, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid #2a3242;
+            border-radius: 24px;
+            padding: 0.5rem 1.5rem 0.8rem;
+            margin-bottom: 2rem;
+            box-shadow: inset 0 0 30px #00000030, 0 10px 20px -10px #000000=
+80;
+            transition: border-color 0.2s;
+        }
+
+        .status-card:hover {
+            border-color: #ffd96650;
+        }
+
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid #1f2735;
+            font-size: 0.95rem;
+        }
+
+        .status-row:last-child {
+            border-bottom: none;
+        }
+
+        .status-label {
+            color: #9aa6b8;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+        }
+
+        .status-value {
+            font-weight: 700;
+            color: #f0f4fa;
+            background: #1e2633;
+            padding: 0.35rem 1rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            border: 1px solid #2f3a4b;
+            box-shadow: inset 0 1px 2px #00000030;
+        }
+
+        .status-danger {
+            color: #ff8a8a;
+            background: #3d1e1e;
+            border-color: #b33e3e;
+            text-transform: uppercase;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            font-size: 0.8rem;
+            box-shadow: 0 0 12px #ff3b3b40;
+        }
+
+        .status-value:last-child {
+            background: #1e1e1e;
+            color: #ffd966;
+            border: 1px solid #ffd966;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            box-shadow: 0 0 12px #ffd96660;
+        }
+
+        /* ---------- ALERT BOX (MODERN) ---------- */
+        .alert-box {
+            background: #1b1f2b;
+            border-left: 6px solid #ffd966;
+            border-radius: 16px;
+            padding: 1.4rem 1.5rem;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #d0d9e8;
+            box-shadow: 0 8px 18px -8px #000000b0;
+            font-weight: 400;
+            backdrop-filter: blur(4px);
+        }
+
+        .alert-box strong {
+            color: #ffd966;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+        }
+
+        /* ---------- DESCRIPTIVE TEXT ---------- */
+        .body-text {
+            text-align: center;
+            margin: 0 0 2rem 0;
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #cbd5e1;
+            font-weight: 400;
+            padding: 0 0.5rem;
+        }
+
+        .body-text strong {
+            color: #ffd966;
+            font-weight: 700;
+            background: #ffd96615;
+            padding: 0.1rem 0.4rem;
+            border-radius: 20px;
+        }
+
+        /* ---------- BUTTON (MODERN HIGH-CONTRAST) ---------- */
+        .btn-container {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffd966;
+            color: #0b0e14;
+            padding: 1.2rem 3.5rem;
+            font-weight: 800;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 60px;
+            text-decoration: none;
+            border: 2px solid #ffd966;
+            box-shadow: 0 15px 25px -8px #000000cc, 0 0 0 2px #ffffff10, 0 =
+0 20px #ffd96680;
+            transition: all 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .btn:hover {
+            background: #ffe484;
+            transform: scale(1.03) translateY(-3px);
+            box-shadow: 0 25px 35px -10px #000000, 0 0 30px #ffd966cc;
+            border-color: #ffffff40;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+            box-shadow: 0 8px 15px -5px #000000;
+        }
+
+        /* ---------- OFFER TEXT ---------- */
+        .offer-text {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #9aa6b8;
+            margin-top: 1.5rem;
+            letter-spacing: 0.5px;
+            font-weight: 400;
+            text-transform: uppercase;
+            opacity: 0.9;
+        }
+
+        /* ---------- FOOTER ---------- */
+        .footer {
+            background: #0b0e14;
+            padding: 1.5rem 1.8rem;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #6a788b;
+            border-top: 1px solid #1e2532;
+            letter-spacing: 0.3px;
+        }
+
+        .footer p {
+            margin: 0.25rem 0;
+            color: #7b879b;
+        }
+
+        .footer a {
+            color: #b8c3d4;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dotted #5a687e;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .footer a:hover {
+            color: #ffd966;
+            border-bottom-color: #ffd966;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 520px) {
+            body {
+                padding: 1rem;
+            }
+
+            .email-wrapper {
+                border-radius: 24px;
+            }
+
+            .header-content {
+                padding: 1rem 1.5rem;
+            }
+
+            .header-title {
+                font-size: 1.6rem;
+                letter-spacing: 1.5px;
+            }
+
+            .headline {
+                font-size: 1.6rem;
+            }
+
+            .btn {
+                padding: 1rem 2rem;
+                font-size: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            .status-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+                padding: 0.9rem 0;
+            }
+
+            .status-value {
+                align-self: flex-start;
+            }
+
+            .content {
+                padding: 2rem 1.2rem 1.5rem;
+            }
+
+            .alert-box {
+                padding: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class=3D"email-wrapper">
+
+        <!-- MODERN HAZARD STRIP -->
+        <div class=3D"hazard-strip"></div>
+
+        <!-- REFINED HEADER -->
+        <div class=3D"header">
+            <div class=3D"header-content">
+                <div class=3D"header-title">SYSTEM FAILURE</div>
+                <div class=3D"header-subtitle">
+                    <span class=3D"blink-dot"></span>
+                    <span>CRITICAL THREAT DETECTED</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT AREA -->
+        <div class=3D"content">
+            <div class=3D"headline">
+                Your System is at <span class=3D"accent">Risk</span>
+            </div>
+            <div class=3D"sub-headline">
+                Immediate attention required to restore protection
+            </div>
+
+            <!-- STATUS CARD \u2013 MODERN GLASS -->
+            <div class=3D"status-card">
+                <div class=3D"status-row">
+                    <span class=3D"status-label">Account ID</span>
+                    <span class=3D"status-value">882-991-US</span>
+                </div>
+                <div class=3D"status-row">
+                    <span class=3D"status-label">Registered Email</span>
+                    <span class=3D"status-value">redacted@example.com</span=
+>
+                </div>
+                <div class=3D"status-row">
+                    <span class=3D"status-label">Security Status</span>
+                    <span class=3D"status-value status-danger">Terminated /=
+ Exposed</span>
+                </div>
+                <div class=3D"status-row">
+                    <span class=3D"status-label">Loyalty Discount</span>
+                    <span class=3D"status-value">80% APPLIED</span>
+                </div>
+            </div>
+
+            <!-- ALERT BOX \u2013 MODERN -->
+            <div class=3D"alert-box">
+                <strong>Critical Notice:</strong> We attempted to renew you=
+r antivirus subscription automatically, but the transaction could not be co=
+mpleted. As a result, your device is no longer protected against malware, r=
+ansomware, and phishing attacks.
+            </div>
+
+            <!-- BODY TEXT -->
+            <p class=3D"body-text">
+                To prevent data loss and ensure your privacy remains secure=
+, please manually reactivate your license. We have reserved your <strong>80=
+% discount</strong> for the next 24 hours.
+            </p>
+
+            <!-- CTA BUTTON -->
+            <div class=3D"btn-container">
+                <a href=3D"hxxps://storage[.]googleapis[.]com/ktukufhjjamil=
+ayhjsaidafyjfjh/li" class=3D"btn">Restore Protection</a>
+            </div>
+
+            <div class=3D"offer-text">
+                \u23f3 This exclusive renewal offer expires at midnight.
+            </div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class=3D"footer">
+            <p>You are receiving this automated security notification regar=
+ding your account status.</p>
+            <p><a href=3D"hxxps://storage[.]googleapis[.]com/ktukufhjjamila=
+yhjsaidaunsubfyjfjh/li">Unsubscribe</a> from future alerts.</p>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -5,7 +5,7 @@ Authentication-Results: mx.microsoft.com 1; spf=pass (sender IP is
  header.from=vrdoro.com;compauth=pass reason=100
 X-IncomingTopHeaderMarker: 
  OriginalChecksum:A578AF2A970BF0C64F57BC30CF73252C0A6D0FC57295512DB2C33CB3AAD98620;UpperCasedChecksum:F74DC5005427ED955300A92EBBE6B8B4D0A595A5953449C0781817B5EC5744C7;SizeAsReceived:1242;Count:10
-Reply-To: Tevinferguson268@gmail
+Reply-To: redacted@gmail
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=vrdoro.com; s=mail;
 	t=1794208444; bh=q6cU2UheNW1AUWD/2/T0BtN866HklvtmPymiAnzNFZw=;
 	h=Reply-To:From:To:Subject;

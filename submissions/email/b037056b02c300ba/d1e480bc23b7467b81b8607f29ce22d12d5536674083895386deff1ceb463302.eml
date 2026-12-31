@@ -1,0 +1,444 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 136[.]115[.]200[.]74) smtp.mailfrom=aquaticarts.com;
+ dkim=none (message not signed)
+ header.d=none;dmarc=fail action=none
+ header.from=aquaticarts.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:70B5FA12547979211A2500D4688640C371731F87FB3E02A8523B3EB700092A34;UpperCasedChecksum:076912D0074ECD8E8BC5EFFF6EDDCB2083EF05886F8170E2C73F53A3AC0B1D3C;SizeAsReceived:302;Count:7
+From: Protective Honey <redacted@aquaticarts.com>
+To: redacted@redacted.com
+Subject: Reverse memory loss from 5G and Wifi (Watch now)
+Message-ID: <redacted@aquaticarts.com>
+Date: Tue, 22 Dec 2026 14:19:13 +0000
+Content-Type: text/html; charset="utf-8"
+X-IncomingHeaderCount: 7
+X-MS-Exchange-Organization-ExpirationStartTime: 22 Dec 2026 14:19:14.1262
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 3a8c33c0-540d-449e-9f46-08df60368e44
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ CO1PEPF00018863:EE_|DM8P220MB0701:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ CO1PEPF00018863.namprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/22/2026 6:52:14 AM
+X-MS-Office365-Filtering-Correlation-Id: 3a8c33c0-540d-449e-9f46-08df60368e44
+X-Sender-IP: 136[.]115[.]200[.]74
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|9400799043|260826003000599003|5301999021|6401999021|5099299006|11119299006|5139299004|5149299006|60050799012|9000799056|32080799009|8301999021|2700799033|10300799038|11001999021|34130799006|6100799021|970799063|261105174916899003|1680799066|32020799003|261221215016899003|3025599003|1290799033|260928210016899003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 22 Dec 2026 14:19:13.9337
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 3a8c33c0-540d-449e-9f46-08df60368e44
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ CO1PEPF00018863.namprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DM8P220MB0701
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.1341887
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0731.010
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html><html xmlns=3D"hxxp://www[.]w3[.]org/1999/xhtml" lang=3D"en"=
+><head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>The Health Intelligence Report</title>
+    <style type=3D"text/css">
+        /* Client-Specific Resets */
+        body,
+        table,
+        td,
+        a {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+
+        table,
+        td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+
+        img {
+            -ms-interpolation-mode: bicubic;
+            border: 0;
+            outline: none;
+            text-decoration: none;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #EFECE6;
+            font-family: Georgia, 'Times New Roman', serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Mobile Optimization */
+        @media only screen and (max-width: 620px) {
+            .container {
+                width: 100% !important;
+            }
+
+            .pad {
+                padding-left: 18px !important;
+                padding-right: 18px !important;
+            }
+
+            .paper-h {
+                font-size: 25px !important;
+                line-height: 1.25 !important;
+            }
+
+            .paper-body {
+                font-size: 16px !important;
+                line-height: 1.65 !important;
+            }
+
+            .paper-btn {
+                width: 100% !important;
+                box-sizing: border-box !important;
+                text-align: center !important;
+            }
+
+            .footer-col {
+                display: block !important;
+                width: 100% !important;
+                text-align: center !important;
+            }
+
+            .footer-logo-wrap {
+                margin: 0 auto 12px auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body style=3D"margin: 0; padding: 0; background-color: #EFECE6;">
+
+    <!-- Hidden Preheader -->
+    <div style=3D"display: none; font-size: 1px; color: #EFECE6; line-heigh=
+t: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-=
+hide: all;">
+        Warren Buffett and Dr. Phil reveal the 5G memory healing recipe rev=
+ersing cognitive decline...
+        \u034f \u200c &nbsp; \u2007 =EF=BF=BD \u034f \u200c &nbsp; \u2007 =
+=EF=BF=BD \u034f \u200c &nbsp; \u2007 =EF=BF=BD
+    </div>
+
+    <!-- Outer Canvas Wrapper -->
+    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+style=3D"background-color: #EFECE6;">
+        <tbody>
+            <tr>
+                <td align=3D"center" style=3D"padding: 30px 10px;">
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    <table align=3D"center" border=3D"0" cellspacing=3D"0" =
+cellpadding=3D"0" width=3D"600">
+                    <tr>
+                    <td align=3D"center" valign=3D"top" width=3D"600">
+                    <![endif]-->
+
+                    <!-- Main Newspaper Card -->
+                    <table class=3D"container" border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"max-width: 600px; background-c=
+olor: #FCFAF6; border: 1px solid #D5CEBE; border-radius: 2px; overflow: hid=
+den; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                        <tbody>
+
+                            <!-- Classical Newspaper Masthead -->
+                            <tr>
+                                <td class=3D"pad" style=3D"padding: 24px 30=
+px 14px 30px; text-align: center; border-bottom: 3px double #2D3748;">
+
+                                    <!-- Kicker -->
+                                    <div style=3D"font-family: Arial, Helve=
+tica, sans-serif; font-size: 11px; font-weight: 800; letter-spacing: 2px; t=
+ext-transform: uppercase; color: #64748B; margin-bottom: 12px;">
+                                        SPECIAL EDITION \u2022 EXECUTIVE IN=
+TELLIGENCE BRIEF
+                                    </div>
+
+                                    <!-- Fixed Unskewed Logo -->
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" align=3D"center" style=3D"margin: 0 auto;">
+                                        <tr>
+                                            <td align=3D"center">
+                                                <a href=3D"hxxps://storage[=
+.]googleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"text-dec=
+oration: none; display: inline-block;">
+                                                    <img src=3D"hxxps://ima=
+ges[.]seeklogo[.]com/logo-png/20/2/cbs-news-logo-png_seeklogo-206703[.]png"=
+ alt=3D"CBS News" width=3D"80" style=3D"display: block; width: 80px; max-wi=
+dth: 100%; height: auto; border: 0; outline: none; margin: 0 auto;">
+                                                </a>
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <!-- Date & Meta Divider -->
+                                    <div style=3D"font-family: Arial, Helve=
+tica, sans-serif; font-size: 11px; color: #718096; margin-top: 12px; border=
+-top: 1px solid #E2E8F0; padding-top: 8px;">
+                                        Thursday, September 24, 2026 \u2022=
+ HealthWatch Executive Column
+                                    </div>
+                                </td>
+                            </tr>
+
+                            <!-- Article Body -->
+                            <tr>
+                                <td class=3D"pad" style=3D"padding: 30px 32=
+px 20px 32px;">
+
+                                    <!-- Headline -->
+                                    <h1 class=3D"paper-h" style=3D"font-fam=
+ily: Georgia, 'Times New Roman', serif; font-size: 29px; font-weight: bold;=
+ color: #111111; margin: 0 0 14px 0; line-height: 1.25; text-align: left;">
+                                        Warren Buffett's $1 Million Challen=
+ge: How a 2-Minute Ritual Reverses Brain
+                                        Aging
+                                    </h1>
+
+                                    <!-- Byline -->
+                                    <div style=3D"font-family: Arial, Helve=
+tica, sans-serif; font-size: 12px; color: #718096; margin-bottom: 24px; fon=
+t-style: italic; border-bottom: 1px solid #EAE5D9; padding-bottom: 12px;">
+                                        An investigative feature by the CBS=
+ Medical Desk \u2022 Verified Reporting
+                                    </div>
+
+                                    <!-- Body Copy with Drop Cap -->
+                                    <div class=3D"paper-body" style=3D"font=
+-family: Georgia, 'Times New Roman', serif; font-size: 17px; color: #2D3748=
+; line-height: 1.7;">
+
+                                        <p style=3D"margin: 0 0 20px 0;">
+                                            <span style=3D"float: left; fon=
+t-size: 48px; line-height: 40px; padding-top: 4px; padding-right: 10px; fon=
+t-family: Georgia, serif; color: #8B0000; font-weight: bold;">T</span>he
+                                            billion-dollar pharmaceutical l=
+obby will hate this disclosure, but
+                                            95-year-old investor Warren Buf=
+fett has put one million dollars on the line
+                                            to prove that memory loss is no=
+t an inevitable genetic decline.
+                                        </p>
+
+                                        <p style=3D"margin: 0 0 22px 0;">
+                                            In an exclusive discussion with=
+ Dr. Phil, the duo revealed that cognitive
+                                            decline is actually caused by c=
+umulative <a href=3D"hxxps://storage[.]googleapis[.]com/etyqdfghthsfsfg/lis=
+" target=3D"_blank" style=3D"color: #8B0000; text-decoration: underline; fo=
+nt-weight: bold;">5G
+                                                electromagnetic exposure an=
+d microplastics</a> that interfere with
+                                            electrical communication betwee=
+n brain cells. By clearing this invisible
+                                            toxic overload, the brain natur=
+ally restores essential Acetylcholine (ACh)
+                                            levels within 14 days.
+                                        </p>
+
+                                        <!-- Clean Framed Image Unit -->
+                                        <div style=3D"margin: 0 0 25px 0; t=
+ext-align: center; border: 1px solid #D5CEBE; padding: 4px; background-colo=
+r: #ffffff;">
+                                            <a href=3D"hxxps://storage[.]go=
+ogleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"display: blo=
+ck; text-decoration: none;">
+                                                <img src=3D"hxxps://i[.]8up=
+load[.]com/image/bfe2b0102a167ba3/scr-20260923-movo[.]png" alt=3D"Warren Bu=
+ffett Report" width=3D"520" style=3D"display: block; width: 100%; height: a=
+uto; border: 0; margin: 0 auto;">
+                                            </a>
+                                        </div>
+
+                                        <!-- Editorial Boxed Quote -->
+                                        <table border=3D"0" cellpadding=3D"=
+0" cellspacing=3D"0" width=3D"100%" style=3D"border-top: 1px solid #D5CEBE;=
+ border-bottom: 1px solid #D5CEBE; margin-bottom: 24px; background-color: #=
+F8F5EE;">
+                                            <tr>
+                                                <td style=3D"padding: 16px =
+14px; text-align: center;">
+                                                    <p style=3D"margin: 0; =
+font-family: Georgia, serif; font-size: 15px; font-style: italic; color: #8=
+B0000; line-height: 1.6;">
+                                                        &quot;It is not gen=
+etic. It is modern technological poisoning. When
+                                                        you reduce this inv=
+isible overload with Synaptril, clarity
+                                                        returns immediately=
+.&quot;
+                                                    </p>
+                                                    <div style=3D"font-fami=
+ly: Arial, sans-serif; font-size: 11px; font-weight: bold; color: #718096; =
+margin-top: 6px; text-transform: uppercase;">
+                                                        \u2014 Warren Buffe=
+tt, 95-Year-Old Investor
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                        <p style=3D"margin: 0 0 22px 0;">
+                                            Over 15,000 Americans have alre=
+ady used this simple 2-minute home protocol
+                                            to filter out neurotoxins, end =
+brain fog, and regain their sharp memory
+                                            without synthetic medications.
+                                        </p>
+
+                                        <p style=3D"margin: 0 0 28px 0;">
+                                            <a href=3D"hxxps://storage[.]go=
+ogleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"color: #8B00=
+00; text-decoration: underline; font-weight: bold;">Watch
+                                                the unedited presentation b=
+elow</a> before increasing network
+                                            restrictions force this broadca=
+st offline.
+                                        </p>
+
+                                    </div>
+
+                                    <!-- Conservative Newspaper CTA -->
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%" style=3D"margin-bottom: 28px;">
+                                        <tbody>
+                                            <tr>
+                                                <td align=3D"center">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" class=3D"pape=
+r-btn" style=3D"background-color: #8B0000; color: #ffffff; font-family: Ari=
+al, Helvetica, sans-serif; font-size: 16px; font-weight: bold; text-decorat=
+ion: none; padding: 16px 36px; border-radius: 2px; display: inline-block; l=
+etter-spacing: 0.5px; text-transform: uppercase; box-shadow: 0 2px 4px rgba=
+(0,0,0,0.15);">
+                                                        Read The Full Inves=
+tigation &gt;&gt;
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+
+                                </td>
+                            </tr>
+
+                            <!-- Classical Newspaper Footer with Inverted L=
+ogo -->
+                            <tr>
+                                <td style=3D"background-color: #1A202C; bor=
+der-top: 1px solid #D5CEBE; padding: 25px 30px; color: #CBD5E0;">
+                                    <table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%">
+                                        <tbody>
+                                            <tr>
+                                                <!-- Inverted White Logo --=
+>
+                                                <td class=3D"footer-col" va=
+lign=3D"middle" style=3D"width: 140px; padding-bottom: 12px;">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"text=
+-decoration: none; display: inline-block;">
+                                                        <img src=3D"hxxps:/=
+/images[.]seeklogo[.]com/logo-png/20/2/cbs-news-logo-png_seeklogo-206703[.]=
+png" alt=3D"CBS News" width=3D"60" style=3D"display: block; width: 60px; ma=
+x-width: 100%; height: auto; border: 0; filter: brightness(0) invert(1); -w=
+ebkit-filter: brightness(0) invert(1);">
+                                                    </a>
+                                                </td>
+
+                                                <!-- Meta Links -->
+                                                <td class=3D"footer-col" va=
+lign=3D"middle" style=3D"padding-left: 12px; font-family: Arial, sans-serif=
+; text-align: right;">
+                                                    <div style=3D"font-size=
+: 11px; color: #A0AEC0; text-transform: uppercase; letter-spacing: 0.5px;">
+                                                        CBS HealthWatch
+                                                    </div>
+                                                </td>
+                                            </tr>
+
+                                            <!-- Divider Line -->
+                                            <tr>
+                                                <td colspan=3D"2" style=3D"=
+border-top: 1px solid #2D3748; padding-top: 14px;"></td>
+                                            </tr>
+
+                                            <!-- Legal Navigation & Unsubsc=
+ribe -->
+                                            <tr>
+                                                <td colspan=3D"2" align=3D"=
+center" style=3D"font-family: Arial, sans-serif; font-size: 11px; color: #A=
+0AEC0; line-height: 1.6;">
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"colo=
+r: #FFFFFF; text-decoration: none; font-weight: bold;">Privacy
+                                                        Policy</a> &nbsp;|&=
+nbsp;
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"colo=
+r: #FFFFFF; text-decoration: none; font-weight: bold;">Terms
+                                                        of Use</a> &nbsp;|&=
+nbsp;
+                                                    <a href=3D"hxxps://stor=
+age[.]googleapis[.]com/etyqdfghthsfsfg/lis" target=3D"_blank" style=3D"colo=
+r: #FFFFFF; text-decoration: none; font-weight: bold;">List
+                                                        of Cookies</a> &nbs=
+p;|&nbsp;
+                                                    <a href=3D"hxxps://www[=
+.]powerstreamsproducts[.]com/o-klnz-d31-83a321601197ce3a0b5f9f15c2b21ec5" t=
+arget=3D"_blank" style=3D"color: #FC8181; text-decoration: underline; font-=
+weight: bold;">Unsubscribe</a>
+                                                    <br><br>
+
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                    <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    </tr>
+                    </table>
+                    <![endif]-->
+
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+Authentication-Results: mx.microsoft.com 1; spf=pass (sender IP is
+ 82[.]148[.]198[.]99) smtp.mailfrom=gembird.nl;
+ dkim=pass (signature was verified)
+ header.d=gembird.nl;dmarc=pass action=none
+ header.from=gembird.nl;compauth=pass reason=100
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:D9907632DCE8661E9C9ED30B9BE69BC5693C109D9E75A3B0C0E2702484D5E927;UpperCasedChecksum:6334754750A7904AADD2DB2C26ACEF62C29B436661714B7BD85407D833FEFC43;SizeAsReceived:1621;Count:22
+DKIM-Signature: v=1; a=rsa-sha256; c=simple; d=gembird.nl;
+	s=MDaemon; t=1798512941; x=1799117741; i=redacted@gembird.nl;
+	q=dns/txt; h=Reply-To:From:To:Subject:Date:Message-ID:
+	MIME-Version:Content-Type:Content-Transfer-Encoding; bh=V5wi7BiN
+	ifRRxxIq5ysQsbMErrgSE2R6l5+tKjrAmxg=; b=svnpgwu6/48N3Q6XV1nv/xuT
+	ILS26cqNQPpISJ0eGCRVISbfJkdAzwQO4R720GMEh/t7K7qX6y5mybjGtXXeUzhJ
+	Taam0HLJivp5geDRJuTqNDLZwsdR5+k6svndmW7hQUQ8OY02VGTLrwd8luynY0fD
+	mhRZuElHQA5zDj5jYHN0X0JDMYUUrE5r07Yt9NtDnqrS6ixbUVVYwmFI16jcSPBf
+	KEHTmTLXgavwtJS6TApU+iWCaLCgE4iKVeRaPWqs/o+z7AH34RPjBmrHOzRxTcJW
+	67WT3IFLOlwroYEq3Eysw4TzRPD7E3tbL1bzkcGdMyx4NawuxLn0Er5kzlq3sA==
+X-Spam-Processed: mail2.gembird.nl, Tue, 29 Dec 2026 03:55:40 +0100
+	(not processed: spam filter heuristic analysis disabled)
+X-MDRemoteIP: 45[.]115[.]26[.]165
+X-MDHelo: gembird.nl
+X-MDArrival-Date: Tue, 29 Dec 2026 03:55:40 +0100
+X-MDOrigin-Country: HK, AS
+X-Authenticated-Sender: redacted@gembird.nl
+X-Return-Path: redacted@gembird.nl
+X-Envelope-From: redacted@gembird.nl
+X-MDaemon-Deliver-To: redacted@redacted.com
+Reply-To: redacted@jose-xavier.com
+From: "Mr. Fabian Cardoso" <redacted@gembird.nl>
+To: redacted@redacted.com
+Subject: Re:Hey
+Date: 28 Dec 2026 17:35:34 -0800
+Message-ID: <redacted@gembird.nl>
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+X-MDCFSigsAdded: gembird.nl
+X-MDArchived: mail2.gembird.nl, Tue, 29 Dec 2026 04:20:54 +0100
+X-IncomingHeaderCount: 22
+X-MS-Exchange-Organization-ExpirationStartTime: 29 Dec 2026 03:21:27.3024
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ e6c123a4-8970-4e99-7c07-08df655ad319
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ BN3PEPF00022BD9:EE_|DS1P220MB2038:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ BN3PEPF00022BD9.namprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/28/2026 8:57:22 PM
+X-MS-Office365-Filtering-Correlation-Id: e6c123a4-8970-4e99-7c07-08df655ad319
+X-Sender-IP: 82[.]148[.]198[.]99
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: PASS
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|3600799018|32020799003|34130799006|33080799006|119000799009|30140799009|13020799009|47200799027|58200799025|260928210016899003|260826003000599003|29090799004|3069299007|261105174916899003|970799063|9129299003|260804220100599006|2700799033|261223233016899003|5090599003|1380799030|1370799030|1360799030|440099028|3412199025|4295299021;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 29 Dec 2026 03:21:25.0196
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ e6c123a4-8970-4e99-7c07-08df655ad319
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ BN3PEPF00022BD9.namprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DS1P220MB2038
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:04.3885468
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0755.007
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;auth:1;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(9610028)(9560006)(10180024)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+Dear Sir or Madam,
+
+I am writing to you regarding a confidential estate matter=20
+concerning a former client. The reason for this communication is=20
+that the statutory deadline for examining potential inheritance=20
+claims will expire in just a few weeks.
+
+The matter concerns the estate of a former client for whom no=20
+relatives have yet been definitively identified. As your surname=20
+matches that of the deceased, I would like to discreetly inquire=20
+whether this name is familiar to you or if there might be a=20
+family connection.
+
+Should this be the case, I would be very grateful for a brief=20
+response so that I may explain the background to you. Naturally,=20
+all information will be treated as strictly confidential and in=20
+compliance with applicable data protection regulations.
+
+Thank you in advance for your reply. Should you have any=20
+questions, please do not hesitate to contact me by phone or=20
+email.
+
+Yours sincerely,
+Jose Xavier,=20
+Attorney at Law
+

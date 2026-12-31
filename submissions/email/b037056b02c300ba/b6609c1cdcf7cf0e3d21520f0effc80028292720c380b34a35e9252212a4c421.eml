@@ -1,0 +1,180 @@
+Authentication-Results: mx.microsoft.com 1; spf=neutral (sender IP is
+ 136[.]85[.]134[.]170) smtp.mailfrom=bandainamcoent.co.jp;
+ dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=bandainamcoent.co.jp;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:8BC98949DDB246284839BC4F51E7B25635B6287EDFEDB8E336966E17DBC404A3;UpperCasedChecksum:5F9710A2DC59F35D78A1F484BA8092196230368C9D0EEDC93C42899C67455761;SizeAsReceived:820;Count:20
+From: Nadia Okafor <redacted@bandainamcoent.co.jp>
+To: redacted@redacted.com
+Subject: A look at the Herz P1 reading workflow
+Date: Sat, 26 Dec 2026 16:20:22 +0000
+Message-ID: <redacted@bandainamcoent.co.jp>
+Reply-To: redacted@bandainamcoent.co.jp
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+Precedence: bulk
+Auto-Submitted: auto-generated
+List-Unsubscribe: <https://bandainamcoent.co.jp/unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: campaign6773:bandainamcoent.co.jp
+X-Report-Abuse: Please report abuse to redacted@bandainamcoent.co.jp
+X-Report-Abuse-To: redacted@bandainamcoent.co.jp
+X-Auto-Response-Suppress: OOF
+X-Entity-Ref-ID: f424190aed024206
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 20
+X-MS-Exchange-Organization-ExpirationStartTime: 26 Dec 2026 16:20:23.8352
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ 738cafb6-87cb-493d-3075-08df636c2501
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ CPH1EPF00000522:EE_|MN0P220MB1924:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ CPH1EPF00000522.eurprd05.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/26/2026 1:16:05 PM
+X-MS-Office365-Filtering-Correlation-Id: 738cafb6-87cb-493d-3075-08df636c2501
+X-Sender-IP: 136[.]85[.]134[.]170
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: NONE
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|260826003000599003|5149299006|261105174916899003|46080799009|6100799021|9000799056|261223230116899003|1680799066|9400799043|5139299004|10300799038|32080799009|34130799006|260925184616899003|2700799033|5099299006|60050799012|1290799033|260928210016899003|32020799003|3025599003|970799063|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 26 Dec 2026 16:20:23.3620
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ 738cafb6-87cb-493d-3075-08df636c2501
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ CPH1EPF00000522.eurprd05.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: MN0P220MB1924
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:03.9640352
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0755.007
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ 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
+MIME-Version: 1.0
+
+<!doctype html><html lang="en"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>An everyday check-in for the new year</title>
+  <style>
+    /* Reset & base */
+    body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; display: block; }
+    body { margin: 0; padding: 0; background-color: #F2F5F0; font-family: 'Inter', Helvetica, Arial, sans-serif; }
+    /* Typography */
+    h1, h2, h3, p { margin: 0; }
+    .body-text { font-size: 17px; line-height: 1.6; color: #2C3E2C; }
+    .btn { display: inline-block; padding: 14px 36px; background-color: #2E6B2E; color: #ffffff !important; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 40px; letter-spacing: 0.3px; box-shadow: 0 6px 14px rgba(46, 107, 46, 0.25); transition: background 0.2s ease; }
+    .btn:hover { background-color: #1F4F1F; }
+    /* Layout */
+    .email-wrapper { width: 100%; background-color: #F2F5F0; padding: 20px 0; }
+    .email-container { width: 100%; max-width: 600px; margin: 0 auto; background-color: #FFFFFF; border-radius: 28px; overflow: hidden; box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.08); }
+    .content-padding { padding: 32px 36px; }
+    @media only screen and (max-width: 600px) {
+      .email-container { border-radius: 20px; }
+      .content-padding { padding: 24px 22px; }
+      .btn { width: 100%; text-align: center; box-sizing: border-box; }
+    }
+  </style>
+</head>
+<body style="margin:0;padding:0;background-color:#F2F5F0">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" bgcolor="#F2F5F0" align="center">
+    <tr>
+      <td align="center" style="padding: 20px 12px;">
+        <!-- Main card -->
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;max-width:600px;background-color:#FFFFFF;border-radius:28px;overflow:hidden;box-shadow:0 20px 35px -10px rgba(0,0,0,0.08);" bgcolor="#FFFFFF">
+          <!-- Header -->
+          <tr>
+            <td style="padding:32px 36px 20px;background-color:#F5F9ED;">
+              <small style="font-size:12px;letter-spacing:0.5px;color:#5B7A4B;text-transform:uppercase;font-weight:600;">Advertisement</small>
+              <h1 style="margin:12px 0 0;color:#1A3A1A;font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:700;font-size:36px;line-height:1.2;letter-spacing:-0.02em;">An everyday check\u2011in for the new year</h1>
+            </td>
+          </tr>
+          <!-- Intro text -->
+          <tr>
+            <td style="padding:24px 36px 12px;background-color:#F5F9ED;">
+              <p style="font-size:18px;line-height:1.6;color:#2C3E2C;margin:0;">A New Year routine can start with a place and a moment you can return to. Set the scale where it is easy to reach and choose a part of the morning that already has a steady rhythm.</p>
+            </td>
+          </tr>
+          <!-- Hero image -->
+          <tr>
+            <td style="padding:0;background-color:#FFFFFF;">
+              <a href="hxxps://storage[.]googleapis[.]com/kjydygfayyadaiouhygffjh/li" style="display:block;">
+                <img src="hxxps://cdn[.]29next[.]store/media/herz/uploads/herzp1-smartscale-pre1-img05_vLoWGWp[.]webp" alt="Herz P1 scale and its features" style="width:100%;height:auto;display:block;border:0;">
+              </a>
+            </td>
+          </tr>
+          <!-- First CTA button -->
+          <tr>
+            <td style="padding:30px 36px 30px;background-color:#FFFFFF;" align="center">
+              <a href="hxxps://storage[.]googleapis[.]com/kjydygfayyadaiouhygffjh/li" class="btn" style="display:inline-block;padding:14px 40px;background-color:#2E6B2E;color:#FFFFFF;font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:600;font-size:16px;text-decoration:none;border-radius:40px;letter-spacing:0.3px;box-shadow:0 6px 14px rgba(46,107,46,0.25);">Explore the details</a>
+            </td>
+          </tr>
+          <!-- Content section with heading and details -->
+          <tr>
+            <td style="padding:8px 36px 12px;background-color:#FFFFFF;">
+              <h2 style="margin:0 0 14px;color:#1A3A1A;font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:700;font-size:26px;line-height:1.3;letter-spacing:-0.01em;">How to give a new habit a regular place</h2>
+              <p style="font-size:17px;line-height:1.6;color:#2C3E2C;margin:0 0 14px;">Herz P1 has a platform and a handle with eight electrodes across the system. Take your reading with the handle in your hands, then view the body composition readings by body area in the app.</p>
+              <p style="font-size:17px;line-height:1.6;color:#2C3E2C;margin:0 0 8px;">The app works without a subscription. A long\u2011lasting battery makes it practical to leave the scale in its regular spot between check\u2011ins.</p>
+            </td>
+          </tr>
+          <!-- Second image -->
+          <tr>
+            <td style="padding:12px 0 0;background-color:#FFFFFF;">
+              <img src="hxxps://cdn[.]29next[.]store/media/herz/uploads/herzp1-smartscale-pre1-img01_W9XwHul[.]webp" alt="Herz P1 smart scale with its handle" style="width:100%;height:auto;display:block;border:0;">
+            </td>
+          </tr>
+          <!-- Key features list (highlighted) -->
+          <tr>
+            <td style="padding:30px 36px;background-color:#F5F9ED;">
+              <ol style="margin:0;padding-left:24px;font-size:17px;line-height:1.7;color:#1F3A1F;font-weight:500;">
+                <li style="margin:8px 0;">One place to check your readings</li>
+                <li style="margin:8px 0;">Handle and platform used together</li>
+                <li style="margin:8px 0;">Body composition by area in the app</li>
+              </ol>
+            </td>
+          </tr>
+          <!-- Closing paragraph -->
+          <tr>
+            <td style="padding:20px 36px 12px;background-color:#FFFFFF;">
+              <p style="font-size:17px;line-height:1.6;color:#2C3E2C;margin:0;">The article shows the setup and the app view. Take a look at how the steps fit together when you want to keep your readings in one place.</p>
+            </td>
+          </tr>
+          <!-- Final CTA button -->
+          <tr>
+            <td style="padding:20px 36px 40px;background-color:#FFFFFF;" align="center">
+              <a href="hxxps://storage[.]googleapis[.]com/kjydygfayyadaiouhygffjh/li" class="btn" style="display:inline-block;padding:14px 40px;background-color:#2E6B2E;color:#FFFFFF;font-family:'Inter',Helvetica,Arial,sans-serif;font-weight:600;font-size:16px;text-decoration:none;border-radius:40px;letter-spacing:0.3px;box-shadow:0 6px 14px rgba(46,107,46,0.25);">Read the full article</a>
+            </td>
+          </tr>
+          <!-- Footer / unsubscribe -->
+          <tr>
+            <td style="padding:24px 36px;background-color:#F2F5F0;border-top:1px solid #E2E8DA;">
+              <p style="font-size:14px;line-height:1.5;color:#5C6B5C;margin:0;text-align:center;">
+                If you no longer wish to receive these emails, you can <a href="hxxps://storage[.]googleapis[.]com/kjydygfayyadaunsubiouhygffjh/li" style="color:#2E6B2E;text-decoration:underline;">unsubscribe here</a>.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

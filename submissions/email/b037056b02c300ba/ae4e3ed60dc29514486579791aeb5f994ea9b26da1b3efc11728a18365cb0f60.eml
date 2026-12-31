@@ -1,0 +1,341 @@
+Authentication-Results: mx.microsoft.com 1; spf=softfail (sender IP is
+ 35[.]254[.]129[.]153) smtp.mailfrom=daisyanddream.com; dkim=none (message not
+ signed) header.d=none;dmarc=fail action=none
+ header.from=daisyanddream.com;compauth=fail reason=001
+X-IncomingTopHeaderMarker: 
+ OriginalChecksum:1E81121BA3D6D4AD2A7361B20ECC6169F8C51309DDF8EBC9DEAB80B0286CA0EE;UpperCasedChecksum:44D8B70B206132801813E59FDBA044A3029D080FE5B9F5916EF4971627F15F59;SizeAsReceived:882;Count:20
+From: Data Recovery <redacted@daisyanddream.com>
+To: redacted@redacted.com
+Subject: Account Storage Limit Warning
+Date: Wed, 23 Dec 2026 01:39:52 +0000
+Message-ID: <redacted@daisyanddream.com>
+Reply-To: redacted@daisyanddream.com
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+Precedence: bulk
+Auto-Submitted: auto-generated (bulk)
+List-Unsubscribe: <https://daisyanddream.com/unsubscribe>,
+ <mailto:redacted@daisyanddream.com?subject=unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: campaign7001:daisyanddream.com
+X-Report-Abuse: Please report abuse to redacted@daisyanddream.com
+X-Report-Abuse-To: redacted@daisyanddream.com
+X-Auto-Response-Suppress: OOF, AutoReply
+X-Entity-Ref-ID: eb9abc708613425b
+X-Mailer: Python/3 BatchSender/1.0
+X-IncomingHeaderCount: 20
+X-MS-Exchange-Organization-ExpirationStartTime: 23 Dec 2026 01:39:53.1738
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: 
+ d97996f1-fe8f-42d3-c0be-08df6095a43c
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: 
+ DU2PEPF00028D04:EE_|CH3P220MB2044:EE_|LV8P220MB1356:EE_
+X-MS-Exchange-Organization-AuthSource: 
+ DU2PEPF00028D04.eurprd03.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 12/23/2026 1:12:21 AM
+X-MS-Office365-Filtering-Correlation-Id: d97996f1-fe8f-42d3-c0be-08df6095a43c
+X-Sender-IP: 35[.]254[.]129[.]153
+X-MS-Exchange-EOPDirect: true
+X-SID-Result: FAIL
+X-MS-Exchange-Organization-SCL: 9
+X-Microsoft-Antispam: 
+ BCL:0;ARA:1444111002|970799063|60050799012|33080799006|30140799009|9400799043|119000799009|3025599003|32020799003|1290799033|34130799006|42200799015|6019299003|3069299007|56000799018|260826003000599003|261105174916899003|260925184616899003|260928210016899003|18040799006;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 23 Dec 2026 01:39:52.8508
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: 
+ d97996f1-fe8f-42d3-c0be-08df6095a43c
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: 
+ DU2PEPF00028D04.eurprd03.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 
+ 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: CH3P220MB2044
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.4441091
+X-MS-Exchange-Processed-By-BccFoldering: 15.21.0731.010
+X-Microsoft-Antispam-Mailbox-Delivery: 
+ ucf:0;jmr:0;ex:0;psp:0;auth:0;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(2008001181)(2008121020)(4810010)(4910033)(10005027)(9710001)(9610028)(9520007)(10103005)(9320005)(9215007)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info: 
+ yqH3/5CSsMVC78trcxmoywyG+Xg7RIqsGtIwEQQpJF9t3+U91rwB934ByP6PWmwowkqLE/qshZORYgWMYJdC8V+n5CSO8D9oAaQZrqu0pI0PnZJ/J8+UOgNzo1TCQSnzAJ0RJULEDfg1PWxVsKcWEJL7yW5kRoWEAc8GTkKjlXq/GyC2N72NZbIgR3KigsKAIz9/IuLIFU3blK9uaQ2Cfig/4cKmkcE2nqxQpsfAdZBSKqyzVwA+pUlsIFfmOtBR34rM24cy5BpJN/+tJgqS+ccxiAyvkW17+KNmqt/ImISEHPsmdcA/0lN+5DaXpprVGKeHUWKXfkE6tcl6NQp34Z8xjhVWqql6yRGXWtZcw/OubNOJoQ/5dB6Qo7xBIPTLlMEK1kE6Ll9zeyiebEmmm+OFvg8Y8irwPvMaoXD6gemPd2+VGNlvq7f/WxWvYjmZ9mdqR8sjrVjGSHt91cju8TqsjfpgEwIZ3IZHLS38K2/USnTLCTwJ2jKNPQp8F5Sq3RD2wiJPULjzSMbxh+7sN37aZipDf418N2Mq87he85EUiLT/Jey3fGx9aqXTMuErHUSSAdbAofki7w1dvd+mEERkqoRi3BF1VSnRnVqJQG482AG3HErnVAE8Lc3iNOZTkfY8+hb8X2s1rz1ZvFC/d/JPf2uvnFpstHlCAKdqrdgGda8Ph+t5N1AnPqB2Ik2tdLxRk7ZrYROJ1RzQMCynObgI4JpU7EuEQq/4jbXqnFc8bZuMk2XJvFSl4gGwv28QQOTGXiDbm/NPP0BmAPPQqB3uaA4MuK42kvOit4+5Yctiqz1kX14KwjQEuA5z38zUfBFiL+5hiTD6JEXTgFFk6zgWUlqQ29v69nfnarO/MI4WKmGR2zHz2JwlfLKvfR+CM2zBBOsg5gKtd1Q6yYtqfSodjQcg34+4al6g6fo+SZnes5dNFnqSfH+ia2gps5nq+3PUaUDde0SEgOX1uiM2hYKTrD8Unh9Zw/shWDmFwU1+x2DGJ5IQHaDlTi3F3Voo3CyXuOjVc3QHv9akAL6IjCeqYXzEe9YEdEBeF8b6Mv+4bDyvlOwDCzwN3p1x8EbZLGqH7RjpcE7HjwNVEp3ACN8bMA/AXjpzzSA6SdgaGaiRyzAWpTbTM58WvlLQnE2pU+197rq32lKhpM6T+Rh6aVDk6oB7bBQI9XwynJDQJUDM8SssI7WSPnGK5xtdLTRnijrDNRACSOiSq/0LAJiXUIer7BSmLDYBfyryZoU8aO/F5OstMlbL2SUtqlOPWKiVDJUnNF+1qwZc9ywjlc8p+SLJdr5roPvcQvPSI0qpbtoBkR6Jge6WR4/um/00pCFWKx51Hy6Uv+NPxXFg62M3y/CuUjZNQcv8xJynj0Y/f1waI5Wv9sTBztMnEVzd15hz2ZtIBFnhUNmmJQqoHeBaQAOxuNzlkETtuGfrF0nN63eoAjHLUrsSLTwSt+snNurxYi7lmyvNXnmGPlEgvWcJA+uAkYbaHLL/xLGrBuA2jmnwB2cXdOraR2WOL2nsRYCGzRGoBuL9M8BOn/pk02bpIwIEkkieMJWRjRf1VViSeEKOmVwSz/IqDp+QjyLYW26uHyDeh4qN7grzp5bUCNSVEoJPLYfHwGvmHsqZFVjGYlwHkD3Kn3BKmzTPXWXd8Tk9zJXPj4KdsNtDhmpjzA6g233TZZLiHl4ZzLzqViKIVQ2Jn9dq53IGUosoX28GfBO96Z/nqgwedC9h3evKVRo8BrXV0xAz4+AEin0y0oWjiyBKIE9ZxCnO5a4RC15f7U4TAaDDwwjuA8HbmoP92vmrD3J8LSt7R0lJmhqMUgSRlIAks1FanyH4sxWvCpgBJk1EPrZhW8TEl+/u+TWbzKiGogYmLfN4h18ELxxDmjaLZoBz4EM5+WWbW8ZiWT0cWos8KiVNOfccREcxWwtqAZK20uBtk+FVCZ9Mn8zXIHW8c3gZ7zQhv6FaD0DR9F3ZcpfLBcc7K8/Kcn81ifM2kZnQSni4LmY9s1Lh42OyfYz7pW+8dNN5+s2ATkMM+n3wnXi41ZJew1JP4VuF/abh0mLEQHVESdaJJBC8mWZrG4Tma3H/AGVNWhTerDQAvzhKkNvKoUta7PQsO2k2B3zngIyXToCYzEfb71fRKUJ8nkzZGRCLy8IRTEEPjBqLj1OLJGxlUcaiNv7RJQyqv1a9tBpADpr7vxXOvCho9iB+91AdCEW1ZGWU5mONbP19q1DsnCZ5ZRnkaF11fqEZwwKvfit3ywNFYEHk92sUIPBQQZtaLp1ob7lJFN+ON9M4OH2vhAtr8tAWeRQtHifFucH/6+tJQhtPVKusoc1pNNBqslebe2sqjEte3bM2FzgS0OpYfZds3cFRphgGkHi+9fiz0sJ8+LXkkUxHk/H3M/1b7xj0jWypbHHbcoMf/Op1s69H/Vgqny7CJmRR19+3jx3TVcIEnifPZgGjdJVc/PZI1+Mmo0El+DD4aDiRBNavGgaHkcR2XZ74PxBe2lTdsmeWknjeKQSJryn6QOB2cvgXjEN50fvoQDiY4u6uyHmghObqCQUMdmD9jAN0whh2ZtYmfD2kQ8wYbh7ATnyofjx+swuL8ZamMxHfxkLLWG1cusbukgf/ifBkb+BVs2KhhY0cqBjTe5odjYrp3A3PrjtHbYPFv+jY9TXcWEU8dq3ywhteQieedMHxrqKBkn9spWIr6Zo5IdUUdtr3J1lmMY5kS2xRWZ4+kAuiybFdWuwcGHOgrwbj7R3LLL4o0xMKTaY8ABq9AZbH3MHz7VaYdwL3UzDmDFZFCVyFP4fR5rxUdeAjRvQ/PUkDYTIOo9ZuCO2zuYVnpjsMCRNxw7n7/1s1BzLxIFEu90cRMFcDt/OqqwnZVWWf1tDf4rHbTQshUqAjeCKhywQXjtsn4PU1tjn71sfh9aD6BAvbX+0Hms9orh6WBMl9p6naXfKDIA0Lb3mVJad8hzGkGDk77ty+Ah5PsoJlhWfvEnva94Ie21xuwEcaoZXZ/C1lknVP5TWwSyLyEZJGAv27Swr4nls6wuxzTN64ZYU1pftu57NYMtLF+yMACdv97gwptbLxG4oZfssjXF8CcKWwanzJ80BxXXCOGsoYyy+Ejr1bpA+uq8+BJKjjHi9sGZJPCw7GYATVQ/kTiIwb7sdv/VA5DCUwS6F1uhrmeCiVUJ0pDYZ89Six+EctjQld6r1FLjF4OiGEdL6Vi+ttoKemmIU8xIpkj9+Nh+VRMFvGdHoY4W0M1Kms+C/UvT7QKwTn3AmeN8ppv/TIiT7fatb0EYUd3tgXBf6u9anF6x+ubVmo95DdhVKz3j+m0vSDNJm506KF52BDM5ItsO0of7+dcV8VUdt2tQ0f1hMnk2L1ykg8XMXlepaLOodXZWUnBzQbs4w0tkkbqYF89AnkTA4d6dKrg7wC56l+1j4Vnk8=
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice: Payment Unsuccessful</title>
+    <style>
+        /* Clean, professional sans-serif system font */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f3f4f6; /* Very light cool grey */
+            margin: 0;
+            padding: 40px 20px;
+            color: #111827;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .email-wrapper {
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        /* Minimalist Header */
+        .header {
+            text-align: center;
+            margin-bottom: 24px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #6b7280;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* The "Receipt" Card */
+        .receipt-card {
+            background-color: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* High-Urgency Top Banner */
+        .warning-banner {
+            background-color: #dc2626; /* Strong Warning Red */
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Top Section: The Alert */
+        .receipt-top {
+            padding: 30px 40px 30px 40px;
+            text-align: center;
+        }
+
+        .alert-icon {
+            font-size: 48px;
+            margin-bottom: 16px;
+            line-height: 1;
+        }
+
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 0 0 12px 0;
+            color: #111827;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #4b5563;
+            margin: 0;
+        }
+
+        /* The Perforated Divider Line */
+        .divider-container {
+            position: relative;
+            height: 2px;
+            background-color: #ffffff;
+        }
+
+        .divider-line {
+            position: absolute;
+            top: 0;
+            left: 20px;
+            right: 20px;
+            height: 2px;
+            border-top: 2px dashed #e5e7eb;
+        }
+
+        /* CSS trick to create ticket cutouts on the sides */
+        .divider-container::before,
+        .divider-container::after {
+            content: '';
+            position: absolute;
+            top: -12px;
+            width: 24px;
+            height: 24px;
+            background-color: #f3f4f6; /* Matches body background */
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        .divider-container::before {
+            left: -12px;
+            box-shadow: inset -3px 0 5px rgba(0,0,0,0.02);
+        }
+
+        .divider-container::after {
+            right: -12px;
+            box-shadow: inset 3px 0 5px rgba(0,0,0,0.02);
+        }
+
+        /* Bottom Section: Details & CTA */
+        .receipt-bottom {
+            padding: 30px 40px 40px 40px;
+            background-color: #fafafa;
+        }
+
+        /* Invoice Data Table */
+        .invoice-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        .invoice-table td {
+            padding: 12px 0;
+            font-size: 15px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+
+        .invoice-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .td-label {
+            color: #6b7280;
+            font-weight: 500;
+        }
+
+        .td-value {
+            color: #111827;
+            text-align: right;
+            font-weight: 600;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background-color: #fee2e2;
+            color: #dc2626;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Highly Visible CTA Button */
+        .btn {
+            display: block;
+            background-color: #2563eb; /* Trustworthy Royal Blue */
+            color: #ffffff !important;
+            text-decoration: none !important;
+            padding: 16px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2);
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-1px);
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #9ca3af;
+            line-height: 1.6;
+        }
+
+        .footer a {
+            color: #6b7280;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="email-wrapper">
+        
+        <div class="header">
+            \u2601\ufe0f Cloud Services
+        </div>
+
+        <div class="receipt-card">
+            
+            <!-- Red Warning Banner -->
+            <div class="warning-banner">
+                Action Required: Payment May Be Overdue For September
+            </div>
+
+            <!-- Top Alert Section -->
+            <div class="receipt-top">
+                <div class="alert-icon">\U0001f4b3</div>
+                <h1>Payment Declined</h1>
+                <p>We were unable to process your recent charge for <strong>September</strong>. Your storage plan has been paused until the balance is resolved.</p>
+            </div>
+
+            <!-- CSS Perforated Line -->
+            <div class="divider-container">
+                <div class="divider-line"></div>
+            </div>
+
+            <!-- Bottom Invoice Section -->
+            <div class="receipt-bottom">
+                <table class="invoice-table">
+                    <tr>
+                        <td class="td-label">Billing Period</td>
+                        <td class="td-value">September 2026</td>
+                    </tr>
+                    <tr>
+                        <td class="td-label">Service</td>
+                        <td class="td-value">250 GB Plan</td>
+                    </tr>
+                    <tr>
+                        <td class="td-label">Amount Due</td>
+                        <td class="td-value">$2.99</td>
+                    </tr>
+                    <tr>
+                        <td class="td-label">Status</td>
+                        <td class="td-value"><span class="status-badge">Past Due</span></td>
+                    </tr>
+                </table>
+
+                <!-- Action-Oriented Specific CTA -->
+                <a href="hxxps://storage[.]googleapis[.]com/lkjhgfdrryhhgf/L[.]html" class="btn">Reactivate Now</a>
+
+                <p style="font-size: 13px; color: #6b7280; text-align: center; margin-top: 20px; line-height: 1.4;">
+                    Please update your payment method. If left unpaid, your account may be subject to automated file cleanup.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>
+                This notification was sent regarding your active billing agreement.<br>
+                
+            </p>
+            <p>
+                <a href="hxxps://storage[.]googleapis[.]com/jsvgfolsknbhdkumsuv/L[.]html">Unsubscribe</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
