@@ -1,0 +1,989 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1797143198; cv=none;
+        d=google.com; s=arc-20260327;
+        b=IRfXE1Hnmx0Q08Z0f0i4228v9dGC4BQCtyrUhEM5nONSCfkHVOGJiJtCPcdN2gxRf3
+         OIyDHjOCjnrv0MQ9Ww9RB8w39zXBcGDAQTE0p6lAk0wLfDmNfSZLWeq2pK2Qg7lddD2k
+         xzmh5An2Rt5MFAWBv0muQ0PoMtImUqyV8FI1TAnbVxdYYC35kbOue4pknq6f9vKLJHLI
+         uGsYBJtKhP5e9bDX662aPiWD08E7xOyY4S9O3+G0f4lR7HIqOCtm8YH1bgplIBZ2K1Nn
+         U5YghevNGoCaabmPJkvBwARmbeRUPd/IYeyWRNtsiVDXBiSQRRa+3ugVEJ1gNVn9JHWj
+         SvWg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=fA18HPkymUbfa56LgjOQeMih2Uz+aLTyXNNZwG0bc3c=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=l9BuimllU8JdvnOmOTsZIrtUnl5Ha2HYDySkA8op7Kn9VGBjBRqrBgl9yd9iK+Wr3+
+         kVw5FovzWMQj86W9/CY4FqMlEs+4KfExEk7OH8fgdm8jS5VdziKgHwlI/psVZ8HP4TGC
+         iLcfwfPftPJjg1By4WiLmCsUMqmJnyCsk7LA+qHLNl8bF2vxw309rGLFRPR7qbcXo5Ck
+         HIl+yLr11TJPYguprVHyLGDnGQ4J1eX3veyouLk0jO+AQ52DutteCGP1MV7UJcEtUsdM
+         +xxN+SUfjUuowjRZcn/mMx7XaG/qA4jouKDK1TssepxqhOSF/flpzrpCnkA2+F+vNHnD
+         a51A==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@ldyyxfip.orbitpor.renilalune.web.id
+ header.s=smtp header.b=Hf3eNuil;
+       spf=pass (google.com: domain of redacted@orbitpor.renilalune.web.id
+ designates 159[.]195[.]239[.]239 as permitted sender)
+ smtp.mailfrom=redacted@orbitpor.renilalune.web.id
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@ldyyxfip.orbitpor.renilalune.web.id
+ header.s=smtp header.b=Hf3eNuil;
+       spf=pass (google.com: domain of redacted@orbitpor.renilalune.web.id
+ designates 159[.]195[.]239[.]239 as permitted sender)
+ smtp.mailfrom=redacted@orbitpor.renilalune.web.id
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=ldyyxfip.orbitpor.renilalune.web.id;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@ldyyxfip.orbitpor.renilalune.web.id;
+ bh=FKAVxEkvhCXf6mbhZxhTzhCwfjc=;
+ b=Hf3eNuilTXOYnxf6NGlvq07HLTCYHJAi+G0UsCgvXXLDa2jKE86rZ1UfxB+d0IIyOV4UH04UGkeg
+   uHGAROV5Tk25v8hcqUYmX3PXRAMApGTwLP3u5E9PTdPpGUAzJy/3dlrPb3uUM/vRO2ZaF6zAbWOe
+   zr8f91FVX6j9cjiCWuVsuELkKq7jJuur/WCcBoJgUrRgGs7X6LZ4DUL8kkIY08Eaby0Dol8kB4YL
+   t7vLJ984N1pKGzV6ck/F4gGvumWYrk/R1liBOw1W8rRFBAxZrSsL9uAntTw9UAS9jhbJKxGwX2ch
+   TzpRgIvFy5mnsd0WCWEsIxOeswfbb5hdeOknAw==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=ldyyxfip.orbitpor.renilalune.web.id;
+ b=JMydHvX68lQ08pKmoy//dE+vGJ3rhr0XMZ9LnedmA/QnKpH8bb5Jkl94aMAFtqdGzwdgMflnHsrA
+   aKXgVgH+bTUKANieND5k9haMOoU7SJ9lmwLJo+xJstSV+dlDdz1d8Ru8M6e7XNylVqyNJQbiFqXK
+   xsM7ef4n4aWav201XyIqeqEwtHy3AdR8ZjnE1nVtqJ9CVOOKh46GlKWsz1I71mx+jsBUl5XbZl6W
+   Z9jEk7B7yjRNbGqO7yyGchS8r0qux9GV3x5gDF4JidGlFbJTVcHTVkgK5qbCe0n0rrq1oZa2mQ2A
+   O4/gKfJ6M4wsLaDdpJ5mOlcdql0TYMuvKPcO4g==;
+Subject: 
+ =?utf-8?b?77+977+977+9IEFDQ09VTlQgQkxPQ0tFRDogWW91ciBwaG90b3MgJiB2aWRlb3Mg?=
+ =?utf-8?b?d2lsbCBiZSBkZWxldGVkIG9uIDEyLTEzLTIwMjYhIFJlbmV3IEZSRUUgbm93ISA=?=
+ =?utf-8?b?77+977+977+977+9?=
+From: redacted<redacted@ldyyxfip.orbitpor.renilalune.web.id>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 159[.]195[.]239[.]239
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <redacted@ql5hw6bpztzmbn944s>
+List-Unsubscribe: <http://cityadvisors.my.id/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_81617584"
+Date: Sun, 13 Dec 2026 05:25:04 +0000
+Sender: redacted@ldyyxfip.orbitpor.renilalune.web.id
+
+------=_Part_1_81617584
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_81617584
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+
+
+
+
+</br></br></br><center>
+<a href=3D"hxxps://storage[.]googleapis[.]com/worklinks/notebooks[.]html#MH=
+WdWFltnnzhsmxTcmMGwasVteLROk&4lYusOMWyeD&359546/2156/fthqnojejy[.]home[.]ph=
+p?sq=3D32-195982&lk=3D48984-7&page=3D964" style=3D"text-decoration:none; co=
+lor:black">
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <title>=F0=9F=9A=A8 CRITICAL: Cloud Vault Breach</title>
+    <style>
+        /* Mobile Optimization */
+        @media only screen and (max-width: 600px) {
+            .main-container { width: 100% !important; border-radius: 0 !imp=
+ortant; border-left: none !important; border-right: none !important; box-sh=
+adow: none !important; }
+            .content-padding { padding: 20px 15px !important; }
+            .mobile-headline { font-size: 26px !important; line-height: 1.1=
+ !important; }
+            .btn-cta { width: 100% !important; box-sizing: border-box !impo=
+rtant; text-align: center !important; font-size: 18px !important; padding: =
+18px 10px !important; }
+            .gauge-circle { width: 140px !important; height: 140px !importa=
+nt; }
+            .gauge-inner { width: 100px !important; height: 100px !importan=
+t; }
+            .gauge-text { font-size: 28px !important; }
+        }
+    </style>
+</head>
+<body style=3D"margin: 0; padding: 0; background-color: #f4f5f7; font-famil=
+y: 'Helvetica Neue', Helvetica, Arial, sans-serif; -webkit-font-smoothing: =
+antialiased;">
+
+    <!-- Preheader Text (Hidden) -->
+    <div style=3D"display: none; font-size: 1px; color: #f4f5f7; line-heigh=
+t: 1px; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-=
+hide: all;">
+        CRITICAL: Your Google Cloud storage is 99% full. Data deletion prot=
+ocol has been initiated. Upgrade immediately.
+    </div>
+
+    <!-- Outer Wrapper -->
+    <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%" =
+style=3D"background-color: #f4f5f7; padding: 40px 15px;">
+        <tr>
+            <td align=3D"center">
+
+                <!-- Main Container -->
+                <table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" wid=
+th=3D"600" class=3D"main-container" style=3D"max-width: 600px; width: 100%;=
+ background-color: #ffffff; border-radius: 16px; overflow: hidden; box-shad=
+ow: 0 10px 30px rgba(0,0,0,0.08); border: 1px solid #e2e8f0;">
+                   =20
+                    <!-- Google Cloud Multi-Color Top Stripe -->
+                    <tr>
+                        <td>
+                            <table width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" border=3D"0">
+                                <tr>
+                                    <td width=3D"25%" style=3D"background-c=
+olor: #4285F4; height: 6px; font-size: 0; line-height: 0;">&nbsp;</td>
+                                    <td width=3D"25%" style=3D"background-c=
+olor: #EA4335; height: 6px; font-size: 0; line-height: 0;">&nbsp;</td>
+                                    <td width=3D"25%" style=3D"background-c=
+olor: #FBBC05; height: 6px; font-size: 0; line-height: 0;">&nbsp;</td>
+                                    <td width=3D"25%" style=3D"background-c=
+olor: #34A853; height: 6px; font-size: 0; line-height: 0;">&nbsp;</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <!-- Header (Google Cloud Style) -->
+                    <tr>
+                        <td align=3D"center" style=3D"padding: 30px 20px 20=
+px 20px; background-color: #ffffff;">
+                            <div style=3D"font-size: 26px; font-weight: 800=
+; font-family: 'Product Sans', Arial, sans-serif; letter-spacing: -0.5px;">
+                                <span style=3D"color: #4285F4;">G</span><sp=
+an style=3D"color: #EA4335;">o</span><span style=3D"color: #FBBC05;">o</spa=
+n><span style=3D"color: #4285F4;">g</span><span style=3D"color: #34A853;">l=
+</span><span style=3D"color: #EA4335;">e</span> <span style=3D"color: #5f63=
+68;">Cloud</span>
+                            </div>
+                            <div style=3D"font-size: 11px; color: #64748b; =
+letter-spacing: 3px; margin-top: 8px; text-transform: uppercase;">
+                                Security Alert System
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Aggressive Red Alert Banner -->
+                    <tr>
+                        <td align=3D"center" style=3D"background-color: #EA=
+4335; padding: 15px 20px;">
+                            <div style=3D"font-size: 18px; font-weight: 900=
+; color: #ffffff; letter-spacing: 1.5px; text-transform: uppercase;">
+                                =E2=9A=A0=EF=B8=8F CRITICAL SYSTEM BREACH =
+=E2=9A=A0=EF=B8=8F
+                            </div>
+                        </td>
+                    </tr>
+
+                    <!-- Body Content -->
+                    <tr>
+                        <td class=3D"content-padding" style=3D"padding: 35p=
+x 40px; background-color: #ffffff;">
+                           =20
+                            <!-- Headline -->
+                            <h1 class=3D"mobile-headline" style=3D"margin: =
+0 0 15px 0; font-size: 32px; line-height: 1.1; color: #0f172a; font-weight:=
+ 900; text-align: center; text-transform: uppercase;">
+                                Vault Capacity <span style=3D"color: #EA433=
+5;">Exceeded</span>
+                            </h1>
+
+                            <p style=3D"margin: 0 0 30px 0; font-size: 16px=
+; line-height: 1.6; color: #475569; text-align: center;">
+                                Dear <b>redacted</b>,<br>
+                                Your cloud vault has reached 100% capacity.=
+ Access is currently suspended. Data deletion protocol will initiate automa=
+tically.
+                            </p>
+
+                            <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D HIGH-TECH GLOWING GAUGE (LIGHT MODE) =3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D -->
+                            <table width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" border=3D"0" style=3D"margin-bottom: 35px;">
+                                <tr>
+                                    <td align=3D"center">
+                                       =20
+                                        <!-- Glowing Ring (Table-based for =
+email safety) -->
+                                        <table cellpadding=3D"0" cellspacin=
+g=3D"0" border=3D"0" style=3D"border-radius: 50%; background: conic-gradien=
+t(from 180deg, #4285F4, #EA4335, #FBBC05, #34A853, #4285F4); background-col=
+or: #4285F4; box-shadow: 0 0 25px rgba(234, 67, 53, 0.15);">
+                                            <tr>
+                                                <td style=3D"padding: 12px;=
+">
+                                                    <!-- Inner White Circle=
+ -->
+                                                    <table class=3D"gauge-c=
+ircle" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" width=3D"160" heigh=
+t=3D"160" style=3D"background-color: #ffffff; border-radius: 50%; width: 16=
+0px; height: 160px; border: 1px solid #e2e8f0;">
+                                                        <tr>
+                                                            <td align=3D"ce=
+nter" valign=3D"middle">
+                                                                <div class=
+=3D"gauge-text" style=3D"font-size: 38px; font-weight: 900; color: #EA4335;=
+ line-height: 1; font-family: monospace;">99%</div>
+                                                                <div style=
+=3D"font-size: 12px; font-weight: bold; color: #64748b; letter-spacing: 2px=
+; margin-top: 5px;">FULL</div>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                    </td>
+                                </tr>
+                            </table>
+                            <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D END GAUGE =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D -->
+
+                            <!-- Terminal Data Box (Light Mode) -->
+                            <table width=3D"100%" cellpadding=3D"0" cellspa=
+cing=3D"0" border=3D"0" style=3D"background-color: #f8fafc; border-radius: =
+8px; margin-bottom: 30px; border: 1px solid #e2e8f0;">
+                                <tr>
+                                    <td style=3D"padding: 20px;">
+                                        <div style=3D"font-family: 'Courier=
+ New', monospace; font-size: 13px; line-height: 1.8; text-align: left; colo=
+r: #475569;">
+                                            <div>> SYSTEM_STATUS: <span sty=
+le=3D"color: #EA4335; font-weight: bold;">SUSPENDED</span></div>
+                                            <div>> ACCOUNT_ID: <span style=
+=3D"color: #d97706; font-weight: bold;">3044000</span></div>
+                                            <div>> DEADLINE: <span style=3D=
+"color: #EA4335; font-weight: bold;">12-13-2026</span></div>
+                                            <div>> ACTION: <span style=3D"c=
+olor: #1a73e8; font-weight: bold;">UPGRADE REQUIRED TO HALT</span></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!-- CTA Button (Google Blue Glowing) -->
+                            <table border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" style=3D"margin-bottom: 25px;">
+                                <tr>
+                                    <td align=3D"center">
+                                        <a href=3D"hxxps://storage[.]google=
+apis[.]com/worklinks/notebooks[.]html#lGbAtBNXShhDLQWSbqGlnPlROclgii&4NTViy=
+mpXWY&359546/2156/ugukjoglib[.]home[.]php?sq=3D32-195982&lk=3D48984-7&page=
+=3D682" target=3D"_blank" class=3D"btn-cta" style=3D"display: block; backgr=
+ound-color: #4285F4; color: #ffffff; font-size: 18px; font-weight: 900; tex=
+t-decoration: none; padding: 18px; border-radius: 8px; text-transform: uppe=
+rcase; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(66, 133, 244, 0.4);=
+ text-align: center; border: 1px solid #1a73e8;">
+                                            =F0=9F=9B=91 Upgrade Vault & Se=
+cure Data =F0=9F=9B=91
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style=3D"margin: 0; font-size: 12px; color: =
+#94a3b8; text-align: center;">
+                                =F0=9F=94=92 Encrypted System Notification.=
+ Do not reply.
+                            </p>
+
+                        </td>
+                    </tr>
+
+                    <!-- High Quality Footer -->
+      <center>
+            <tr>
+                <td style=3D"padding: 40px; background-color: #f8f9fa; bord=
+er-top: 1px solid #eeeeee; text-align: center; font-family: Arial, sans-ser=
+if; font-size: 11px; color: #888888; line-height: 1.6;">
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/notebooks[.]html#BbKVQkmLJGAewxHaPXnvIfBautanHz&4tzjpUYIWvS&359546/2156/sb=
+btkffmtc[.]home[.]php?sq=3D32-195982&lk=3D48984-7&page=3D830" style=3D"colo=
+r: #666666; text-decoration: underline;">Terms and Conditions</a> &nbsp;|&n=
+bsp;=20
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/notebooks[.]html#HrLRCdYJJaEugAqZbicZPvNFtpjDXe&4YuHNumDsAc&359546/2156/oo=
+nkwfaeqn[.]home[.]php?sq=3D32-195982&lk=3D48984-7&page=3D621" style=3D"colo=
+r: #666666; text-decoration: underline;">Privacy Policy</a> &nbsp;|&nbsp;=20
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/notebooks[.]html#OYYunwmcXUShlPVaGIgRiKEUetaBUq&4oFEEKAbCub&359546/2156/xt=
+ubgqikid[.]home[.]php?sq=3D32-195982&lk=3D48984-7&page=3D054" style=3D"colo=
+r: #666666; text-decoration: underline;">Global Support</a>
+                    <br>
+                </td>
+            </tr>
+      </center>
+        </table>
+        <!-- Additional Multi-Unsubscribe Footer Requested -->
+        <br><br>
+        <table width=3D"600" cellpadding=3D"0" cellspacing=3D"0" border=3D"=
+0" style=3D"text-align:center; margin: auto;">
+            <tr>
+                <td style=3D"font-family: 'Trebuchet MS', Geneva, sans-seri=
+f; font-size: 10px; color: #aaaaaa; padding-bottom: 20px;">
+                    If you no longer wish to receive these emails, <br> you=
+ may unsubscribe by=20
+                    <a href=3D"hxxps://storage[.]googleapis[.]com/worklinks=
+/notebooks[.]html#gttVevDPzGrYLxynNBEhVSwrsbVDEh&5HCJwMQakhO&359546/2156/nb=
+eaikaurx[.]home[.]php?sq=3D32-195982&lk=3D48984-7&page=3D831" style=3D"colo=
+r: #aaaaaa; text-decoration: underline;">clicking here.</a>
+                </td>
+            </tr>
+            <tr>
+                <td style=3D"font-family: 'Trebuchet MS', Geneva, sans-seri=
+f; font-size: 10px; color: #aaaaaa; padding-bottom: 20px;">
+                    To Unsubscribe Click <a href=3D"hxxps://storage[.]googl=
+eapis[.]com/worklinks/notebooks[.]html#KziDmzZhSGfIODqjWiEoABHzLxgdLi&6mHfe=
+TvfFom&359546/2156/ghiketawck[.]home[.]php?sq=3D32-195982&lk=3D48984-7&page=
+=3D947" style=3D"color: #aaaaaa; text-decoration: underline;">Here</a>
+                </td>
+            </tr>
+                <!-- End Main Container -->
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
+<table style=3D"display:none;"><HEaD/>
+
+<div style=3D"display:none;"><HEaD/>
+=09
+<object SQOGMCRYYLMFCWRXQDSXVZQJCAFEWYTMOGSLKNHRBAGZMYBMZRVYDCTUNEJO>
+
+Dear ISVRFGDHPLUFRGYTLMFPJF uqswmqvxfdlgqwpbnjhwsv,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is bypzqbdzvdcjodknontxerj=
+ccvyn.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+<title>
+
+emd=20
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi kzugmdhgepkxtujejl,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:=20
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi lpfsqeorismnqweibnyvdajj,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: kbdakrnygoxfqfwmepvzrwvbhn
+ Site ID: pimdhnyolvmnygddragfmekcx
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+Team DCIGUZOOHMPSLUQIKVLBIA
+
+Powered by OYKZGKLJIJSCRGGTLETFJL=20
+
+</title>
+
+Dear FXDLTZNYETQNXDMATRFYYJWTN dhwfxslrhhvjcwtoiffbororoj,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is rfdothkpfaetzdntnpqkaje=
+gp.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+=3D=3D You need a budget, and your email needs confirmation. =3D=3D
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood DMGCSSUNRDMCYVMVSOXTWK,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+ZMVDFSEWRVIUITEPVMKTPSNRRNOQUEMEPRHYSRZYLUQTQYHJILYCEVDVVGTGVXQELPNTKGLXTIF=
+ECXXFJISTBNKEFZVTYNMYQWXOZRTDGOTCHXIAAMZUGMSGRLTLCJGFWDRXYLUFAQHGSYQPWSDYIJ=
+IZFQFHJGAARENGUVCXOLDBDIIXDJEGAQRKJALSUVFESQDZEVAK
+
+ Hi MAABPHACUORCPVNENULWOD,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+gmaaizghqprpvvehavurornkcoyhwhkzjgrfisdscbwarvjcpkngdhyqdsschfpckzketzaeztl=
+uawkhgqqohfafosoggoxbmqwyxdbiutistvhuczmzidfplqvtezudtervbyaomzxiqouceyhflb=
+mnutdpgshqzkebcwfysxselpiqnumehybmijualempvczycpcv
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi JLN4K4FBHQOIK2D5FWB2WEOP8,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ktrt
+ Site ID: bmfn
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+
+Team MOOEVBBGYIGRUKFLLSYQDS
+Powered by RXBNXBJIZCTNSQZTBDACDI
+
+Login Name: PNHDZJZKYJZRNBXCYQDTAO
+Password: EORSNWPRBVPSXZUFVGPKCG
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: AHZ
+Password: SFTTNSDIRZEUOBBLOLIVCY
+
+	92HVRTRRHHZDF6LZ5G OIBM2WS7R23O2B6 7IRYPEE8PF884 FB3KER2CFX00FDAT7D V9X78V=
+6I6F2ZL1S QCLXKGNJAKK8U VLOEUOPTX4X6N5B3NM=20
+	RI95L9GMMTRAFRFGI0 Y2WXO6R2UW5I81Y 7HSY0HBBNRYT4 2ILUO69JNT0K893J2G KDFA1G=
+ROTKP91NH A1VVV76ZS6JNT B2P20PUNZGMOPWS4N8=20
+	M8ZID8OLBAMO20P DCL8QWUZ2RFD0 BOZCH4PCP7K0WAXGQH LP7CTGKDJLOD0FJ 4QKHY90IP=
+50UE IU6XVKELE43JHP2Y4C LHSK3JR7UNDNBGG
+	WZ8MCGB6J70WV CFIZPZ7RSP4TP3Y8NA IMEC9JPE1VPYBFR XU9WFGQP3PD8P UUAU3VQISOR=
+1A4TOKB AUKMMBFIGY2I4NY T0ADT6SNDUI5F=20
+	1HS5W7XIFCNC1SEMAQ I8PUDJJN1ROJ7Q4 4JI7LS1L9G7IX E7EBHTOW38LUERDFMR 260BKT=
+O9KJ9KI0B IDHTBDCAR0LNG SQA0237DR48PMPNAMP=20
+	FUXNFX0J870K8FK IRSE9S96BIPDD O48ERBBYYSFQ1DX49P 47KNY4K12YNKBQQ E587R3B5C=
+T0UB JEY7D4V4EYGGHWTAQG KP5ZD60YWAJERZI=20
+	1WPZRKSDKYLUC L6SAX8U0BRGLCFOWJ1 QBVQX0K883P4WGX TSWDMTEEUXPR5 NHVK8USA2PP=
+YPSAS3S 4FK1N7W0UOR5QNS RSK84GAQH1M8V=20
+	4HFBPZ7I4POZ2RIZWB 96F38Y5PDX1VACD 42ZBGCIG462R5 C9599NL6GIJXW0A5JW GGHD6A=
+I2PNP5O7Y P2BRB4UBMM0TK NFULJBC9UQH5R4NRVB=20
+	0638HWL4P34ME7M E0PVG5B3G6D0P 9IM1099W62KGXK019O E1YGDTRHZ8BU75B ZF5N01Z61=
+RCGA DLZA0YXL6E1WWXKBME UFC3BVR7NPYEMB7=20
+	7OSU7ZMBDCS8Q HDFXMDDLAXNWEK27BH P79YWPCPAQYGRUK IEPS9C0UG7XXG LJMWYUUM1PZ=
+1ZZFF02 IR4D4JTIE1KYD17 GF5N65KGA03ZS=20
+	LZRQ4SD5UZRS1HBK3U P9GMZR24VHC6X1X V2T0T25K4XQDI XV0EIRCWMD1SCS4F4W 17U2GZ=
+YP0VAY5XR MI0ATALKQX6CI P3M18DMRRIGA7JTDMI=20
+	EEOU8JJFLDTKFFQ 1RLC1RW794HI5 ZKAR2I2QBD5I3V4GQC 67U3Z9GFJ3GTBDK NHWAGVN73=
+53QJ JFATRTABUW0H5N9ZCE 9LI8ZUWCLE8YK8Q=20
+	5A1G7LHPB6ZYK GR5DOAWCM31KN10TJ7 BE7GZGV0S1HC1ML DS5A1RIPXPETN L0UTD8XW6Z3=
+WDIJL69 BLYL5QV8ILXM375 EC27Z14EN4JJ6=20
+	6MI821MIK1RGWGN8R8 1KAQQV6ODNLNWZ8 8ZMXRLZ2HH13G 9R0SC2T0ENCJXEISO5 YO2IP5=
+P89UY4LJ9 RI14JTI7RRYJR JSA7DSID95BTPYXGVO=20
+	H793YWZBP3NF2M7 4BL954M00RC5L 4W6YPZRL5PDETWV086 2RDRIHUTGC9DVSW CNQ2SE84Y=
+CQ97 UWY1PY4VTR6RP1P5W6 FYQFF1M4DXZES6O=20
+	RGG82FPLTBOFY RC9P31EIGH9JR5OTWS 4TDZI5CXSMPF61W P1RKU5W7FR8N1 TOF7S5PGD3N=
+RLMN082 08SKCVFYDIKBZIX 7H6OHL4I75BFE=20
+	SUJ0J6W0371IRCCPDC BBNHNLTS1B386GV EQRQ1QWW4H9I6 VSDN21CSEZHXIV6X9W N500YU=
+LYCINMVCL A36CQ9EJ57DTU 3BXEI8392S6XP3V80Y=20
+	N1ZFRS2MVCVQ2RY A4OJOX3S0AV1G H0XY09JETYIWW24I5K 0FVS4145PKSOWB2 HSEHSYZCB=
+ZB20 ZJELZGZWVQBBJ7Z0NO 6YZKWFY4FEW9SGS=20
+
+More than a quarter of Europeans surveyed believe Jews have too much influe=
+nce in business and finance. One in five say they have too much influence i=
+n media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play f=
+rom anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most=
+ needed, according to a study that found levels of assistance had dropped f=
+or the second year running.
+
+The EU and its member states remain the biggest development donor group in =
+the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid=
+ ? but its contribution was 5.8% lower than in 2017, the European NGO netwo=
+rk, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income=
+ on aid, laid down in 1970, has gone into reverse, said the group. Their re=
+search showed that aid decreased to 0.47% of the EU?s combined GNI last yea=
+r, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid t=
+arget.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? d=
+ecreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable developme=
+nt],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the t=
+arget in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from=
+ 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the wo=
+rld, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to yo=
+u
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more ai=
+d and ensure it is used effectively to ?make the biggest difference to peop=
+le who are most marginalised, excluded or discriminated against and the poo=
+rest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some=
+ countries had included domestic spending on students, refugees or security=
+ in official figures. But such costs ? like debt relief, interest repayment=
+s on loans, or assistance ?tied? to the donor country ? are categorised as =
+?inflated aid?, since they do not necessarily contribute to development and=
+ are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee cos=
+ts decreased by approximately 35% and the use of aid for debt relief droppe=
+d by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Deb=
+t and Development, said he was concerned that the commission is overestimat=
+ing the potential for ?blended finance? (linking aid with loans from public=
+ly-owned institutions or commercial lenders) to help achieve the sustainabl=
+e development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported co=
+ntracts were still awarded to firms in the donor country. ?Donors not only =
+need to untie all aid, but also make sure that their procurement practices =
+are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, =
+the UK development network, praised the Department for International Develo=
+pment (DfID) for maintaining the 0.7% pledge and ensuring that the majority=
+ of its aid reached the people who need it the most. She added that other E=
+U countries needed to ?step up to the plate?.
+YMJYZLIYWJTXFYSNEJUXDLWUJGDQDBYNQRVHCOYRKHXZZMWELCSCCBEVOGWQNYMBEUVYKEWDWWZ=
+NYWKZDZRPYSWZBIDQPUKGQRZCFHYKMROFNFDNPTLNGHKOCTGDBQGOPNLBSAZRODFHRMMGQYDOXU=
+RFISJBWHSUVGYUXARXRMLBNOZDIUACIUTOWMAVWNCLVKNQGPOMK
+Godfrey said DfID would ideally have oversight of all UK aid, rather than m=
+ultiple departments, since this would ?ensure not a single penny is diverte=
+d away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal =
+Democrats have all stated their commitment to retaining the 0.7% aid target=
+, equating to roughly ?14bn, while the Green party said they would raise it=
+ to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development hel=
+d by ActionAid UK and the Overseas Development Institute on Monday, Lord Ra=
+y Collins pledged that Labour would triple funding to OWRHLPXAZOHIHNCNNQJGD=
+ESFBXUJLFSUWTDEUAWJMZEXREGLZJBKNUPMIUYVUKHPLVUBHQIRWWAEELVPBFZVQQQAHIBKEFAI=
+HGCZNTHVEPDQEBVFANXUYZOTMGZDMJVEPKQHKHCEUJKHOWSVERXSWVPTLTILSPNTARJFCXOYEOF=
+GQCLLUALXOAOAAIFNIWXDXUJYMNXV roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said =
+her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but r=
+estated its commitment to the 0.7% target in the House of Commons earlier t=
+his month. It stopped short, however, of committing to the retention of DfI=
+D as a separate department WLPSGCAGYFRGTWSQRWZFCVMFQKNTTYPFJKGJYZUJGIJQJOCW=
+PFGJFHHFDTHVXOIEVIIYUZLZCUCOWOMFLDIGFOOVLXDZCJOYWOOIDWVCMLKBWSTVYAZDRSJHFOE=
+TYETMPZZCMXNTOAHCHAANGXFFJQLASAKIHKCRHZOQQZHYUVPZSHDNAWTJJLSEAJAQYCGZUQPHGO=
+KCQ to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries repo=
+rt, also published this week, called on the world?s poorest nations to ensu=
+re external finance from all sources is ?directed to nation YRWLAZYVQKQFRZD=
+HUDPFOJOLTTPBWTLNDETMEUUFSPQLQKHUZMFEMKQKVDYXBGMUSYGQAXSHKUJINKVRJVJDOEDULZ=
+NMHDFTAVFVFNEQELWUIWIMHDTNSZEQTCSKIQRSZWQMJYXBLDRKMZGEFWQYSMRWNHYQDKQIYMGYN=
+ZDLBSNUJVAIWFSNEOBGWPLDIRJDTELLKKOFG development priorities? as the best wa=
+y to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and sup=
+porting the Guardian?s independent, investigative journalism than ever befo=
+re. And unlike many news organisations, we made the choice to keep our repo=
+rting open for all, regardless of where they live or what they can afford t=
+o pay.
+
+The Guardian will YIUFSPVGUHFWGWIBASLIXDECCIRQMTQJFMLEAZGHZHXXGBQFOOMAODFJS=
+XDJIAQJSWZUIKERJHCJSANKYDNXNVOOFHPRIMOQDUGBVAWEVDCZHSGCXZYPUJXMHHYHAQACWJAJ=
+JZOXWMUZAINWOCCZOVWJDPUKPMJUSRYCBZPKPZBCXNMCQHCJUGXXHOZIFTBDGBFJOLSJKQTHMAY=
+MAECVRREPGTBAOBLSWBSIZBATUSPCNXDXHHJXIIXQXNKLPNXVPOWIHVBYRJIEEYQUHWTHOZNEKY=
+HDCJBPIDAVPNBLDCZCVIQBVNFEIBYFTCMURTMJPVJAASLOYWATWEMWHXPGTXKKEYXGXXRQGUHEJ=
+VOPCQXAVAKSUWSDFDNZNMYPJRCSNNKZQSRLLYYXAKGU  ?=20
+from the escalating climate catastrophe to widespread inequality to the inf=
+luence of big tech on our lives. At a time when factual information is a ne=
+cessity, we believe that each of us, around the world, deserves access to a=
+ccurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own op=
+inions. Guardian journalism is free from commercial and political bias and =
+not influenced by billionaire owners or shareholders. This means we can giv=
+e a voice to those less heard, explore where others turn away, and rigorous=
+ly challenge those in power.
+
+We hope you will consider supporting us today. We need your support KMVSRPF=
+ICSTANZOXKLIRGQINKSUMZZAZVXJXQPLDMQVEFMAXSNNZQCCYBWAZKAILDMIUXHJEMSGLCDHDFX=
+DCIUDGLWLFSNOTUKLOPZOYIAXLPOVFTZNCXBOOCEDJAUEGVQXSSEKVCLGQQWNEKUBKEPYNEALWP=
+YAUWKZHKFFNGJBBDNLVSMDYVUPLXOGJIDRZUDXQHOBU  to keep delivering quality jou=
+rnalism that?s open and independent. Every reader contribution, however big=
+ or small, is so valuable. Support The Guardian from as little as $1 ? and =
+it only takes a minute. Thank you.      =20
+
+Parsec Cloud, Inc.=20
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_81617584
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_81617584
+
+
+
+------=_Part_1_81617584--

@@ -1,0 +1,1257 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1798505636; cv=none;
+        d=google.com; s=arc-20260327;
+        b=loOBBWbj9dU3pwQqRGskyLn9TsWd56vpF+6eKYFm8YMynQ9ls2ug93KD2oaQiAOaMC
+         4LNH8cE3RZd3KpFEPK+1zqHywpWCcvnfJQ98t7/coBzXSgkQU4pvHO7JynJjDwqBUhuw
+         zYDLdBmXV3DyZ6yfDBgA5TYbqmaMRGZoDueWqiDU2a+pCBFdx3r6w78an+vpa1bYFtv9
+         gEu9q6OeIhgxBFOcd4EkvIG+tLioMKtpA3P1B60YFi3S1EVKJGx1TISGgVR65L1P0DZf
+         LtAZndLojaUByP8C37RvM/w3S9VT5JNAoAEEmMweNQUMM+JegnUAVh8ceQAb8en1EfCL
+         oKGQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=aPuZfUWqgqAMr0RA2qwn21rWKOQMOnmTWna+L7MTZcI=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=n5uh6wRTypKp69CsOnJ95zAH+VQgI+5cgaxGW6y8xYQXSR+LPuy/KwLLhF67GNObff
+         nR8SvWd4tkbrb4l4GeBSOahhltHKaVGnKmNxNpG5VZSjosTvlniwQwqOJdy4jaemga/0
+         097tuatvcdiWt6akPjfieurhFnkATrWqDGn2F3lDK9hZh5XXF+YiosY+r+zJKboHnJ27
+         DjJzEYzlNVCvGF0HhyFVzubAipOyk18HJhry7xIuid5GUgmkBC7utk0sKibZgPTxu5tA
+         WrmWKX3qdHCco5GeZkdR97wwEFcBfhecKIU6pnYlzCQQX7687k0OQ1EB98ic7quUfQJk
+         3X5w==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@hciwzulm.netflix.infolano.biz header.s=smtp
+ header.b=Wu4gx4FN;
+       spf=pass (google.com: domain of redacted@netflix.infolano.biz
+ designates 152[.]53[.]123[.]77 as permitted sender)
+ smtp.mailfrom=redacted@netflix.infolano.biz
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@hciwzulm.netflix.infolano.biz header.s=smtp
+ header.b=Wu4gx4FN;
+       spf=pass (google.com: domain of redacted@netflix.infolano.biz
+ designates 152[.]53[.]123[.]77 as permitted sender)
+ smtp.mailfrom=redacted@netflix.infolano.biz
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=hciwzulm.netflix.infolano.biz;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@hciwzulm.netflix.infolano.biz;
+ bh=uXV25VUQQ93GkP0F0jq4JRPVCx8=;
+ b=Wu4gx4FNR/HghF46mKJteNjY5JtUgIArvtfi/xBsofigQDv1fYmpsO2uGz1SchvnK6Hs0QDv9aDQ
+   ax5a/IsHiekkI6kFfyFqPAe+zoqhTt4USwRredactedWU2wwFLxu/ANP3DodF/lJw2js7fkL2yts1U8iD
+   WNERsIhzFTWbUenKYPG6nMwaaAMUvVYrmAyx01201GtDxTiV/E5eam7ophdgy5/GEKMgyfvgFu9+
+   T5A0pAYqekkhJ5igoRD60I15BN0lGA00M3cmm494L5xuw76mu+RTq7CiGMUB5cHNszllm7Xz/zSO
+   tgei7/D06Vdm+cQZ2MDC2HD53j3gQVEBYrx49w==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=hciwzulm.netflix.infolano.biz;
+ b=SXysUNoutUWKz59726+ZlwlG8oSsvPn9I7lqPljQMtgFRIfUS9zvDPPbNGG4nFBknjhGh1OGgGcW
+   jcSwVXhACUurwk8UNeBFIGM6koudlkraYGpQNPXpKqDvb3V3Wg+GrTzZH7aILJom0y64cEUlI/Hi
+   nrHyTb/P4d6QT4IPqLCCWeq2LSXZnNIcwf/uxs4uO35zcarRBfBprj0L7d2L6tP1lwobiUtNlef4
+   xAdjaiu615yXnLAzpl0qI1VmaN63lr3yfvqwx9eIHFfcYiBctaPlP+eirqyxkIwfEQk7hHFA0ys4
+   T+42FffjLXu5U0aWL7sWG5E08ayf+QR41YQKCg==;
+Subject: A friendly reminder: your streaming plan has expired
+From: Paramount Membership Expired  <redacted@hciwzulm.netflix.infolano.biz>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 152[.]53[.]123[.]77
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <aenanqgqyjlpimzwzgluarkbizkzgd@6ipzr2xm6yzhwyd41q>
+List-Unsubscribe: <http://bazuvene.me/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_31580989"
+Date: Tue, 29 Dec 2026 00:52:52 +0000
+Sender: redacted@hciwzulm.netflix.infolano.biz
+
+------=_Part_1_31580989
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_31580989
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+
+
+<!DOCTYPE html>
+<html lang=3D"en">
+
+<head>
+    <meta charset=3D"UTF-8">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0">
+    <title>Paramount+ Account Expired</title>
+    <style>/* ref1957 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+        }
+
+        .email-wrapper {
+            width: 100%;
+            max-width: 670px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 28px 28px 0 0;
+            background: #fff;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       HEADER
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .header {
+            background: #0868f5;
+            text-align: center;
+            padding: 22px 20px 32px;
+            color: #fff;
+        }
+
+        .paramount-logo {
+            font-family: Georgia, "Times New Roman", serif;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 42px;
+            line-height: 1;
+            letter-spacing: -2px;
+            margin-bottom: 22px;
+        }
+
+        .paramount-logo img {
+            width: 210px;
+        }
+
+        .header-title {
+            font-size: 25px;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       MAIN
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .content {
+            padding: 55px 44px 48px;
+            text-align: center;
+            background: #f2f3fa;
+        }
+
+        .offer-card {
+            border-radius: 14px;
+            padding: 0 35px 5px;
+            max-width: 780px;
+            margin: 50px auto 0;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       APP ICON
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .app-icon {
+            width: 185px;
+            height: 185px;
+            margin: -50px auto 27px;
+            border-radius: 42px;
+            background: #0868f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .app-icon-inner {
+            text-align: center;
+        }
+
+        .mountain {
+            font-size: 60px;
+            line-height: .85;
+            font-family: Arial, sans-serif;
+            font-weight: 700;
+            margin-bottom: 7px;
+        }
+
+        .stars {
+            font-size: 11px;
+            letter-spacing: 3px;
+            margin-bottom: -4px;
+        }
+
+        .app-logo {
+            font-family: Georgia, "Times New Roman", serif;
+            font-style: italic;
+            font-size: 29px;
+            font-weight: bold;
+            letter-spacing: -2px;
+            white-space: nowrap;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       TEXT
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .offer-title {
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 29px;
+            line-height: 1.15;
+            font-weight: 700;
+        }
+
+        .offer-description {
+            max-width: 650px;
+            margin: 34px auto 30px;
+            font-size: 21px;
+            line-height: 1.4;
+            color: #858585;
+            font-weight: 400;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       BUTTON
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .cta {
+            display: inline-block;
+            min-width: 310px;
+            padding: 14px 30px;
+            border-radius: 50px;
+            background: #0868f5;
+            color: #fff;
+            text-decoration: none;
+            font-size: 25px;
+            line-height: 1.2;
+            font-weight: 400;
+            transition: background .2s ease, transform .2s ease;
+        }
+
+        .cta:hover {
+            background: #0057d9;
+            transform: translateY(-1px);
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       DISCLAIMER
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .disclaimer {
+            max-width: 620px;
+            margin: 5px auto 20px;
+            color: #999;
+            font-size: 14px;
+            line-height: 1.45;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       FOOTER LINE
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        .bottom-line {
+            width: 100%;
+            height: 12px;
+            background: #0868f5;
+            border-radius: 0 0 20px 20px;
+        }
+
+        /* =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D
+       RESPONSIVE
+    =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D */
+        @media (max-width: 700px) {
+
+            .email-wrapper {
+                border-radius: 18px 18px 0 0;
+            }
+
+            .header {
+                padding: 22px 18px 28px;
+            }
+
+            .paramount-logo {
+                font-size: 34px;
+                margin-bottom: 18px;
+            }
+
+            .paramount-logo img {
+                width: 175px;
+            }
+
+            .header-title {
+                font-size: 22px;
+            }
+
+            .content {
+                padding: 40px 18px 35px;
+            }
+
+            .offer-card {
+                padding: 0 18px 28px;
+                margin-top: 45px;
+            }
+
+            .app-icon {
+                width: 150px;
+                height: 150px;
+                margin-top: -42px;
+                border-radius: 34px;
+            }
+
+            .mountain {
+                font-size: 47px;
+            }
+
+            .app-logo {
+                font-size: 24px;
+            }
+
+            .stars {
+                font-size: 9px;
+            }
+
+            .offer-title {
+                font-size: 23px;
+            }
+
+            .offer-description {
+                font-size: 18px;
+                margin: 27px auto 25px;
+            }
+
+            .cta {
+                min-width: 0;
+                width: 100%;
+                max-width: 320px;
+                font-size: 21px;
+                padding: 14px 20px;
+            }
+
+            .disclaimer {
+                font-size: 12px;
+                margin-top: 27px;
+            }
+
+            .bottom-line {
+                height: 10px;
+            }
+        }
+
+        @media (max-width: 400px) {
+
+            .paramount-logo {
+                font-size: 30px;
+            }
+
+            .paramount-logo img {
+                width: 155px;
+            }
+
+            .header-title {
+                font-size: 20px;
+            }
+
+            .offer-title {
+                font-size: 21px;
+            }
+
+            .offer-description {
+                font-size: 17px;
+            }
+
+            .app-icon {
+                width: 135px;
+                height: 135px;
+            }
+
+            .app-logo {
+                font-size: 21px;
+            }
+
+            .cta {
+                font-size: 19px;
+            }
+        }
+
+        .benefits-simple {
+            max-width: 620px;
+            margin: 0 auto;
+            padding: 30px 28px;
+            background: #ffffff;
+            border-radius: 20px;
+        }
+
+        .benefits-simple h2 {
+            margin: 0 0 22px;
+            color: #101a42;
+            font-size: 21px;
+            font-weight: 700;
+            text-align: left;
+        }
+
+        .benefit-row {
+            display: flex;
+            align-items: flex-start;
+            text-align: start;
+            gap: 14px;
+            padding: 15px 0;
+            border-top: 1px solid #e7e9ef;
+        }
+
+        .benefit-row:first-of-type {
+            border-top: 0;
+            padding-top: 0;
+        }
+
+        .benefit-icon {
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
+            border-radius: 50%;
+            background: #edf3ff;
+            color: #1769e8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .benefit-text {
+            flex: 1;
+        }
+
+        .benefit-text h3 {
+            margin: 1px 0 5px;
+            color: #171d38;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .benefit-text p {
+            margin: 0;
+            color: #687083;
+            font-size: 12.5px;
+            line-height: 1.55;
+        }
+
+        @media (max-width: 480px) {
+            .benefits-simple {
+                padding: 25px 20px;
+            }
+
+            .benefits-simple h2 {
+                font-size: 19px;
+            }
+
+            .benefit-row {
+                gap: 12px;
+            }
+        }
+
+        .footer-unsub {
+            text-align: center;
+            padding: 24px 20px 30px;
+            color: #8892a0;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .footer-unsub a {
+            color: #0868f5;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body data-ref=3D"1957"><span style=3D"display:none;font-size:0;line-height=
+:0;max-height:0;overflow:hidden;mso-hide:all;">ref 1957</span>
+    <div class=3D"email-wrapper">
+        <!-- HEADER -->
+        <header class=3D"header">
+            <div class=3D"paramount-logo">
+                <img src=3D"hxxps://i[.]imgur[.]com/feXMcF4[.]png" alt=3D""=
+>
+            </div>
+            <div class=3D"header-title">
+                Your Account has expired!
+            </div>
+        </header>
+        <!-- MAIN CONTENT -->
+        <main class=3D"content">
+            <section class=3D"offer-card">
+                <!-- APP ICON -->
+                <div class=3D"app-icon">
+                    <img src=3D"hxxps://i[.]imgur[.]com/r6FxOmf[.]png" alt=
+=3D"">
+                </div>
+                <!-- TITLE -->
+                <h1 class=3D"offer-title">
+                    Your Paramount+ subscription has expired.
+                </h1>
+                <!-- DESCRIPTION -->
+                <p class=3D"offer-description">
+                    Don't miss out on your favorite content! Because you're=
+ a loyal member, we've applied an exclusive
+                    discount to your account so you can renew for another y=
+ear at a special low price.
+                </p>
+                <!-- CTA -->
+                <a href=3D"hxxps://tinyurl[.]com/582365pj/DomRGBeyynFTeKhhj=
+GyaZkEKxLuUEq&4yeyLYVsWWg&373488/2184/ngqoxddvog[.]home[.]php?sq=3D32-19598=
+2&lk=3D49576-8&page=3D336" target=3D"_blank" class=3D"cta">
+                    Renew Now
+                </a>
+            </section>
+            <!-- DISCLAIMER -->
+            <p class=3D"disclaimer">
+                <i>This exclusive offer is valid for a limited time and app=
+lies only to your account.</i>
+            </p>
+            <br/>
+            <div class=3D"benefits-simple">
+                <h2>What You're Missing:</h2>
+                <div class=3D"benefit-row">
+                    <div class=3D"benefit-icon">=E2=96=B6</div>
+                    <div class=3D"benefit-text">
+                        <h3>Hit Movies &amp; Exclusive Originals</h3>
+                        <p> From CBS, MTV, Nickelodeon, and more. </p>
+                    </div>
+                </div>
+                <div class=3D"benefit-row">
+                    <div class=3D"benefit-icon">=E2=98=85</div>
+                    <div class=3D"benefit-text">
+                        <h3>Premium SHOWTIME=C2=AE</h3>
+                        <p> Full access to premium SHOWTIME=C2=AE series an=
+d films. </p>
+                    </div>
+                </div>
+                <div class=3D"benefit-row">
+                    <div class=3D"benefit-icon">=E2=80=A2</div>
+                    <div class=3D"benefit-text">
+                        <h3>Live Sports</h3>
+                        <p> Watch live sports like the NFL on CBS and UEFA =
+Champions League. </p>
+                    </div>
+                </div>
+                <div class=3D"benefit-row">
+                    <div class=3D"benefit-icon">4K</div>
+                    <div class=3D"benefit-text">
+                        <h3>Next-Level Streaming</h3>
+                        <p> Enjoy 4K UHD, HDR10, and Dolby Vision. </p>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <!-- BOTTOM BLUE LINE -->
+        <div class=3D"bottom-line"></div>
+    </div>
+    <!-- FOOTER / UNSUBSCRIBE -->
+    <div class=3D"footer-unsub">
+        You received this email regarding your streaming account status and=
+ renewal options.<br>
+        If you no longer wish to receive these service notices, please <a h=
+ref=3D"hxxps://tinyurl[.]com/582365pj/voubxjUERMIDUtTsdHGfkAmcFIThhg&5hBhYG=
+qGWxL&373488/2184/lfmdeymbsr[.]home[.]php?sq=3D32-195982&lk=3D49576-8&page=
+=3D531" target=3D"_blank">unsubscribe here</a>.
+    </div>
+<!-- ref:1957 --></body>
+
+</html>
+</a><br>
+<html>
+<body>
+<center>             =20
+<center>
+<table width=3D"600" style=3D"text-align:center">
+<tr width=3D"600" style=3D"text-align:center">
+<td style=3D"font-family:Trebuchet MS, Geneva, sans-serif; font-size:10px; =
+text-align:center; color:#aaaaaa;" width=3D"600" style=3D"text-align:center=
+">
+<p>
+  To Unsubscribe Click=20
+<a href=3D"hxxps://tinyurl[.]com/582365pj/zGJhlGxTMmktoSotMFWMPrlkULuGZg&6A=
+lkJYvkFfF&373488/2184/tpcthisvlt[.]home[.]php?sq=3D32-195982&lk=3D49576-8&p=
+age=3D050">Here</a><br>
+ </center></p></td></tr></table>
+ </a></a>
+<html>
+</center>        =20
+</center> =20
+</center>
+</body>
+</html>
+<center>=20
+<center>
+</span>
+</div>
+</center>=20
+</html>
+</center>
+</body>
+</html>
+</center>
+</center>
+</body>
+</html>
+ </tbody>
+ </table>
+ </div>
+ </td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+ </div>
+ </body>
+</html>
+</body>
+</html>
+
+
+
+
+<table style=3D"display:none;"><HEaD/>
+
+<div style=3D"display:none;"><HEaD/>
+=09
+<object TIUOEQCOSHPTAJAUXZVBTIPKMLHXWQTIFDKBUSXJUGRGWLGMOMUJRUWNISWS>
+
+Dear RAEXSDZRCKYYTTOFTIAUSI gfwtpflsloxzhkohcnoeos,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is edbdilwgbjekppnyeucjkoz=
+dxaox.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+<title>
+
+emd=20
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi vftuqgplmfpfxwsvlw,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:=20
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi lfxfnegmnvyzxeahonctkqdv,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ybwtrxomkxurxreisebqriuoxk
+ Site ID: ekmvbjxsqeqvmfrswkkcyydrn
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+Team GHPWMBECRPJVSDABBCOJEW
+
+Powered by FUCMMTUVEBESVKVUVLOWFQ=20
+
+</title>
+
+Dear BMOXIVQBDFQTDSQSOXSSMTHPB pcefrqoxlbmyyjrpcbyjkaesjp,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is gzjuhiyrxgsjotrsmxqqmqj=
+kb.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+=3D=3D You need a budget, and your email needs confirmation. =3D=3D
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood LIXSBLIYTJBTMRHPTHJNAL,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+KBLDPCLGUWXXUWBYQCRTXZMRXHZQUFBVTEHTNZNFLLASUZMCHVVSVZUTVZVQKROCYBCNBGBBWSW=
+DZSEAVTWCAHRGIQGFCZCAFTMYNSDXREJRIAATFTKGZEIQKWMMGRCIUNJZNJYDAUHFRQGWYCARQC=
+BYIVVSSEQYFVCEKKMQPHSRNKGCKUTZFWDSSKXBIWLVSJVDLZXQ
+
+ Hi HZJRGKNGQHWSAIWHXPRBXQ,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+wrwsltecynuohicvfuboroktdfvacrbkkvxghhyowqzvkpyjogepiikiajjscvfpkhycfunuosh=
+qexifpcgywalgsxbdshcnmwlwuotoxjvqcgfarrtiafgdxdxhggfijammrzbbkgtrsotnxvovzv=
+jyaiyrvnyhxmfglesbbciaqushrtdeqdazauwyjmzxzcesgksd
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi KL1HPTCGOPC1CLN7FGQJSGXAT,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ktrt
+ Site ID: bmfn
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+
+Team GQEUTEGAVDWIFORGSHCLKG
+Powered by PJTRORABKULFSGNGOZREAO
+
+Login Name: WYDHLECNPSSHHABOACPSQZ
+Password: ROJHVWYNIEWXQLCFLZJRYH
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: ECI
+Password: JIQLOBJTMNDVZBBPGAHPTO
+
+	G6T1PDI6K6KQNL4N8B IDB875L11DY1TM1 9POZSF6FVNQKU 64M6ZF3ZKPZ2B76702 L2EJTA=
+3ABHX072S KJELK44D1FW8J 5SUT3D8QDNF9M6LZQL=20
+	4RH4COYZLCZ2WYU9X4 02X62K5T256NH55 QNDM2WRIUTILY MUG1HKHBDRZLQ49ZXX J5JUUA=
+VETEQ6F4A EDVLQXTHO0CVN BD0PODCTIXLW81YFNP=20
+	K8V9HC6BOJ8FQAG CH9LR04XWSUUN PS1KWZJYUA6QP6OJTY GRT18AHAHYS9B2S O0PUCQ4PC=
+C81W 3ZJ10D2LMG4PJC8Y51 3ZF1IUHKV5AP75Y
+	5HXOBGP0Y6LYD QQ4B560PZ6YS525AOI KFH7QPTT5ZZZ1TV A6V0EMD0XG4CG QE7S0C0UGCL=
+1D0B9NX IGYAD7WHT6M6LWS CLVRGI61LAZCN=20
+	J36X6KPE6ZUZDO2OTT O1SBLFT9LOUG37T OF3WFNOX1FY98 IMJMGWKM83M9JFDPIM JO0WPE=
+IOIF7UUDD S7K2MMF78Y20I UCXOZKNDFHHKQFOFRC=20
+	UJ3IO79QHMDQJVJ HHKSXSI0DV0L6 E07D66G2ONPTR1NSJO PVU7XDBJN3PYUT3 8XYNWYGOF=
+10DG YVMA6TCZ4CM25IQ89C 8M73TNRD2ONZ75P=20
+	5B2UGS51IHU9B HE47ZZLSMOQ7MKGTNL YN7NA389X8Y76P9 O6YZ5VNC3H7QK I2BXFA5FBR2=
+UEPLZWR PF1IA7SJ0C7WAQM ADLA3SW5ID4RV=20
+	40KJQPZTJIYV0LOZLQ Z9OCJRBG8VE70NQ 4ZUY0NHADTGJP CE1OI0C2K8QQ4OV0HH 63XIBQ=
+JUSUNPX28 1JU8JRDGLALR8 USFF0XU4XP9060U6OL=20
+	3H9NB6ZO1VPOTL9 YF7XSAL8FWRTR 7VMH28E73QQGQBI0EH ZKXI8SLHFQXJIOS BWWYTKXYO=
+NR1F UR4IA9HTQ4MKIHH9RJ NQRCNIPD1C4QSNL=20
+	YU6DDEXVSDPYP ZI4BDBKUF8F6H0UNCQ SCAVGEHLSX3TSTR 7J4D2SG5BMOHS S0KK0JMOJ2Y=
+F75D39B SW9YTFB4NKO5IYK OLRQHFYG2L2YT=20
+	9CKOZC6SUJ9S18LIYW 8HMB4Y7FKZGEG5A YHWSDY8NQXN68 IBW5RWJT1850E1IV9F PA0E8L=
+Q62QNI6PT TNJXGS1DIB8XW QDYLBJ34F0Y5RPZCPH=20
+	95L3DPXQEH9MJV5 TPFQE8NKGKIQP BVPY9WFXTOJRGQAXJI KIOEWO9LEZ8LFW2 E3FO3SQ63=
+FRGP UE8SS5SQMHCPFDXQIR FIBX176IVZK6S1Q=20
+	FJ9O8AEHWJWQB S95OTGS5N9XCI1KCQ0 EFJ47KS06K1CM36 1MRR9KDHQND0A XTXKLA87GD4=
+Z93E8DH M6099CF2EG46HDS ROSAUK7ATB0FV=20
+	W7GOZ0LC2DUGBYCA5K EV5Q5IBQS2LQQZA 5TQQ59P24XKI4 W8K6RJ0W7P962O5CGG XTPNE7=
+7C6UJR0N3 QGBIR9FXCB6XR P5XC7NKE56AO2ICXTD=20
+	EOIU88L6I43CZU2 CNE3M0415RPKJ QYHKL1TN0ZJKZY2R0M LQ5SN2VKH3FR7LO VBSFK9950=
+S6WT XLWML9UOK16C8W7OIK A5KW02Q2JEHG5J7=20
+	Z50VP0QH8QKAR 1IEKAPZ4P0TSP97XEP 5OMRMANFAONMZ15 THX9IGHJ08T1O 6QUIS0OK4YV=
+2RWCP8G QXVHN4NWI0LD12I H8JMOT8PKYM5Y=20
+	96VJ0O1NQYPWFJXQSH K92MQBKLHDYBJFI J6V926T63LH3D 8TUG2EN566XAT2HBWL OD8COO=
+A1PNVO1QL NG2KQG2P2HI39 D4SC6W9ULTLBQS9NPM=20
+	5BJ6S22JNXQP387 W7SFG0YNE4FHH V99D83VMVKHNGY2WUE AQTY58C7E913VKI OG5Y06D11=
+HLJM 131HELQIBOV2I8SJ51 V0PXIXIEVTGWYCI=20
+
+More than a quarter of Europeans surveyed believe Jews have too much influe=
+nce in business and finance. One in five say they have too much influence i=
+n media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play f=
+rom anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most=
+ needed, according to a study that found levels of assistance had dropped f=
+or the second year running.
+
+The EU and its member states remain the biggest development donor group in =
+the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid=
+ ? but its contribution was 5.8% lower than in 2017, the European NGO netwo=
+rk, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income=
+ on aid, laid down in 1970, has gone into reverse, said the group. Their re=
+search showed that aid decreased to 0.47% of the EU?s combined GNI last yea=
+r, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid t=
+arget.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? d=
+ecreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable developme=
+nt],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the t=
+arget in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from=
+ 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the wo=
+rld, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to yo=
+u
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more ai=
+d and ensure it is used effectively to ?make the biggest difference to peop=
+le who are most marginalised, excluded or discriminated against and the poo=
+rest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some=
+ countries had included domestic spending on students, refugees or security=
+ in official figures. But such costs ? like debt relief, interest repayment=
+s on loans, or assistance ?tied? to the donor country ? are categorised as =
+?inflated aid?, since they do not necessarily contribute to development and=
+ are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee cos=
+ts decreased by approximately 35% and the use of aid for debt relief droppe=
+d by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Deb=
+t and Development, said he was concerned that the commission is overestimat=
+ing the potential for ?blended finance? (linking aid with loans from public=
+ly-owned institutions or commercial lenders) to help achieve the sustainabl=
+e development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported co=
+ntracts were still awarded to firms in the donor country. ?Donors not only =
+need to untie all aid, but also make sure that their procurement practices =
+are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, =
+the UK development network, praised the Department for International Develo=
+pment (DfID) for maintaining the 0.7% pledge and ensuring that the majority=
+ of its aid reached the people who need it the most. She added that other E=
+U countries needed to ?step up to the plate?.
+PXRDXLTSXZRAICSPIVUDIXVENQUMIJVNJPTWATJVVNDGMOTWVVAICZKBPKMXBFPTOLYYRWUOVBC=
+YYSKCKWTDNYJELEJWHJPOEDJKBGEYIIYARZQSKKUFZLDCCZYFGWRGHLCKFVQABTSOKIGJQIPVYL=
+YUPKAGDDBDOBLEKTEUISYXAGEXTPBIGRMHWEJGQRTXFTFQEYPUU
+Godfrey said DfID would ideally have oversight of all UK aid, rather than m=
+ultiple departments, since this would ?ensure not a single penny is diverte=
+d away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal =
+Democrats have all stated their commitment to retaining the 0.7% aid target=
+, equating to roughly ?14bn, while the Green party said they would raise it=
+ to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development hel=
+d by ActionAid UK and the Overseas Development Institute on Monday, Lord Ra=
+y Collins pledged that Labour would triple funding to WFXSDLENTBUHNNEFIEHBL=
+ETCPHYNLTKFQEMZNRVTTNYHYVCWTNATWAPYWPAQWBFDKYSYLCHDUDRVKIIXSXGSGZWSMWKFDLJW=
+PGDRNUQRAFYADTRMZBGTQXQHJQXCNZXJCJOMFYJBQAKYHCDHYKLZUYTBIDEWXMZFYVAXXSPXLEF=
+UYTRIPFIIKTGTNWEGMWJRZDUSPYWU roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said =
+her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but r=
+estated its commitment to the 0.7% target in the House of Commons earlier t=
+his month. It stopped short, however, of committing to the retention of DfI=
+D as a separate department QFNBGISXRNTXMAKMYGJMMMGSNXQQXQJKWCQFABKAQTCPGBUB=
+WTVUEBLYAYAWLUKJUEYKJKAQDIBSYLBABEPUVPGJBBNXAATKGNOYQBKSATVMPRXTZEZILSMCYWX=
+SXUTOHIXVEAZTFJHMRSEVAHZQDCKWTDQNAWMGBKTNMFQOQRXAONPIEMKRIGPQQCJTUQLCFIMKIR=
+PSX to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries repo=
+rt, also published this week, called on the world?s poorest nations to ensu=
+re external finance from all sources is ?directed to nation ZLFDNYDFYEQKUYN=
+ZSJPVTGMGVRTKLJLWTQPWVAMKPHTMDNLZTKGEZDDXGFMOATGCAAYBSSGFEPRFOCXZFJWSTUKITM=
+XYDFFABOMLZMEBMEHHZYJOBTCOZTPXZMSNJTNGTGCZIYWJXZFXMIMGAXAYJBOXTRFJOMTAYLZJJ=
+NRPTHZHJAFUIDHCENIOEOQBHECIFSTYGOYYZ development priorities? as the best wa=
+y to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and sup=
+porting the Guardian?s independent, investigative journalism than ever befo=
+re. And unlike many news organisations, we made the choice to keep our repo=
+rting open for all, regardless of where they live or what they can afford t=
+o pay.
+
+The Guardian will UQRZTJOQZXXRANPHQHOKZCHDKXBCRMRMZGSBZRDTNASLBUWGFAIRNQBPE=
+YTPLWOHLNYEMOMUUVVWPGPXMVIQARMCRZCLJOLOASGYAHALZIXOCKKPFQXQUOFHKLQBSZKWHCCS=
+EZZAVBPEJDPZEIIGBMHPCDWXBIXPMRFRRXBSIHSMPLUSKUOGNOUYRVGRHYBFLJWZOIHFJHMCGTU=
+IFWTSXNWFARBYCMPRBEEWDYAIUFMYTRHXAPISYZMNOXPWBMMNYQFRLMPFADLDSCBGJIWIQQYXSO=
+NAXLVGFOEOANIWHUGNPNKERWNYHMCIJCYTRBCZMPFIVMNAQIRNFIRKWLAOVFCTMMNHETKBJPULO=
+EELDHWOLPTOCABOEEHESZZWBHIBAQEFTUREUODBXJEW  ?=20
+from the escalating climate catastrophe to widespread inequality to the inf=
+luence of big tech on our lives. At a time when factual information is a ne=
+cessity, we believe that each of us, around the world, deserves access to a=
+ccurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own op=
+inions. Guardian journalism is free from commercial and political bias and =
+not influenced by billionaire owners or shareholders. This means we can giv=
+e a voice to those less heard, explore where others turn away, and rigorous=
+ly challenge those in power.
+
+We hope you will consider supporting us today. We need your support CSUDMRI=
+GRSVBVCNRZQVDUHOSRAMXJVSSHQBHMQXFKOLMEGGWZRTUSYHTFBXPFUQSBHQNVZMBHAJGNXXMEN=
+ZVHSYBXGILONOPNBVJIWAVOKPTKJBUUTRBAMFDFREHXOVVYRVWDYRVPDLKKMHZMKXZYGQRTHUQR=
+QGOOWJZNBMDURKLJNLHEHCAIFEORRTTVMXEZTXBISTZ  to keep delivering quality jou=
+rnalism that?s open and independent. Every reader contribution, however big=
+ or small, is so valuable. Support The Guardian from as little as $1 ? and =
+it only takes a minute. Thank you.      =20
+
+Parsec Cloud, Inc.=20
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_31580989
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_31580989
+
+
+
+------=_Part_1_31580989--

@@ -1,0 +1,257 @@
+ARC-Seal: i=2; a=rsa-sha256; t=1798440709; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=MHsRH4IGuUxsPzmhWDyiNPK4plMmYN2I8tHT3rnXbhorAOVGSyJsIJaT4Qm6z+mK1R
+         I+AOFKDw5H82Cxen0FgVNOOFMX8/H0tu8X2YI7grw5lx8tI+s4vc4YGR8GhSCwFjdNqq
+         gQ2SBV+9Xa6nT9yh6ldiSbM7Wp9FrL2xXu29TjeA8L8R09WtzhUCr+NsP574DHjzb6RL
+         43XmRmYFVk9AT1KYGVl99O9zrPtKN7Atq6LgPKL91Qq3K8xtAeIM3hh5OVgH/6waDcFB
+         x0y7aUBLLvh6tmfzVRAds576KXLjjRn/tE5oYqreuQUai0eqAiHhPOoX9Ad4kfbjpChZ
+         LTyQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=md20ij7pGgWpHy8ra5nJCJyGSzbL8jAohRakerPUBjU=;
+        fh=OyBJhkY9A7uaa9ZVKsFcCuYG0wwm1lKEl9tvwYVDNt8=;
+        b=eFzc6F6Z0EgeLEZVUKkbtW00wiqi6TKZyWAfB/MKsD0Rv7AUWk96OEg1IjaF4k4yJh
+         RlG5StP5Qze+Osom1wjI4bLipgLgNmDK4FlKmpH5QxZ9bc8Et9I8vIrFBu6wLa1+Hp9A
+         0a/GeMfaaoOAMy4mHBuozxbYwPh0QmCMw19D4G/j3NGGodcsr5QRmqFKC3WdKm3aznlw
+         aL17S6FJcjmlrvAtbxTkssA4h2lQO8Gj3bRzxYWKoNTJg9OpxIMBRwTSK4XIxIGxF93d
+         BMRsatlutuNxVpCjlZLdvREXbuPFE3azx75yxENB+oqaTFW3suvgWLa/Na7iLR9KJESk
+         Q+rA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=redacted@ucm-ac-mz.20260707.gappssmtp.com
+ header.s=20260707 header.b=SYSrlvJU;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@ucm.ac.mz designates
+ 209[.]85[.]220[.]65 as permitted sender) smtp.mailfrom=redacted@ucm.ac.mz;
+       dara=pass header.i=redacted@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@ucm-ac-mz.20260707.gappssmtp.com
+ header.s=20260707 header.b=SYSrlvJU;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@ucm.ac.mz designates
+ 209[.]85[.]220[.]65 as permitted sender) smtp.mailfrom=redacted@ucm.ac.mz;
+       dara=pass header.i=redacted@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1798440708; cv=none;
+        d=google.com; s=arc-20260327;
+        b=mDdiyDzN/Wi0Seeawqt//RDDA0ynamlZp2wIOsdecSBgJypZ35jNBRKpHzTYQayC4d
+         fi5WJr/d61HW8hwHbXZ/b6eewNt6eEmw97TyCnPUe6ZhefuCUHSntXLiUnkEmE1f39ke
+         19m9yI4Rr9zLm1cMN/7vntkwayNXIP54t4Tp8wQCF1r+XSL3rhL3N+NiVbW/5ilZlJ+L
+         LrQlVLfBggXQ2xd2uDRSwa/nNYaJiT3561a+6HmBh41MIOMc1UKH66R+gMX8KnLuvO6P
+         OjsrtAeD/I8L6ltT5usvUSTj0mK0iK6ZboZO5Xht6AfUy2n3p01uzV2GPyN3ZBUXZwja
+         cPtg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=md20ij7pGgWpHy8ra5nJCJyGSzbL8jAohRakerPUBjU=;
+        fh=OyBJhkY9A7uaa9ZVKsFcCuYG0wwm1lKEl9tvwYVDNt8=;
+        b=BN1y2TNTZ3I121TlFg7fRMDj9gdBXIKeh1/5HUwKuEIFRDfkAs5j6KAPvVSDqdkgef
+         Quq/8ZZRqG3qDgljj1D8EjVfStgOMXFeCzwH0sHIQLXgz1sRURw412He+e0cdyANWJTS
+         b83hRz9U+EXPtIq5dlPNgHohxymjD5eMt4xuiDyAxvIaL2j2V/o/r9umeHVUwxck0oHO
+         Qed0yAK5J71gS3ZZg0CA++EFajDWogRL9nabXMG0sihYdaAQ1b6Vm4U1JuxN5uKXlgYU
+         IL0i4BQrNKdyeNICEOIxPd8bi2CbPWmKotIR573lVKAdPWLfHGvLVV/3W9Et1FWGrWM5
+         D5ag==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=ucm-ac-mz.20260707.gappssmtp.com; s=20260707; t=1798440708;
+ x=1799045508; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=md20ij7pGgWpHy8ra5nJCJyGSzbL8jAohRakerPUBjU=;
+        b=SYSrlvJUPoOEhXbCvePnnXlKCDFRP9rho+TDYGShNX59nWqftZyrhuXidW0lllN/ip
+         yGJs2dlCCzMrKCSDIbZiLO7f6pAXVQPbhj4x5/XTHN5lmpVSX+YCdWbccq3H3M6hbgID
+         9BzDPvFBBhsaQ3qz02eLJZnwdvMF1HiRrXx+yrvAkj0ylwtLZ4K+SWrPB/l9VaQgntt1
+         guFwuAQVcrLaSnFwlkG1KVo/+q6jHnDlZWojCBFHQGUk2PIi4lNSXRQdvXT1gfJ81mmn
+         Q2kc0mkMPiRoPgNpAbq6XKtX6m2zLv9yKAO9qyqhPySidLW5M/fGO+tdp2NO5+kf39A0
+         YsWw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798440708; x=1799045508;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=md20ij7pGgWpHy8ra5nJCJyGSzbL8jAohRakerPUBjU=;
+        b=G6YwRlQi7MKYOqn5yW9TFptROqzyUSqxuzDTUNuj4FugmCHywwo1u3HLHV6OVBKTgk
+         e3FSNtbWHOjp5Y/fk1vyvcYIIe2b20HC32u8Wgegev5VagPxAoxfAkHhTkDG7gx6GdPY
+         YovFUq/D6VPXcZDJM46hbPixljYW9Ko/oOUciE4VWtTDnU97uD6WTzYiJZeWZsUgdMDE
+         rPx5qTz/feEg1ffqc9dmXsosPkxL9FVotXuQOl5fdqtVV7p4cYoezOjeDb/glwQdvqoX
+         PuGZRxv8amPC6C9x2PXauHQKMZ7eRCReBcxX1qwekNFCCQD1yA5bNcvd7ZzK53Jj0zrO
+         N8zw==
+X-Gm-Message-State: AB4q+uF5WFHS0zwtiQL8hHxCe3hQHoBdufmmX10Jksqotccpl4+FJrvm
+	A8snj31cunE5RqEdWM240k9nkNE/T8McELZ8cLT/6aqOxJDRnqYAe+U74hTWq6uEHe/XGRSAFWu
+	+7CqMdk3bjiNsCxvIcgFrDtUCy7PDTVbYCrKfqWhr7Rs0kkGHMzxLAOc=
+X-Gm-Gg: AZFdTZdfFGLkO6DkFda4oaUKBvqP6P/ZPq2FgLfaTCQnxCshI+npKsbDBuHDD9bRMsq
+	0ReXLu4m4fKwhSnoVDUgozsvgM/bCiRuRDeY6Ab+BA0X6aRCdF5G/f20aeIf1keswudQnl04x3v
+	At4EVpqqeL3CxW1UmotieJ87WGQJuDq1p7XI2MD+pgy52Bsk2tt68pWCALnCxmuT2ndTDGoVihy
+	oLSgWwoWgcwKxAjynazPMmj7RlV9uuI6h9vVLVe7za/Jj85wNeupvFeqA5oJvtI8+3daIAqt0cf
+	WG5LlmW5PmHS+Gcgp9cU6SuI92PkPmcpEzCaofSD0+zNEySxI5WJ1XzDf4dYHTssn9iYYUeJx59
+	onxVNLNUWz1DllfzQs+FqCCs0FaG6qraSCbb8k6CpHDdywT7IqwWid6YcN5w3SXrZDfrD7mEpWM
+	mzExp6ciYBWy2UP5bRfU9SNaAMfZqbWqV5
+MIME-Version: 1.0
+Sender: =?utf-8?b?4pmhQWR1bHQgRGF0aW5n4pmhIDxyZWRhY3RlZEB1Y20uYWMubXo+?=
+From: =?utf-8?b?4pmhQWR1bHQgRGF0aW5n4pmhIDxyZWRhY3RlZEB1Y20uYWMubXo+?=
+Date: Mon, 28 Dec 2026 01:51:47 -0500
+X-Google-Sender-Auth: KTPpbOb-Ju2tsNzlVqhYL-luiEA
+X-Gm-Features: Aa3M54rhvS9wyCcDwZLXyttmhQV0JKYQ8vJazqUPiUouGLerv8knW7KiaiXnU60
+Message-ID: <redacted@mail.gmail.com>
+Subject: =?utf-8?b?4pmhQ3JhaWdzbGlzdCBGb3IgU2V44pmh?=
+To: redacted@gmail.com
+Content-Type: multipart/alternative; boundary="000000000000931d510663ac1b23"
+
+--000000000000931d510663ac1b23
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+ A Christmas Invitation - CheekyNLocal
+
+*Hi redactedredactedredacted,*
+
+It=E2=80=99s not public. This is a private platform created for discreet, a=
+dult
+meetups. This Christmas, I'd love to invite you to FlirtyNLocal
+<hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi> =E2=
+=80=94 a private
+space to explore interesting profiles, enjoy genuine conversations, and
+discover meaningful connections.
+
+Some moments make the holiday season extra special. For me, it was during
+this time that I had my very first intimate experience. And here's
+something special =E2=80=94 your first experience on FlirtyNLocal is comple=
+tely *FREE!
+<hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi>*
+
+No pressure, no expectations. Just a little holiday curiosity and a chance
+to see who catches your interest.
+Give Yourself the Gift of New Connections GET YOUR FREE MEMBERSHIP HERE
+<hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi>
+
+   - Live conversations
+   <hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi> =
+and
+   private one-on-one chats
+   - Interesting profiles
+   <hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi> =
+and photo
+   galleries
+   - Shared interests
+   <hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi> =
+and new
+   connections
+   - A welcoming space
+   <hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi> =
+to meet
+   new people
+
+Your Christmas invitation is waiting! Take a moment to explore and see what
+wonderful connections this season might bring.
+ENTER MY PRIVATE ROOM
+<hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3DPapi>
+
+Wishing you a warm, joyful Christmas filled with lovely surprises.
+Sometimes, one simple hello can make the season truly special.
+
+*=E2=9C=93 Confirm your email now =E2=80=94 it only takes 20 seconds to com=
+plete your
+registration!*
+Wishing You a Wonderful Christmas! =E2=9D=A4=EF=B8=8F
+
+--000000000000931d510663ac1b23
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+
+<html lang=3D"en">
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+<title>A Christmas Invitation - CheekyNLocal</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Arial,Helvetica,sans-serif; background:#eef1ed; color:#3=
+33; padding:20px 10px; line-height:1.7; }
+.container { max-width:600px; margin:auto; background:#ffffff; border-radiu=
+s:12px; overflow:hidden; box-shadow:0 4px 18px rgba(0,0,0,0.10); }
+.header { background:linear-gradient(135deg,#145c38,#237b4b); color:#ffffff=
+; text-align:center; padding:32px 20px; }
+.header h1 { font-size:27px; margin-bottom:8px; }
+.header p { font-size:14px; color:#f2e9ce; }
+.content { padding:28px 24px; }
+p { font-size:15px; margin-bottom:18px; }
+a { color:#167344; font-weight:bold; text-decoration:none; }
+.section-title { color:#17633e; font-size:21px; margin:25px 0 15px; text-al=
+ign:center; }
+.button { display:block; width:100%; max-width:390px; margin:22px auto; pad=
+ding:15px 18px; background:linear-gradient(135deg,#16834b,#075c35); color:#=
+ffffff !important; text-align:center; font-size:15px; font-weight:bold; bor=
+der-radius:7px; letter-spacing:0.3px; box-shadow:0 4px 10px rgba(7,92,53,0.=
+22); }
+.button:hover { background:linear-gradient(135deg,#075c35,#034526); }
+.features { padding-left:20px; margin:15px 0 20px; }
+.features li { font-size:14px; margin-bottom:12px; }
+.free-note { background:#f2f8f3; border-left:4px solid #237b4b; padding:15p=
+x; margin:20px 0; border-radius:5px; }
+.free-note p { margin:0; }
+.footer { background:#f5f5f0; padding:22px 20px; text-align:center; color:#=
+666; font-size:13px; }
+@media(max-width:480px) { body { padding:10px 7px; } .content { padding:22p=
+x 17px; } .header h1 { font-size:23px; } .section-title { font-size:19px; }=
+ .button { font-size:14px; padding:14px 10px; } }
+</style>
+</head>
+<body>
+<div class=3D"container">
+<div class=3D"content">
+<p><strong>Hi redactedredactedredacted,</strong></p>
+<p>It=E2=80=99s not public. This is a private platform created for discreet=
+, adult meetups. This Christmas, I&#39;d love to invite you to <a href=3D"h=
+xxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&amp;sub_id1=3DPap=
+i" target=3D"_blank" rel=3D"noopener noreferrer">FlirtyNLocal</a> =E2=80=94=
+ a private space to explore interesting profiles, enjoy genuine conversatio=
+ns, and discover meaningful connections.</p>
+<div class=3D"free-note">
+<p>Some moments make the holiday season extra special. For me, it was durin=
+g this time that I had my very first intimate experience. And here&#39;s so=
+mething special =E2=80=94 your first experience on FlirtyNLocal is complete=
+ly <strong><a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=
+=3D76&amp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferrer" sty=
+le=3D"color:inherit;text-decoration:underline">FREE!</a></strong></p>
+</div>
+<p>No pressure, no expectations. Just a little holiday curiosity and a chan=
+ce to see who catches your interest.</p>
+<h2 class=3D"section-title">Give Yourself the Gift of New Connections</h2>
+<a class=3D"button" href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49=
+&amp;a=3D76&amp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferre=
+r">GET YOUR FREE MEMBERSHIP HERE</a>
+<ul class=3D"features">
+<li><a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&a=
+mp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferrer">Live conve=
+rsations</a> and private one-on-one chats</li>
+<li><a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&a=
+mp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferrer">Interestin=
+g profiles</a> and photo galleries</li>
+<li><a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&a=
+mp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferrer">Shared int=
+erests</a> and new connections</li>
+<li><a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&a=
+mp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferrer">A welcomin=
+g space</a> to meet new people</li>
+</ul>
+<p>Your Christmas invitation is waiting! Take a moment to explore and see w=
+hat wonderful connections this season might bring.</p>
+<a class=3D"button" href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49=
+&amp;a=3D76&amp;sub_id1=3DPapi" target=3D"_blank" rel=3D"noopener noreferre=
+r">ENTER MY PRIVATE ROOM</a>
+<p>Wishing you a warm, joyful Christmas filled with lovely surprises. Somet=
+imes, one simple hello can make the season truly special.</p>
+<p><strong>=E2=9C=93 Confirm your email now =E2=80=94 it only takes 20 seco=
+nds to complete your registration!</strong></p>
+</div>
+<div class=3D"footer">
+Wishing You a Wonderful Christmas! =E2=9D=A4=EF=B8=8F
+</div>
+</div>
+</body>
+</html>
+
+--000000000000931d510663ac1b23--

@@ -1,0 +1,241 @@
+ARC-Seal: i=2; a=rsa-sha256; t=1798669613; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=UCDpdqTSmyOcatMuM/mBq9bNlB2MR3PG0KwSQTqSWcj9FaAoIxj9SQU05Y0UOshAlR
+         ucdbD7Of7FtyxxrNp99dTXDPdC1DPw8lc1dSSyNvkIwS3uRhm3psoHdABEsUftfbIw5g
+         2NQsm+h9l4bVjhLUdSAv+xWcERx6UHThdSf5bM8mPSX7qjO+NFs6hf/LD2kyPIWTRp8r
+         D9q7Kr0mfhsgw+Rh9qT50pZDHlgIe46IcCHihLWzqE48Mlutfmr4BvhGYjo0ce1WOjzr
+         B4lbtPl99Eved7iSvDeqcPhrES7cPF+GCv6JPXjnsrgc+VJ0zT6fitLbiGN7bU3IEVxP
+         mSzA==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=npYpGD8DX9VhcD+AXb0Ivo944VLpWpeZVhf7Yq119sw=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=PuLgZlAhwZGKV6E8kOiqJ0Eb+Dh+r+ipLLxkN6X11Hz7pnZj7a6vNmGO+0FkZ8jm/x
+         F64xBw3qnais3+ZpMM7k3buaTJlh+8hsMEEpujL9/ckG1ILfpfkBSbTArdPLMjHqmLs1
+         2DljunSc7g7gNKa38aS9Lb5YcnI1RL/vH4prY/qT4SJ7Cbqg+slSyaG8OcCXfRkBGxHm
+         HYraNAykPDXoyk8OB0JIn27+0hDpMVT6vu2GsZ0nyRu5JZipySNRk6nA6ujaCkcmRPaH
+         a/B/FS/6Gi0CRzaPs5Zv5HirScG6xYPqG/CzIDseBPqlZImh2IKtgPYCa7jomutHbBkg
+         lKGg==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=redacted@moe-dl.edu.my header.s=google
+ header.b=asqZfEcZ;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@moe-dl.edu.my designates
+ 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@moe-dl.edu.my;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE)
+ header.from=moe-dl.edu.my;
+       dara=pass header.i=redacted@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@moe-dl.edu.my header.s=google
+ header.b=asqZfEcZ;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@moe-dl.edu.my designates
+ 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@moe-dl.edu.my;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE)
+ header.from=moe-dl.edu.my;
+       dara=pass header.i=redacted@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1798669613; cv=none;
+        d=google.com; s=arc-20260327;
+        b=FvFBIcfMW1zWs/DQ52b0d+axIia8s71kWS1E+8t3EKdNAsFzDWrjZvCCOLa84vY9wz
+         nSw9nz5BLu8maMBJ0gnD4jYQnCPtv9PRJNnC9gkAI99AkhK+7XMvOJllFq0xY6RPOTfI
+         sb6ym9f7B1xKEMm1UUITRceB6gHb7jj1mAFPlXpquGv18yHkBRPFjkDTLu5RQEXz5HAz
+         +V69uDmxzgD0mLREEVD+7NCHTlB09NImDPmz43UUVwP5HN8DNhPfAdUOwFe5Y5fSuL6b
+         8LPdHUVzOIOK8BCl0LfK3j7+fYtNtmgacwUCJbq8BBFBX1INKpIdtlpz6Qi/LXMVR42r
+         GDPw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=npYpGD8DX9VhcD+AXb0Ivo944VLpWpeZVhf7Yq119sw=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=chRrzrg95+eimFz0WTHlMZ3RQ8DIbLbuI4tfno/pCfema6eLO63DlU0xDHbC8JuVF2
+         suTGPAdGlPzMDRu3oGvVbUDHTgE+T0VjNSHwfFCVSSnPmpV3R/5OCmHzMthikwd2sH1j
+         hTZbhjUQA4dmzUGOqFI5SuYNdmigsgEJ4QZv7v8aA/3RTopp5WWmf0nXMaBbEHAhvad+
+         twFP++FJNBtrnxqc9OXV7hLOltcM9G838Sehxenaflorim530GuIKutN9FsOIPOqwc0t
+         8BLg4joZudhoTuslDwJ8DKkH56kohXYMkHuByL7TBI9nRsXfjSl8iijsvls45NHpvgCP
+         28uQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=moe-dl.edu.my; s=google; t=1798669613; x=1799274413;
+ dara=google.com;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=npYpGD8DX9VhcD+AXb0Ivo944VLpWpeZVhf7Yq119sw=;
+        b=asqZfEcZCmaHT9xlmJhC8GXEgK8zl3lHMkNvCTwNk6m2H9uARE7VkrWmH2cOW3LJAe
+         cTx8CLqwM4ucZHSn3VSIExxBhGbrLNboJrX7YeqrH2k2V/XZAp6ilx7f1tMFmio2q8na
+         o5GJd3jhtEpRzYhGPcC4spoiTxA22/Wcfb5lA=
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798669613; x=1799274413;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=npYpGD8DX9VhcD+AXb0Ivo944VLpWpeZVhf7Yq119sw=;
+        b=Mm3sEA2mrFbFa9hKZOT0/1gIp81CwzXEgXCfvVb6C6834kp24vq+UbeZHrg2BuWE4L
+         Xh53l8tyKaHBRprO1XOtVBEaA6jMC0C8AYf4f8ngh9V5jBgfuUEbdOEsJsjBQYNTU3O5
+         4DmsAtDy2BM+yH6cEInDE9LwYu6SqbehnJroKiKMF3V65Ph7nrPlF62SAUuClzw6sLbh
+         Gq2ou5V5PGqmNl6K7V4j11AGKa0RJdtTIAh0vJQZ80xFZh86TQMjn8yHDq7Lnp5SGIdx
+         651eCZX/gI3KK32X1htHWlMQyn74Fsz+DcyVs1Mqo2oNFubpZ2MSyIR/nZY8v7W+QGOS
+         jFTA==
+X-Gm-Message-State: AB4q+uFeFewsyCyn7ZweIpKilIbpKPDrTSkcQGHqKZ7VxpawkmTeUpQT
+	t8ZPIVBfPa7v2+Itgk66BbFk9hzqHydlz9NEpKQIBeSM+zTxz66iFoBIeVf4NGiqbP3mTL2dTJW
+	8qRzfZmWCs4ANNz0UIKrZMxNlNy6WQ7QH0sbFpv7+iHnLcWveI0edQH2AQg==
+X-Gm-Gg: AZFdTZeRHh4YJuCiKpDGqPK2JPxIKhtmRODByqC8CqBAaPXjlgFDL5ycLqnrfbnjpYB
+	nyZ0WsZgEM2qVh/X8w0BH605hJAU9ypCL4JnUeX0+P/aYka8qH5Ye8kItQ6CeaNjrPgrCCunaVa
+	BUpwDuTSKE1x8TaE03xPyPfL9NjjG0pc6P4n4RG7Co/F0B024SBrnkSRlw1Wsd45rKgMGkWIQkB
+	W944+PkR3bXlPXwbrLxFaNl1ASvvWsK61bnBYc4pdqNC/YQjd6nSU1JIQbybAl3+rk4yZguuguh
+	H1ox9lbWcaPbkGOBXlfsnNFKjyrW6OtIuRtLUI2lNlWHTY6BxtD5TuZJOmyNH0MvoXJ0QXDp4Qz
+	jC6UA7L4qAsXsN2m9kFSLzOUQQA7sT5ZPtw2Z1w1qe5sOnazuOncHrm1vWwxEpor7dH/Ua9cx6M
+	3xCWRT5QQhBvV4s8xZSlXsoW2GgXRd7gg=
+MIME-Version: 1.0
+Sender: "Happy Newyear!" <redacted@moe-dl.edu.my>
+From: "Happy Newyear!" <redacted@moe-dl.edu.my>
+Date: Wed, 30 Dec 2026 17:26:51 -0500
+X-Google-Sender-Auth: bZ0U5LMjlO9MNJTTJPHq7tlGzIs
+X-Gm-Features: Aa3M54p_sxPEwwwA4lJJl7J4cs6LtkSHO7A9RoYM_TicX4CLkO8TdkS9tAHBLLs
+Message-ID: <redacted@mail.gmail.com>
+Subject: Fun For Night
+To: redacted@redacted.com
+Content-Type: multipart/alternative; boundary="000000000000551cb60663e16707"
+
+--000000000000551cb60663e16707
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+ FlirtyNLocal <hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_i=
+d1=3D2k27>
+
+Hi redacted,
+
+Advance Happy New Year, Sexy boy! I have a special surprise waiting for
+you. Come closer, explore my private world, and let's make 2027
+unforgettable
+Get your FREE membership here!
+<hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3D2k27>
+
+Create your profile, discover new connections, and meet people with shared
+interests.
+Community Guidelines
+
+*1. Respect Everyone=E2=80=99s Privacy*
+Protect the privacy and personal information of all community members.
+Never share someone=E2=80=99s private information without their consent.
+
+*2. Keep Your Profile Authentic*
+Make sure your profile information is accurate, honest, and up to date.
+
+*3. Be Kind and Respectful*
+Treat everyone with kindness, respect, and understanding. Harassment,
+bullying, hate speech, and abusive behavior are not allowed.
+
+*4. 18+ Only*
+You must be at least 18 years old to create an account or join this
+community.
+
+By continuing, you confirm that you are at least 18 years old and agree to
+the community rules.
+I AGREE <hxxps://flow[.]shieldedroute[.]com/click?o=3D49&a=3D76&sub_id1=3D2=
+k27>
+
+Recommender
+
+Amanda D. Westmoreland
+
+United States of America
+=C2=A9 2026 | All rights reserved | FlirtyNLocal
+
+--000000000000551cb60663e16707
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+
+<html lang=3D"en">
+<head>
+<meta charset=3D"UTF-8">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+</head>
+<body style=3D"margin:0;padding:20px 10px;background:#f4f4f4;font-family:Ar=
+ial,Helvetica,sans-serif">
+<div style=3D"max-width:420px;margin:0 auto;background:#ffffff;border-radiu=
+s:8px;overflow:hidden;text-align:center">
+<div style=3D"background:#fceef4;padding:25px 18px;color:#000000">
+<h2 style=3D"font-size:22px;margin:0 0 18px">
+<a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&amp;s=
+ub_id1=3D2k27" target=3D"_blank" style=3D"color:#00cc22;text-decoration:non=
+e">
+FlirtyNLocal
+</a>
+</h2>
+<p style=3D"font-size:15px;line-height:1.5">
+Hi redacted,
+</p>
+<p style=3D"font-size:14px;line-height:1.6">
+Advance Happy New Year, Sexy boy! I have a special surprise waiting for you=
+. Come closer, explore my private world, and let&#39;s make 2027 unforgetta=
+ble
+</p>
+<h3 style=3D"margin:18px 0">
+<a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&amp;s=
+ub_id1=3D2k27" target=3D"_blank" style=3D"color:#00cc22;text-decoration:non=
+e">
+Get your FREE membership here!
+</a>
+</h3>
+<p style=3D"font-size:14px;line-height:1.6">
+Create your profile, discover new connections, and meet people with shared =
+interests.
+</p>
+<h4 style=3D"margin:20px 0 10px">
+Community Guidelines
+</h4>
+<div style=3D"font-size:12px;line-height:1.7;text-align:left">
+<p><strong>1. Respect Everyone=E2=80=99s Privacy</strong><br>
+Protect the privacy and personal information of all community members. Neve=
+r share someone=E2=80=99s private information without their consent.
+</p>
+<p><strong>2. Keep Your Profile Authentic</strong><br>
+Make sure your profile information is accurate, honest, and up to date.
+</p>
+<p><strong>3. Be Kind and Respectful</strong><br>
+Treat everyone with kindness, respect, and understanding. Harassment, bully=
+ing, hate speech, and abusive behavior are not allowed.
+</p>
+<p><strong>4. 18+ Only</strong><br>
+You must be at least 18 years old to create an account or join this communi=
+ty.
+</p>
+</div>
+<p style=3D"font-size:12px;margin-top:18px;line-height:1.5">
+By continuing, you confirm that you are at least 18 years old and agree to =
+the community rules.
+</p>
+<a href=3D"hxxps://flow[.]shieldedroute[.]com/click?o=3D49&amp;a=3D76&amp;s=
+ub_id1=3D2k27" target=3D"_blank" rel=3D"noopener noreferrer" style=3D"displ=
+ay:block;background:#008000;color:#ffffff;text-decoration:none;font-weight:=
+bold;padding:15px;margin:20px auto;max-width:250px;border-radius:3px">
+I AGREE
+</a>
+<div style=3D"background:#ffffff;border:1px solid #eeeeee;border-radius:6px=
+;padding:14px;margin:0 auto 10px;max-width:280px;text-align:center">
+<p style=3D"font-size:12px;color:#888888;margin:0 0 6px">
+Recommender
+</p>
+<p style=3D"font-size:14px;color:#333333;font-weight:bold;margin:0 0 5px">
+Amanda D. Westmoreland
+</p>
+<p style=3D"font-size:12px;color:#777777;margin:0">
+United States of America
+</p>
+</div>
+<div style=3D"padding:15px;font-size:11px;color:#777777;line-height:1.6">
+=C2=A9 2026 | All rights reserved | FlirtyNLocal
+</div>
+</div>
+</div></body>
+</html>
+
+--000000000000551cb60663e16707--

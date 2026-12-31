@@ -1,0 +1,151 @@
+X-Forwarded-Encrypted: i=3; redacted@gmail.com
+ARC-Seal: i=2; a=rsa-sha256; t=1798239447; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=oZXoKxNP5iYAFaQZf7dOJQhWGRA1zQVbXbV/g2PEVtuA15akgF+csWYL6UwKCodsD3
+         L1W4eOsUc1CG2DuRaTMi4i5RIqRoUtLUBarsy9+JcJjlTTMib0DPQ3nlSFmMXKK8RE9C
+         Bk2IU1nplXwc3EIrn4GL65BH1QUmItV1eVce8sqHOLVT6ehKBzIjUxjDhGs9B+C1kMto
+         lSQmon4BsY39OxyykLmC7wqIqpbzQGlnzrZUZMnwGWOuUCCPPNs/RJM8vCFoCvV4rkDB
+         0v1WWsG7IfuS9rMdGQRBC++M3fgoY3FB42CDBmj5HOcCo2+xyNvB6ZxeSDjZc1fqCbYj
+         zJ2g==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=eGUpYVOE0AlCQvo5Z+TgFT/uJ8o+TtPKyLXdP6dc2+E=;
+        fh=eWANlDocGrdH4hDYNlHdFoaOnyETwpikV8bAbodKLXA=;
+        b=fJDd0/sZlQ/cBp2YkJX/iiHEo7yfSCegAeriT10StedtRROPTbNH/gtGU9Dh/ol9EF
+         1vCYBOfkr/98/OKobrjx9Nuu2LqMNgIm9U/JWitP3pqEVd5MMXWt+xw9eoidHKkU4Oib
+         b5Yhg16G3h8YVY4fqTuB0iFCdFtwPLGOTxcTcxAqYs4Ri8Shv4z5kOMQw/Q2joAE8o2H
+         iSX2bOLtiN2Kz4HmUD8Kc1PJZzq+NyZMaebtCiyGIK3HGKH2IkYOovhPlc/6gVdrnVAF
+         FhOSBpyIwWBMxm+GexfNAQ7btg9bk12Qqh6cNKykc19lK9evASrVVsTFP7syOOQaggrs
+         28gA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass
+ header.i=redacted@professor-educacao-pe-gov-br.20260707.gappssmtp.com
+ header.s=20260707 header.b=qGLqedBk;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@professor.educacao.pe.gov.br
+ designates 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@professor.educacao.pe.gov.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=educacao.pe.gov.br;
+       dara=pass header.i=redacted@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass
+ header.i=redacted@professor-educacao-pe-gov-br.20260707.gappssmtp.com
+ header.s=20260707 header.b=qGLqedBk;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of redacted@professor.educacao.pe.gov.br
+ designates 209[.]85[.]220[.]65 as permitted sender)
+ smtp.mailfrom=redacted@professor.educacao.pe.gov.br;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE)
+ header.from=educacao.pe.gov.br;
+       dara=pass header.i=redacted@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1798239447; cv=none;
+        d=google.com; s=arc-20260327;
+        b=StI+JzXaVKy/zZ6qRL6mo0OvtPq5Ya72tiSlKD0gpF3tB6iuUdBe3q6Ysg6Hae1xW7
+         53u96BJIDntWqJGjXsboTDjsu8TsDPsKVRod60Tz5qKuoSg/5pWWAXL4weiCl7QTFxUS
+         mEAPl5QKzus1Vk8yj98slb/Hc4gob8smD6w4XopzYpxHO/mQEXPdDUrga5pktth365S3
+         PkGkTa68ZiaIMNpLzY+QHGvaRGLQbUJTQFbg9MPtXibyXeelVeQXn8HJBpDqmEkjaKzZ
+         a8bKtPMredactedHeWU5EqHnpgmFUHsZsetLnPvfkusF0CP2I4kMKn2h6ElfmlKZ+mIKuK5Ce
+         idvQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=eGUpYVOE0AlCQvo5Z+TgFT/uJ8o+TtPKyLXdP6dc2+E=;
+        fh=eWANlDocGrdH4hDYNlHdFoaOnyETwpikV8bAbodKLXA=;
+        b=nr0ODRpo2WuF8BTG6Zm0tTdtUtg+lJ/2yl2wjxUajarTtk3NtFKRM45NrnqCfTtfyD
+         ecVD8Spnzkmc9a7s7AsWzHunJ2DEM9IfzGb36AquSrxuAwdMCxkZTXcn7PpRQ/Mjd2PM
+         CjCVsPBl0ktX9q0xPAhUmS7GX8hRmQxzSazGcwFO7wJXCg2ebRnmpvrNc6NjWMW8Q3tQ
+         ClqNMf1VIEovIOC+vIVmahC6qzNSJF67Jmf0dnevUym5leVRZ2vaFMJ7RSgslRD8r/SZ
+         +imua8dIz4lPWf4TG23Ukg9guNvbow2KycSjXoktli3rFgb8Tmy2vTh4fIIIarFnEdpq
+         LWLA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=professor-educacao-pe-gov-br.20260707.gappssmtp.com; s=20260707;
+ t=1798239447; x=1798844247; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:mime-version:from:to
+         :cc:subject:date:message-id:reply-to:content-type;
+        bh=eGUpYVOE0AlCQvo5Z+TgFT/uJ8o+TtPKyLXdP6dc2+E=;
+        b=qGLqedBkKEa/fxjwijl1ftG4YqEdi/8uHgCUsqF1Pt4F+QNYRVD8v39F92XcOni+Ic
+         cW+u8s5gm5q9nI+XE16MqBJeFqPO76dJPvVBSrsYykYnjrZ6vWKDxNQHXnJoIV0ekR09
+         3VgIS3t/uPFneTQXxMID5JAcGRoBFwUA24ydZ2bOD28CNZKIVQfi3dIgZ5UWa+m72Xuz
+         WTH3Sl/bTKKkc2IZAk+jeUROLIv15g2ROkKUOVFJhjX+EoligLE31GadXdSrqoCHpo2p
+         rnjkOU2CmrBzuM7sm22gVPwHl7KMKBn//ZeWbLz6o2EC6nsW1RThfLIg5iuAq/V2dsuP
+         DBVw==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1798239447; x=1798844247;
+        h=content-type:to:subject:message-id:date:from:mime-version:x-gm-gg
+         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
+         :content-type;
+        bh=eGUpYVOE0AlCQvo5Z+TgFT/uJ8o+TtPKyLXdP6dc2+E=;
+        b=Sy11/hbSpqarP0s4HNTZ1y+fAY/e3WC7m8LePHF0r/7AP2IrPRihU842v1SA1vvIse
+         kxEaWdUoXo9Z6Ql/ojxWRYNyfM4nssfYtZCazq++7IgbcWTAPmvXCTS0fFmjth6iS7p2
+         BvhONM5/lHbBjWeamtAzlsFGUKWitAoLQgR9Hy0hlLKJHlfkSBDa5fAo1XmKzkiiQdLD
+         OW17JMFaJrgPHu+cwDoTQ99I69nBL7JTccxvcrMi+lip5i+TipU52B3fRv9qWHYdw1Xs
+         6//9rDvcI+pvMAYVXFRR7ofJ7vKDOk7okCX++n5Wji2gRsBrP2OYY8MbswMBDSHguVsk
+         LIGg==
+X-Forwarded-Encrypted: i=1;
+ AL+hErErVbtmfSOQ97LwdLsOtcR7eVEQHd9pBBtHQnkHvGZIE+M+6eHdTqbFI9ENLqgUEB/iEzIrz+niFyyz/redacted@gmail.com
+X-Gm-Message-State: AB4q+uEChVcUEZSwrxop2uH+wXm9sEyC87w/Ot9NktiPS31GfXBG7FJ/
+	ozMxiE3HrJeBfuid/glGxDFhtUkoir8OAI6IrSf4Wb3DanKG8d2u9aB7jtjA5ttVMtG7k76AYR6
+	oJhnlcv0giVZRXx0LSL/oDgVGHXMF825K76k99rTGHZjKeUCoWySkVHfMHJtG
+X-Gm-Gg: AZFdTZcyoaxwGLkXHiwV+v8oNm5Myv1O5g8V+tOYG6mOjvvgqRGN915FbjbUi7QEPOx
+	NX7c1gyrg6GPolegyP+L+IIK1fPlXjUA80JfdwXRq6tO7jnft0fiyW380yqg1rWyyX+ArDyhxND
+	DawIQupvvLbgbXy1YMfF4Gkrq0xBZWe9on09B1Yjm9mRxQneIN/7e4zp77JVa0q39VJIrsmRNwI
+	KacR3OrPrPefr7FWFLjA+nOLxBWzWHoS6ndCurY7mDj0VciU5KlyCOEpUkN4diDafztomiKUBWX
+	t8mIbcvcexRSj1c3QnHarTgTiGQCKbrt8eo7hI9XJRoJAU5Im4UY5cY4rbU+TKTRAJ27hdnykrD
+	ws2Wi0d/gpJ/fcKuWN+adDpLUHAqDIJKmLeu2BIOg01J+L1PUNsW9jTkJSfhIbslPbHlRpIvzVV
+	j0bOHLgYzwqw8qGT0vhRI4IW1IfqjQhEfGkSydareSMzB2zg==
+MIME-Version: 1.0
+From: craigslist--for-sex--open-baby <redacted@professor.educacao.pe.gov.br>
+Date: Fri, 25 Dec 2026 14:49:06 -0800
+X-Gm-Features: Aa3M54qmZPX5DS_MLAJdgAviUrtnPH1XpXO745bpc_MINwNF-KcL0KBuF03qrkc
+Message-ID: <redacted@mail.gmail.com>
+Subject: 
+To: redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com, redacted@gmail.com, redacted@gmail.com,
+ redacted@gmail.com
+Content-Type: multipart/alternative; boundary="0000000000005008ca06637d223e"
+
+--0000000000005008ca06637d223e
+Content-Type: text/plain; charset="UTF-8"
+
+-- 
+
+hxxps://sites[.]google[.]com/view/secretflirtonline-responsive/home
+
+--0000000000005008ca06637d223e
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div><br clear=3D"all"></div><div><br></div><span class=3D=
+"gmail_signature_prefix">-- </span><br><div dir=3D"ltr" class=3D"gmail_sign=
+ature" data-smartmail=3D"gmail_signature"><div dir=3D"ltr"><p><a href=3D"hx=
+xps://sites[.]google[.]com/view/secretflirtonline-responsive/home" target=
+=3D"_blank">hxxps://sites[.]google[.]com/view/secretflirtonline-responsive/=
+home</a></p><br></div></div></div>
+
+--0000000000005008ca06637d223e--

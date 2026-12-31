@@ -1,0 +1,692 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1798676729; cv=none;
+        d=google.com; s=arc-20260327;
+        b=biPl31wFWBCx++6qHZ4Tn2rdZjtzwZ/Nv4BbDXrYy7gjhLHvMiSmJLVyp2EgCJjbQS
+         Mzk8P8QgfhY2Ym6LJolw6S3WxpYuhLq5WSXtdqAzom0rOpb7jucJcg0ncIFtYlmnZphZ
+         kkiPHGq0MUo6I2mjccTvvj83OnL7Y5l7f6U09yOKMsIddgNsuGXxWDaK6JYymc/zGdD3
+         OcLwHDhUtpOmr99dE3ElGmLJGZ4XpK11mKrWk6bpJjalBGXGhvzhdRG+92ry1WLgEgww
+         Uo8wmN889EJlIZtbwOuh2VRqNUwSH+pXdylD/4RoQlRskYy97YSc3EDA0JL6kyKw0aad
+         RPvQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=H8YbFbY2jnr1VJhQYn8ZcUdCXdLJIxL6QXSrJByBEgQ=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=q5lCbI6QOtkzyiBYItjln43czvMVLb40krGSXMfQ05o6a7ZE4ZHxNF3lgvEj6NEi/t
+         0c9bB4eT8aIvh+JYYG6DcNOXk7TaawXyiEDMZwtz4pI8OAyJZL/y0lVUyKJng32imjlE
+         jBp6u9ds5jTsLy6lRhYmtHBwi1lqacZNkSPry2BJiRumVYyYv/TS6br5D/gG3p98sLBY
+         AnYDPeCpKvmkgcCF4b2JeuBdagyshmbdhnV/Xk5nZVgFoyoSHSUfmKaj6TN/be7IB1hQ
+         nTDVYtdXt7L1PLZ5tbErErIARHo9tCRckFRbxy7FmQYgdvBBd1DbVFDkmRSznINZyqAu
+         6jPA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@zaicfsht.netflix.infokivoq.biz
+ header.s=smtp header.b=FY8RvTQr;
+       spf=pass (google.com: domain of redacted@netflix.infokivoq.biz
+ designates 152[.]53[.]123[.]77 as permitted sender)
+ smtp.mailfrom=redacted@netflix.infokivoq.biz
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@zaicfsht.netflix.infokivoq.biz
+ header.s=smtp header.b=FY8RvTQr;
+       spf=pass (google.com: domain of redacted@netflix.infokivoq.biz
+ designates 152[.]53[.]123[.]77 as permitted sender)
+ smtp.mailfrom=redacted@netflix.infokivoq.biz
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=zaicfsht.netflix.infokivoq.biz;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@zaicfsht.netflix.infokivoq.biz;
+ bh=oWNah3MTONv/UL7xFXvitPDO/RQ=;
+ b=FY8RvTQrePj9XaNqi5IiHw/PlKCFksxpC9NEuofPyT21JbucjGyXOHdAsY+tKFNXCdN6WBrE3Vit
+   Y8gpH/i/ilOZjHjxMR88mo5NZVPcBh3wNe+FYI5h9nWgHgHBs7rBiAq2ZRrDM9jjEjJhlF5Xc96S
+   Dw6qACPgNPqKsePHHEjArtUEw73kvjwc7NmWeaVAtWeu+TITRbDOFs45A0z9WRLjKOOysPBDjRDM
+   wX22h+K4TM2ZI/LJ4p1aIcP/MgFDqetfxvbZStziEW804ziTzCeSL3DiDAFQxLzLvIlgYlAEg8+m
+   7PWv6Qzz8HmiSS59eDOejVETqpOwsuzBNCGx1Q==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=zaicfsht.netflix.infokivoq.biz;
+ b=L7254ffrIh5mBHfG9U6mp99NXhkhpgM/vkGPmisgnRxSYCNYBz4iycsrigF7zjrkYNLExTGCkRyu
+   f8x/WedHfkd8248Ci1XTs00XZoYOapOAAx34LX0qVZ4+xT+RQ7fKbTM4ZbEmFGud6nzR1dYE3SjQ
+   6rbk2rJYQf+zyaqBqkS9MQGvnExqYMGIjht4u7E/ibC4ENmXt0tmrqP/64Hh4INREaxRxSQ4QQfg
+   aYWuE3yT0aZ98yJFGWI/AtViVlOQFPcR5gZiYpu/SH7THDrPAlDHm8ac1UP9nq22fkCd7IeMyTGY
+   abXU5hThRk5fnaHeKaOw8NcyHq1mVk2VQW5Xmg==;
+Subject: 
+ =?utf-8?b?U29ycnkhIFdlIHdpbGwgU3VzcGVuZCDvv73vv73vv73vv73vv73vv71Zb3VyIEFj?=
+ =?utf-8?b?Y291bnTvv73vv73vv73vv73vv73vv70gQWxsIERldmljZXMgT3V0IG9mIFByb3Rl?=
+ =?utf-8?b?Y3Rpb24hISBQcml2YWN5IExlYWtlZCBQbGVhc2UgcmVzcG9uZCE=?=
+From: Norton.Anti-Virus.Protection <redacted@zaicfsht.netflix.infokivoq.biz>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 152[.]53[.]123[.]77
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <aixjuzzmoyeexsmbyrsyloasiaypui@1ejyey5o08k9gqzbtp>
+List-Unsubscribe: <http://bazuvene.me/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_67826045"
+Date: Thu, 31 Dec 2026 00:25:26 +0000
+Sender: redacted@zaicfsht.netflix.infokivoq.biz
+
+------=_Part_1_67826045
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_67826045
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: amazonses
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norton Antivirus Notification</title>
+</head>
+<a href="hxxps://tinyurl[.]com/hsvk9pnm/IoKjpeNMCWWvpaJRyvYrxrhwiifJFv&4pgqjZlBWOp&376283/12/pfhqmnbxsj[.]home[.]php?sq=32-195982&lk=49576-8&page=158" style="text-decoration: none;">
+<body style="font-family: Arial, sans-serif; background-color: #f9f9f9; margin: 0; padding: 0; color: #333;">
+    <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e1e1e1; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);">
+        <!-- Header -->
+        <div style="background-color: #007bff; padding: 20px; text-align: center; color: #ffffff; text-transform: uppercase;">
+            <h1>Gmail Support</h1>
+        </div>
+
+        <!-- Navbar -->
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background-color: #0056b3;">
+            <img src="hxxps://i[.]imgur[.]com/GEbHRih[.]png" alt="Norton Logo" style="width: 130px;">
+            <div>
+                <a href="hxxps://tinyurl[.]com/hsvk9pnm/MdKiZcvwiBztaagYTNzGlnapjyYMcY&4nMfYKOHzaO&376283/12/lgphcutrzi[.]home[.]php?sq=32-195982&lk=49576-8&page=855" style="color: #fff; text-decoration: none; margin: 0 15px;">Contact</a>
+                <a href="hxxps://tinyurl[.]com/hsvk9pnm/WBJzxEXajHRjoHiFUWqSjMShtfXnjz&4fBBZBkNJAc&376283/12/phewesznuw[.]home[.]php?sq=32-195982&lk=49576-8&page=430" style="color: #fff; text-decoration: none; margin: 0 15px;">Support</a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div style="padding: 20px;">
+            <h2>Norton Antivirus Account Information</h2>
+            <p>Hi, <span style="color: red; font-weight: bold;">your account</span> is set to <span style="color: red; font-weight: bold;">expire</span> tonight. Please take action to avoid interruption in your service.</p>
+
+            <table style="width: 100%; border-collapse: collapse; margin-top: 20px;">
+                <tr>
+                    <th style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">ID</th>
+                    <td style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">73N6NMXWODXGD_US</td>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">Username</th>
+                    <td style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">redacted</td>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">Email</th>
+                    <td style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">redacted@redacted.com</td>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">Status</th>
+                    <td style="border: 1px solid #e1e1e1; padding: 10px; text-align: left; color: red; font-weight: bold;">Expired</td>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #e1e1e1; padding: 10px; text-align: left;">Discount</th>
+                    <td style="border: 1px solid #e1e1e1; padding: 10px; text-align: left; color: red; font-weight: bold;">67%</td>
+                </tr>
+            </table>
+
+            <p>To ensure your Norton service continues without interruption, please <span style="color: red; font-weight: bold; ">renew</span> your subscription before it <span style="color: red; font-weight: bold;">expires</span>.</p>
+            
+            <!-- Action Button -->
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="hxxps://tinyurl[.]com/hsvk9pnm/qdRZHqaalGcaYfDrkkFcuqaSlLSQtQ&4MaAgskiZMR&376283/12/drmoneejxg[.]home[.]php?sq=32-195982&lk=49576-8&page=258" style="display: inline-block; background-color: #f5e42c; color: #000; padding: 20px 45px; text-decoration: none; border-radius: 5px; font-weight: bold;">Renew Your Subscription</a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div style="text-align: center; padding: 20px; background-color: #0f0806; color: #ffffff; font-size: 12px;">
+            &copy; 2026 Gmail Support. <br>
+            This email was sent to redacted by Gmail Support.
+        </div>
+		<center>
+		<tr>
+ <td align="center"><p style="font-size: 15px; color: #000; max-width: 580px; line-height: 1.4;">*Advertisement by an independent affiliate of Norton.</a> </p>
+ <p style="font-size: 12px; color: #797979; max-width: 580px; line-height: 1.4;">
+ If you no longer wish to receive these emails, you may unsubscribe by <a href="hxxps://tinyurl[.]com/hsvk9pnm/bxyEzCiQySxhDuHvtpiptQNOVhwRxL&5BfavrUiGUK&376283/12/zygjlzrzeh[.]home[.]php?sq=32-195982&lk=49576-8&page=132" style="color:#666;text-decoration:none;">clicking here.</a> </p></center>
+ <body>
+<center>
+		</a><br>
+ <span class="txt"
+                style="color:black; font-size: 8px; text-transform: uppercase;">
+            <div class="txt" style="color:black; font-size: 8px; text-transform: uppercase;">
+            <div class="terms">
+                <br>
+                To Unsubscribe Click  
+                <a target="_blank" href="hxxps://tinyurl[.]com/hsvk9pnm/JKTGVOcyLcITSqlAEOkKFTbdnslDcT&6bjqVjTROjp&376283/12/gewhfxipmi[.]home[.]php?sq=32-195982&lk=49576-8&page=912">
+                    Here
+                </a>
+     </a><br>
+    </a> <br />
+    </a> <br />
+</center>
+</body>
+</html>
+<br />
+</center>
+</body>
+</span>
+</div>
+</html>
+</td>
+</td>
+</tr>
+</map>
+<br />
+</center>
+</body>
+</html>
+</body>
+</html>
+</div>
+</body>
+</html>
+
+
+
+<table style="display:none;"><HEaD/>
+
+<div style="display:none;"><HEaD/>
+	
+<object EFIMQJLDQOPBDCEMOZIGOSJMCFCTWGMHUYWWQANMRZITRDSFCSOBRXJQRHZS>
+
+Dear EPWITINTAILIUBRZJHEYVZ yrxysztbggqyjhvxapwtid,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is gmdpaowuwwdhwipwilptpvelwpbj.
+
+Your membership delivers faster reservations and rentals, a special members-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free Rental Days after you activate your rewards. Please allow 24 hours for system updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rental experience more rewarding.
+
+<title>
+
+emd 
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi hcnzokbicxzardlkmn,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again: 
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi ocuuxhezajvkkygrgwkzibdy,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=== Account Information ===
+ Username: drwjishzryblikupojjmxbgalj
+ Site ID: wedjjlyuahstseorjytbyqbjs
+
+=== Your Account Console ===
+
+Thanks again!
+Team OIEWFWZGJDJXWWETFGNZGC
+
+Powered by QYVZDPPQRQYYKMTVNQTWGN 
+
+</title>
+
+Dear IKRYHCOGQOZPOOBWQIRYKWAUM ywklhhpxarogrgqagttfgzfesx,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is jjphzbuugwlyemftaddfzbaer.
+
+Your membership delivers faster reservations and rentals, a special members-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free Rental Days after you activate your rewards. Please allow 24 hours for system updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rental experience more rewarding.
+
+== You need a budget, and your email needs confirmation. ==
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood CVSCNWYSBMTHCZYMDQAUFV,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free Rental Days after you activate your rewards. Please allow 24 hours for system updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rental experience more rewarding.
+
+JMHUHMCZAJMMTIFSUPVUAITCUFCZPEXZOYINUGVJQADZCWHAGDONFESRPKFWONWGXRGDAXLMFXSQONJTIDWDVHLGUOSTGQEDORNLANHGDZYJUNKVFSCQUPNQAZJBIXZLATGQCWFTGVSNENROVSOYKCXPYWQSCVCZEHGLLIIUCRNNLSNXLILBTIBNKSQNEXYQKLZRVJGA
+
+ Hi DRMTSAUPHTGZMXGRYJFTVY,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+zbnryrscbxuwkdolqrgglaibuaslrypueinrumpzncqxpoxxznttbfgddlxrhvtfdkfterzhqszepsvbmimiwdyyzpyoclnqnwykpzhalhclxxaukgpmpswhhdqycgcsjlpdtqzdakaxvtdbzqggxucymqjbtxglvqndrnnsysfmvamnphumizqiqzcxwfewonkuwtwo
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi 3FLM19AAKVJGLGY72SPKRQD9Z,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=== Account Information ===
+ Username: ktrt
+ Site ID: bmfn
+
+=== Your Account Console ===
+
+Thanks again!
+
+Team TVCWOTQIAXDYQXULHLLQYM
+Powered by BHIAJNCEEVKWQZXBPCFPVE
+
+Login Name: RTOPWUGFZKCDPCAKLXAHZN
+Password: RINVXHUEXLQLTZQTZLANSX
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: LVH
+Password: RYTICTYNLCHTQNFYGPQHPC
+
+	QZYK4W4WKMQJIGPQV1 3OBRJWVY9ZKV3UC S5QUOZEWKPBYS E61HQL06KV6ZKHR8IW 09CC4K1DFZ5IIYE KX5TN8U56O4KO XR1NTCWHLPLLIY05O4 
+	Q6R23FIAEMA3X8SUVL ZU8R5SRN75XGOAW F2MP04Y906SF5 L1B8G0PWN8UEOV0HOU XZN87UMY2AU4CIX HSS9KGG8FSA9Q JV3N9E13G4QNWM3729 
+	ZC8VPR9GYECX7XC 4NXPWD5PSQ1HI CYTL9EWM3HZBBUNGBE GJN40704CI5FHVO NSUP18HMVUYTO 8BSHGXTMLZSOCSLCUY 05KW8UQCAKZGGTW
+	Q9R88ZOB7M1PJ MHZOJUKCVNQFCEDLLD BZZWQECMKLCVVG1 KALGA66U6AWMI NX9P95Y1O86D3ILR0W KSIVIMDG25C6WYS QMZB2UHOTUO0H 
+	EJODZE6V8T0HOIGF4H JQW74AJKZD7EQSH 9KI5UYN6RSCZ9 VGJDY7V8I0AVSW66MI 39ETTB2J3RSDSWG S30JCN2EXQSIB ZYZJ1LW9D4ZTU92IEF 
+	EBFYM416IPWHHM5 XRGXQLDER1T5W CI6YAPMZVPOHOSO68M 6GFACDK7QPMPXEK QILEDM19Z2LSN 8JKOH7YZWA0WGVIGWH XQU4MQCROYO49TS 
+	1E6LL7PDAVEJK YCNIRDQ2TVRXOHYRE7 2GJL4R5SAQLTRP1 M4DV2LLIN31YC 76YZBKNK4JA2X95UZN PDDKG93Z93R3YZT 6F9VWVTZH1TWE 
+	9D1ZGPDIBA4KOE1Q99 ZTXL5SEV4BJD4M5 0H08KZWDC3ZD9 HW6SYI2LLXQOGYIY9A XGEVUYRLOCLGY4Y 7X25IFXC1W7YC VBNO8Q9IZEEGTK3KMC 
+	F9AMUKJUW7GK33T 13FY7XI3MPHPQ XNE241QBQYGL2FU2LD S9E8P00GN3UGNV4 DL7NL9NRND31J BBYYLAY37HKANJL0KB O1ISLY2RR19HJIH 
+	74V99INGH8L5R Q1PNTOXU77NRUD85OU HFMN5P5FT24XBFE 6D4J29OFWFRPN YFB63SYV4DJ4QIZEMW Q7JUJINY7IHU27M UPAO3PX0OWT3R 
+	HU12DY59MCTKMDUC39 FJJCRMZQC344HJD B0OTAAKE1OIGI 9TFCZIDG33GTV0BDOT I8GE32BX4UHMN42 37PIR2MLHHQAO YEQB0OJWWTQKNXDJ4S 
+	P08BJLFSEJXP9FE 8P0J5WS4J654C UP0TF45QK2Q4S6JXO0 0T9P4NG1OBU0V98 YN6Q7L62ATAID PJD44R7C4YQYJX417O E0MEWAC1BQIDKVK 
+	WHYTZ0EBFOGEN DKFIEWMPMHF5B4XEGJ 6U29IAZ53SSMDX1 ABLMYNEWHTHMC 8YKDYM4AZGF46GK2R8 C12FAUTBJ5NYYLP 120VSX0J6WO5F 
+	8T18NDZAGOCQ5YYQSF LD93WU9KSULM4IZ GDBYP3P3E5809 CFLFOINE52W7ENNUID 8RK28V4FACSWFP6 QYO682NDMELVQ NG5T7SHYUB4VXC4HDO 
+	PWT2ZY7Q7DAQQQT TE1VA3R12AYMX KNQBOLNVXDZF677G0J 20XARUK7M88NYU5 T4TM2VSMSB0IO 1HXXWSZEXU50RWEDW1 YXZLHXHK3WULO17 
+	YFIVR9S8YLHW8 3TJYMB93ENIX1C1T3S P48FSJJJNAGZHFA 6X8ZDFCPNHMA4 J0Q6Y0YJYEFT093K1A PN2J9QK08RCK4D7 UX3Z80WW12ORK 
+	B3QFV933Q182BG428F 5EK0IUHICWST9LJ Q93FZYNTFU81D 5VW0PQS8ENL0CS4LFK HC6NI6QAG57JAH1 7A9GC5QHP18Y0 M8O5AONQ8E2G6HI484 
+	GFOT30LXOFJN4UK PFGJYUOYC4OUS 8CMTQDO4TF8EWJ9ACS 0YCODBYS105KTMW NEHGFK8BN5FXG CC3Z9UVT1I73I6ONTU 2P0OMTHQPQEMQEE 
+
+More than a quarter of Europeans surveyed believe Jews have too much influence in business and finance. One in five say they have too much influence in media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play from anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most needed, according to a study that found levels of assistance had dropped for the second year running.
+
+The EU and its member states remain the biggest development donor group in the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid ? but its contribution was 5.8% lower than in 2017, the European NGO network, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income on aid, laid down in 1970, has gone into reverse, said the group. Their research showed that aid decreased to 0.47% of the EU?s combined GNI last year, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid target.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? decreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable development],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the target in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the world, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to you
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more aid and ensure it is used effectively to ?make the biggest difference to people who are most marginalised, excluded or discriminated against and the poorest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some countries had included domestic spending on students, refugees or security in official figures. But such costs ? like debt relief, interest repayments on loans, or assistance ?tied? to the donor country ? are categorised as ?inflated aid?, since they do not necessarily contribute to development and are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee costs decreased by approximately 35% and the use of aid for debt relief dropped by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Debt and Development, said he was concerned that the commission is overestimating the potential for ?blended finance? (linking aid with loans from publicly-owned institutions or commercial lenders) to help achieve the sustainable development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported contracts were still awarded to firms in the donor country. ?Donors not only need to untie all aid, but also make sure that their procurement practices are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, the UK development network, praised the Department for International Development (DfID) for maintaining the 0.7% pledge and ensuring that the majority of its aid reached the people who need it the most. She added that other EU countries needed to ?step up to the plate?.
+TUKBWQWMYCVMETLHXZXYSCNQAXVIYKAMCNNFWOWYXDQZOIBXAUYHCSGMLJPFPAMSTCAGZEYIUCNNEEFFYQANFNRNHULGLRJVBXVENOIHEDBZPCKDLNAEFGDLBJTQINCQTOCJJLRREGLYKLKMAKKXYRYEWVVWSRYRSRCIZMNWQLJLKRDGVAZRKNIHLWOKDLDVUNOMOOEGQ
+Godfrey said DfID would ideally have oversight of all UK aid, rather than multiple departments, since this would ?ensure not a single penny is diverted away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal Democrats have all stated their commitment to retaining the 0.7% aid target, equating to roughly ?14bn, while the Green party said they would raise it to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development held by ActionAid UK and the Overseas Development Institute on Monday, Lord Ray Collins pledged that Labour would triple funding to WCOQPIMMMBRYIFJFBDTTWAQHSWSSQNGXKKSZKSYIFYPNEVJWNMHFLMOCMUTNIQYJSYKLOACFIOLZOHEEMMEKDMSBRPCCDRSEUHWWSNKDPXFRKWLIQBSWERMPFVDLWPVGKHQFIUBLNSredactedOUJVAEHDYOLLKDGDNVHXHENYJAGGOMZZBAXIVMPWWXPWUVRGJAXJMWLTKCL roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but restated its commitment to the 0.7% target in the House of Commons earlier this month. It stopped short, however, of committing to the retention of DfID as a separate department RZOCDLCKGANPHLGAYWEKFVRPVOXMDPKDQJNFWBOZBFPBJGSIFTYBLSRMSYZGTXXOFXLYKODUYAXWOQAFIUNIIQUFUNUIQYZRWKUDLDPKVHTKYATDPWGZRNVDIGQHJOQXWCPBXRDGHOXUDQLTXXGMYIINNNMHBAJDMSGQMSVJBXPGLFDCCPUHWLEVWQASLQOWUIXXWFOVV to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries report, also published this week, called on the world?s poorest nations to ensure external finance from all sources is ?directed to nation TZTHZHMBYJXSZSWLVYWBIJGYLILKDKIDJJLCEIBVRCFQWJYAJBNHFCHFQRJEUYDGAGGBYJUIQLDOBAJAWWVGFJNFBYNKNYHYGQNTJBBFXYZUYBBXJDFSYQGPPBRKBFYGMXUBRHORKXJGYLJUAMZDEQNVNCGHIJSGJKVVZSOERGEKHKYJSCPZWPEDQGGUVXEBDRTDXXMRM development priorities? as the best way to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and supporting the Guardian?s independent, investigative journalism than ever before. And unlike many news organisations, we made the choice to keep our reporting open for all, regardless of where they live or what they can afford to pay.
+
+The Guardian will NYGMMLBredactedISDCDIJSDMJIOWFTZBHQEODFQOZVZGPGCIAHBVCSFQDBDEELRCNVRGIMJDUKIIWOWNFICAJTLAGIZCTDTHUWTWHJJPOYJCAAZASPLNLMCTOSVOCXIUJNNXNYXXBJTFFRJTHYNNCZFECZPROYCVDCQZIHLVBredactedYAOUMDOJNJOZUZVENYCGNQQCGEJSPQOUXFHULCUICLTPUXJZHGKEHIXMBLOYEWSQNYHSINZLZEHJQUFOMURKBTOHDJIYBNRBOIUUUNMUNLMXTBGDGNJXONQACMWFEOAFQVMQSNZAHAYGIWDJMPIRIUOHONBredactedIWRDYPCUOEMWMSKEIFUACRFYEEWWNIDRQAFMEKEVBVWUMUDBPAGIRQCKYANCISYZPNPWFVZASA  ? 
+from the escalating climate catastrophe to widespread inequality to the influence of big tech on our lives. At a time when factual information is a necessity, we believe that each of us, around the world, deserves access to accurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own opinions. Guardian journalism is free from commercial and political bias and not influenced by billionaire owners or shareholders. This means we can give a voice to those less heard, explore where others turn away, and rigorously challenge those in power.
+
+We hope you will consider supporting us today. We need your support WEKOOSBNQGVDWPMZHSAYIWNNRZNYTGMYAQZWZQEHHHFHOBHDAZOTDXROQAHMUYJHZIEYNNJDHBBRLVMTJGSTEKRWBCCSDVIAJILGBOWRWIAYFQYVPGHVTNIWBSODAPCWCLPGGZZGWWWOMZRVOGLNNESRGRKPEPQMQATWUSXKZLQEHIMTOHFVAEQDYUPRETUQKRIGTZKB  to keep delivering quality journalism that?s open and independent. Every reader contribution, however big or small, is so valuable. Support The Guardian from as little as $1 ? and it only takes a minute. Thank you.       
+
+Parsec Cloud, Inc. 
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_67826045
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_67826045
+
+
+
+------=_Part_1_67826045--

@@ -1,0 +1,1940 @@
+ARC-Seal: i=1; a=rsa-sha256; t=1798131947; cv=none;
+        d=google.com; s=arc-20260327;
+        b=q/FsYt6/knpiOxzfStmZFRmI5G0TZ5UxHM5JYG+kW/qA6h0is3YfFq+9vAO7bIxW5F
+         C7h5aJnYdoNlfr/8OIXhDqm8UUY4FSWeZqtmL3aO/1pVNyo7s8PK37LTzAem6hVj1d1L
+         sWUCs1q8leQZ2jY45UL+//csl2+0l4OI1flUXFzbaXDj01YNnNpPAiq5h/yxR9rMRh9Z
+         cXDgdMnOSrggvOqf6x2NVGO4LiwYaSc2LkItL1yV/QT4OW/kKiG/WqpZ6xmJ0C0BsNd0
+         gnjeMEdwokNXa08USx/soQ93h72QztxnYxiEnaURO5Pnpt3I+MMI5ZvL4sV/9hBgD+2v
+         yDjw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com;
+ s=arc-20260327;
+        h=sender:date:list-unsubscribe:message-id:envelope-to:precedence
+         :mime-version:to:from:subject:delivered-to:domainkey-signature
+         :dkim-signature;
+        bh=EgIhV0gsWrSNAhQs1rQtiBZzIEy5/DNv9OYZMtgi6W0=;
+        fh=5mDISkEnApbHbeyplF34/W/bGeiyjRLMmd/AgjlFR1Y=;
+        b=npLqzx/XoZQF+bKIIYrDyzOJG2mG7LEh4pO2damEfCxxjC/xR590Q7xocfvxm4dtgk
+         vajXWs9hKPnec2iuZX/hdcPv/kyRqxDkoCgbAwUpbRFJi440HnT0jxER7KeYniR7J3Dt
+         yz9umBRP7jOu03Hxkz3D8RRSXLSHKBQfnLl519uNG1JCMtJvzuGVElgi4cwgxwK15gHx
+         uCH83VRTip1jVRHrA94tNeUlTeZ3+xmd2gnDo1GnTSs8EqMTgfs7JD7nvOZY5GZFfaTP
+         4C6qFBwZmfnLMW3tpSzLkwvdeWE0lT6Fqz4eCokwzC1ePCcnYFJxe2t1CvWxEcwYaYgg
+         HYTA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=redacted@qdrkkxta.totolya.solerolune.web.id
+ header.s=smtp header.b=SWe96Crz;
+       spf=pass (google.com: domain of redacted@totolya.solerolune.web.id
+ designates 159[.]195[.]237[.]162 as permitted sender)
+ smtp.mailfrom=redacted@totolya.solerolune.web.id
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=redacted@qdrkkxta.totolya.solerolune.web.id
+ header.s=smtp header.b=SWe96Crz;
+       spf=pass (google.com: domain of redacted@totolya.solerolune.web.id
+ designates 159[.]195[.]237[.]162 as permitted sender)
+ smtp.mailfrom=redacted@totolya.solerolune.web.id
+DKIM-Signature: v=1; a=rsa-sha1; c=relaxed/relaxed; s=smtp;
+ d=qdrkkxta.totolya.solerolune.web.id;
+ h=Subject:From:To:MIME-Version:Message-Id:List-Unsubscribe:Content-Type:Date:Sender;
+ i=redacted@qdrkkxta.totolya.solerolune.web.id;
+ bh=E1LhdGALiYKRmdIb3/0kcqQt4II=;
+ b=SWe96CrzhZPrHCPXeBPlluGF0YSl1HF4KRk7J5GAZIYrl+xQTJmIfCB+0n5Qfq6Hr0TsY5wxHRo/
+   pyEveuffUDY1xxCtEqZtFG3EVbP70A+TaOcUcyFwASyUIYrgzMRhyJGE3tiN4d4AtTOcf/QhVlPf
+   Lcl2+s7jgKey3qnLhhSAyKcdaVKH70ON6KTqh/pRa+1tUSLC9t9xlz/4oftH5w+WPbNxF6kVlP3n
+   euUeLZmRchZAaZs32sMhY3t/U4j0lezw63H8KdR3ZPn26j+4RYRNUFv6tfz5POLW8KMqHZ1uRd7a
+   aotrnEuFIFEjTQfZmlRmSUVIWdDT67doM6hVNw==
+DomainKey-Signature: a=rsa-sha1; c=nofws; q=dns; s=smtp;
+ d=qdrkkxta.totolya.solerolune.web.id;
+ b=gjjzIgv13d1U0Wal+QshxykJJZBar6GVm6nHqmPIXCJQ/MOg79pnDfjOdNlMg04VSWA7eOrsi1jH
+   KIT8Wj5SlsMVT+Q1N330N+31uMeg/6mqxAe+zNMghCCCy6oRQBqAy+oEzamvXw1MTS5HNzNHnAcg
+   GDHCIibnnBWItFfc/hYCWo86BPJNac769/NWj75oOHc1Hs5wNK5AcXzO3GMlUWyS0Cuhicv1iiEu
+   iX+JDD5Jam6iV20uO7jgzKVHOZZA6KuaNOdoREjIEHDO61LgV3w0jPvQQ2dsAAkNOESuKVe8gej6
+   wbvIqmFNHqdvlo3mMLiZy8l3YVWqHbtdOy8jWQ==;
+Subject: 
+ =?utf-8?q?redacted=2C_=EF=BF=BD=EF=BF=BD=EF=BF=BDWe=27ve=5Fblocked_your_acco?=
+ =?utf-8?q?unt!_Your_photos_and_videos_will_be_deleted_on_12-23-2026!=2E_Ren?=
+ =?utf-8?q?ew_your_subscription_for_free=5Fnow!?=
+From: redacted  <redacted@qdrkkxta.totolya.solerolune.web.id>
+To: redacted@redacted.com
+MIME-Version: 1.0
+Precedence: bulk
+X-Originating-IP: 159[.]195[.]237[.]162
+X-Google-Original-Message-ID: <redacted@vevida.net>
+Message-Id: <redacted@pwevhz364rsm06v9da>
+List-Unsubscribe: <http://healthnetwork.web.id/LEAVE=To>
+Content-Type: multipart/digest; boundary="----=_Part_1_56556509"
+Date: Wed, 23 Dec 2026 04:59:59 +0000
+Sender: redacted@qdrkkxta.totolya.solerolune.web.id
+
+------=_Part_1_56556509
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+------=_Part_1_56556509
+Content-Type: text/html;charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "hxxp://www[=
+.]w3[.]org/TR/xhtml1/DTD/xhtml1-transitional[.]dtd">
+<html
+  xmlns=3D"hxxp://www[.]w3[.]org/1999/xhtml"
+  xmlns:v=3D"urn:schemas-microsoft-com:vml"
+  xmlns:o=3D"urn:schemas-microsoft-com:office:office"
+  lang=3D"en"
+  dir=3D"ltr"
+>
+  <head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8=
+" />
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1.0" />
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+    <meta name=3D"x-apple-disable-message-reformatting" />
+    <meta
+      name=3D"format-detection"
+      content=3D"telephone=3Dno, date=3Dno, address=3Dno, email=3Dno, url=
+=3Dno"
+    />
+    <meta name=3D"color-scheme" content=3D"light only" />
+    <meta name=3D"supported-color-schemes" content=3D"light" />
+    <title>Advanced Training Simulation: Security Alert</title>
+    <!--[if gte mso 9]>
+      <xml>
+        <o:OfficeDocumentSettings>
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+          <o:AllowPNG />
+        </o:OfficeDocumentSettings>
+      </xml>
+    <![endif]-->
+    <style type=3D"text/css">
+      body,
+      table,
+      td,
+      a {
+        -webkit-text-size-adjust: 100%;
+        -ms-text-size-adjust: 100%;
+      }
+      table,
+      td {
+        mso-table-lspace: 0pt !important;
+        mso-table-rspace: 0pt !important;
+        border-collapse: collapse !important;
+      }
+      img {
+        -ms-interpolation-mode: bicubic;
+        border: 0;
+        height: auto;
+        line-height: 100%;
+        outline: none;
+        text-decoration: none;
+        display: block;
+      }
+      body {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        background-color: #f1f3f4;
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        text-decoration: none;
+      }
+      a[x-apple-data-detectors] {
+        color: inherit !important;
+        text-decoration: none !important;
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+
+          .emoji {
+  font-family: 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', s=
+ans-serif !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+  line-height: 1 !important;
+  font-size: inherit !important;
+  font-weight: normal !important;
+  margin: 0 2px !important;
+  position: relative;
+  top: -1px;
+}
+
+      @keyframes pulse-red {
+        0% {
+          box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 15px rgba(220, 53, 69, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+        }
+      }
+      .pulse-icon {
+        animation: pulse-red 2s infinite;
+      }
+      .btn-glow:hover {
+        box-shadow: 0 0 20px rgba(220, 53, 69, 0.8) !important;
+        transform: scale(1.02);
+      }
+
+      @media only screen and (max-width: 620px) {
+        .main-card {
+          width: 100% !important;
+          max-width: 100% !important;
+          border-radius: 0 !important;
+        }
+        .mobile-pad {
+          padding: 25px 20px !important;
+        }
+        .mobile-stack {
+          display: block !important;
+          width: 100% !important;
+          text-align: center !important;
+        }
+        .mobile-hide {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <a href=3D"hxxps://tinyurl[.]com/2wz56rjj/wiAXZXkDGIgIdFFkrPtHjkotrAwheA&=
+4KSlrKnpBAE&367673/2147/xeovhehknc[.]home[.]php?sq=3D32-195982&lk=3D49108-1=
+2&page=3D666" style=3D"text-decoration: none;">
+  <body style=3D"margin: 0; padding: 0; background-color: #f1f3f4">
+    <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D TOP T=
+RAINING BANNER (High Visibility) =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D -->
+    <table
+      role=3D"presentation"
+      width=3D"100%"
+      cellpadding=3D"0"
+      cellspacing=3D"0"
+      border=3D"0"
+      bgcolor=3D"#dc3545"
+    >
+      <tbody>
+        <tr>
+          <td align=3D"center" style=3D"padding: 16px 20px">
+            <span
+              style=3D"
+                font-size: 16px;
+                font-weight: 800;
+                color: #ffffff;
+                text-align: center;
+                display: block;
+                letter-spacing: 0.5px;
+              "
+            >
+              <span class=3D"emoji">=F0=9F=9B=91</span>Critical Security Al=
+ert: Immediate Suspension 100% <span class=3D"emoji">=F0=9F=9B=91</span><br=
+ />
+              <span style=3D"font-size: 13px; font-weight: 600; opacity: 0.=
+9"
+                >STOP</span
+              >
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <!-- =3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D -->
+
+    <!-- Outer table -->
+    <table
+      role=3D"presentation"
+      width=3D"100%"
+      cellpadding=3D"0"
+      cellspacing=3D"0"
+      border=3D"0"
+      bgcolor=3D"#f1f3f4"
+    >
+      <tbody>
+        <tr>
+          <td align=3D"center" style=3D"padding: 40px 15px">
+            <!--[if (gte mso 9)|(IE)]>
+                    <table role=3D"presentation" align=3D"center" border=3D=
+"0" cellspacing=3D"0" cellpadding=3D"0" width=3D"600">
+                    <tr>
+                    <td align=3D"center" valign=3D"top" width=3D"600">
+                    <![endif]-->
+
+            <!-- Main container with enhanced shadow -->
+            <table
+              role=3D"presentation"
+              class=3D"main-card"
+              width=3D"600"
+              cellpadding=3D"0"
+              cellspacing=3D"0"
+              border=3D"0"
+              bgcolor=3D"#ffffff"
+              style=3D"
+                width: 600px;
+                max-width: 600px;
+                background-color: #ffffff;
+                border-radius: 12px;
+                border: 1px solid #e0e0e0;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+                border-collapse: collapse;
+              "
+            >
+              <!-- RED ALERT TOP BAR -->
+              <tbody>
+                <tr>
+                  <td
+                    style=3D"
+                      background: linear-gradient(
+                        90deg,
+                        #b02a37 0%,
+                        #dc3545 100%
+                      );
+                      background-color: #dc3545;
+                      padding: 16px 20px;
+                      text-align: center;
+                      border-radius: 12px 12px 0 0;
+                    "
+                  >
+                    <span
+                      style=3D"
+                        font-size: 14px;
+                        font-weight: 800;
+                        color: #ffffff;
+                        letter-spacing: 1.5px;
+                        text-transform: uppercase;
+                      "
+                      ><span class=3D"emoji">=E2=9B=94=EF=B8=8F</span> Acco=
+unt Compromise Detected <span class=3D"emoji">=E2=9B=94=EF=B8=8F</span></sp=
+an
+                    >
+                  </td>
+                </tr>
+
+                <!-- HEADER -->
+                <tr>
+                  <td
+                    style=3D"
+                      padding: 30px 30px 15px 30px;
+                      text-align: center;
+                      border-bottom: 1px solid #e8eaed;
+                    "
+                    bgcolor=3D"#ffffff"
+                  >
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                    >
+                      <tbody>
+                        <tr>
+                          <td align=3D"center">
+                            <a
+                              href=3D"hxxps://tinyurl[.]com/2wz56rjj/fofkUr=
+OrzpDuCESuayZvvHuxlwrpWT&4shWeqhTMOR&367673/2147/trnffienxy[.]home[.]php?sq=
+=3D32-195982&lk=3D49108-12&page=3D913"
+                              target=3D"_blank"
+                              style=3D"text-decoration: none; display: bloc=
+k"
+                            >
+                              <span
+                                style=3D"
+                                  font-size: 28px;
+                                  font-weight: 800;
+                                  letter-spacing: -0.5px;
+                                  color: #202124;
+                                "
+                              >
+                                <span style=3D"color: #4285f4">C</span>
+                                <span style=3D"color: #ea4335">l</span>
+                                <span style=3D"color: #fbbc05">o</span>
+                                <span style=3D"color: #4285f4">u</span>
+                                <span style=3D"color: #34a853">d</span>
+                              </span>
+                            </a>
+                            <div style=3D"margin-top: 8px">
+                              <span
+                                style=3D"
+                                  display: inline-block;
+                                  background-color: #fdecea;
+                                  border: 1px solid #dc3545;
+                                  border-radius: 20px;
+                                  padding: 4px 14px;
+                                  font-size: 11px;
+                                  color: #dc3545;
+                                  font-weight: 800;
+                                  letter-spacing: 0.5px;
+                                "
+                              ></span>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </td>
+                </tr>
+
+                <!-- BODY -->
+                <tr>
+                  <td class=3D"mobile-pad" style=3D"padding: 30px 35px 35px=
+ 35px">
+                    <!-- 1. BIG WARNING ICON with Pulse -->
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"margin-bottom: 20px"
+                    >
+                      <tbody>
+                        <tr>
+                          <td align=3D"center">
+                            <div
+                              class=3D"pulse-icon"
+                              style=3D"
+                                width: 100px;
+                                height: 100px;
+                                background: #fff5f5;
+                                border-radius: 50%;
+                                text-align: center;
+                                line-height: 100px;
+                                font-size: 52px;
+                                border: 4px solid #dc3545;
+                                box-shadow: 0 8px 20px rgba(220, 53, 69, 0.=
+2);
+                              "
+                            >
+                              <span class=3D"emoji">=F0=9F=9A=A8</span>
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                    <!-- 2. SUBJECT -->
+                    <div
+                      style=3D"
+                        font-size: 26px;
+                        font-weight: 700;
+                        color: #202124;
+                        margin-bottom: 12px;
+                        text-align: center;
+                        line-height: 1.3;
+                      "
+                    >
+                       <span class=3D"emoji">=E2=9A=A0=EF=B8=8F</span> Crit=
+ical Security Alert:
+                      <span style=3D"color: #dc3545">Immediate Suspension</=
+span>
+                    </div>
+
+                    <!-- 3. SALUTATION -->
+                    <div
+                      style=3D"
+                        font-size: 16px;
+                        color: #3c4043;
+                        line-height: 1.6;
+                        margin-bottom: 20px;
+                        text-align: center;
+                      "
+                    >
+                      Dear
+                      <b style=3D"color: #202124; font-size: 18px">redacted=
+</b>,
+                    </div>
+
+                    <!-- 4. MAIN MESSAGE -->
+                    <div
+                      style=3D"
+                        font-size: 15px;
+                        color: #3c4043;
+                        line-height: 1.8;
+                        margin-bottom: 25px;
+                        text-align: center;
+                      "
+                    >
+                      We have detected a
+                      <b style=3D"color: #dc3545"
+                        >critical payment verification failure</b
+                      >
+                      and
+                      <b style=3D"color: #dc3545">unauthorized access attem=
+pts</b>
+                      on your Cloud account. After
+                      <b>6 automatic payment attempts</b>, your account has=
+ been
+                      flagged for <b>permanent suspension</b>. <br /><br />
+                      <span
+                        style=3D"
+                          background-color: #fdecea;
+                          color: #b02a37;
+                          padding: 4px 8px;
+                          border-radius: 4px;
+                          font-weight: 700;
+                        "
+                        >Your files are now scheduled for permanent
+                        deletion.</span
+                      >
+                    </div>
+
+                    <!-- 5. DANGER METER (High-Tech Style) -->
+                   <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"
+                        background: #1a1a1a;
+                        border-radius: 12px;
+                        margin-bottom: 25px;
+                        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+                      "
+                      bgcolor=3D"#1a1a1a"
+                     >
+                      <tbody>
+                        <tr>
+                          <td style=3D"padding: 24px 25px">
+                            <table
+                              role=3D"presentation"
+                              width=3D"100%"
+                              cellpadding=3D"0"
+                              cellspacing=3D"0"
+                              border=3D"0"
+                            >
+                              <tbody>
+                                <tr>
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      color: #ff6b6b;
+                                      font-size: 12px;
+                                      font-weight: 800;
+                                      letter-spacing: 1.5px;
+                                      text-transform: uppercase;
+                                      padding-bottom: 15px;
+                                    "
+                                  >
+                                    =E2=9A=A0=EF=B8=8F Threat Level: CRITIC=
+AL
+                                  </td>
+                                  <td
+                                    class=3D"mobile-stack mobile-hide"
+                                    width=3D"1"
+                                    style=3D"font-size: 0; line-height: 0"
+                                  >
+                                    &nbsp;
+                                  </td>
+                                  <td
+                                    class=3D"mobile-stack"
+                                    align=3D"right"
+                                    style=3D"
+                                      color: #ffffff;
+                                      font-size: 22px;
+                                      font-weight: 800;
+                                      padding-bottom: 15px;
+                                    "
+                                  >
+                                    99%
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td colspan=3D"3" style=3D"padding-bottom=
+: 15px">
+                                    <!-- Segmented Storage Bar (Green -> Ye=
+llow -> Red -> Empty) -->
+                                    <table
+                                      role=3D"presentation"
+                                      width=3D"100%"
+                                      cellpadding=3D"0"
+                                      cellspacing=3D"0"
+                                      border=3D"0"
+                                      style=3D"
+                                        background: #333333;
+                                        border-radius: 8px;
+                                        overflow: hidden;
+                                        height: 18px;
+                                        box-shadow: inset 0 2px 4px
+                                          rgba(0, 0, 0, 0.5);
+                                      "
+                                    >
+                                      <tbody>
+                                        <tr>
+                                          <!-- Safe Zone (30%) -->
+                                          <td
+                                            width=3D"30%"
+                                            style=3D"
+                                              background-color: #34a853;
+                                              height: 18px;
+                                              font-size: 0;
+                                              line-height: 0;
+                                              border-right: 1px solid #1a1a=
+1a;
+                                            "
+                                          >
+                                            &nbsp;
+                                          </td>
+                                          <!-- Warning Zone (40%) -->
+                                          <td
+                                            width=3D"40%"
+                                            style=3D"
+                                              background-color: #fbbc04;
+                                              height: 18px;
+                                              font-size: 0;
+                                              line-height: 0;
+                                              border-right: 1px solid #1a1a=
+1a;
+                                            "
+                                          >
+                                            &nbsp;
+                                          </td>
+                                          <!-- Critical Zone (29%) -->
+                                          <td
+                                            width=3D"29%"
+                                            style=3D"
+                                              background-color: #ea4335;
+                                              height: 18px;
+                                              font-size: 0;
+                                              line-height: 0;
+                                            "
+                                          >
+                                            &nbsp;
+                                          </td>
+                                          <!-- Empty Zone (1%) -->
+                                          <td
+                                            width=3D"1%"
+                                            style=3D"
+                                              background-color: #555555;
+                                              height: 18px;
+                                              font-size: 0;
+                                              line-height: 0;
+                                              border-radius: 0 8px 8px 0;
+                                            "
+                                          >
+                                            &nbsp;
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td
+                                    colspan=3D"3"
+                                    style=3D"
+                                      color: #cccccc;
+                                      font-size: 13px;
+                                      line-height: 1.5;
+                                      text-align: center;
+                                    "
+                                  >
+                                    Your storage is
+                                    <strong style=3D"color: #ff6b6b"
+                                      >99% full</strong
+                                    >. At 100%, your entire account will be
+                                    <strong style=3D"color: #ff6b6b"
+                                      >permanently erased</strong
+                                    >.
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                    <!-- 6. ALERT BOX -->
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"
+                        background-color: #fff8e1;
+                        border-left: 6px solid #f9ab00;
+                        border-radius: 8px;
+                        margin-bottom: 25px;
+                        box-shadow: 0 2px 8px rgba(249, 171, 0, 0.15);
+                      "
+                      bgcolor=3D"#fff8e1"
+                    >
+                      <tbody>
+                        <tr>
+                          <td style=3D"padding: 18px 20px">
+                            <div
+                              style=3D"
+                                font-size: 15px;
+                                font-weight: 800;
+                                color: #856404;
+                                margin-bottom: 6px;
+                              "
+                            >
+                               <span class=3D"emoji">=F0=9F=9A=A8</span> Im=
+mediate Action Required (Demo)
+                            </div>
+                            <div
+                              style=3D"
+                                font-size: 14px;
+                                color: #5f3b00;
+                                line-height: 1.6;
+                              "
+                            >
+                              Your account is scheduled for
+                              <b>automatic deletion</b> on
+                              <b style=3D"color: #d93025">TODAY at 11:59 PM=
+</b> if
+                              you do not update your payment method and
+                              re-verify your identity.
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                    <!-- 7. CONSEQUENCES (Clean & Impactful) -->
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"
+                        background: #fff5f5;
+                        border: 2px solid #dc3545;
+                        border-radius: 10px;
+                        margin-bottom: 25px;
+                      "
+                      bgcolor=3D"#fff5f5"
+                    >
+                      <tbody>
+                        <tr>
+                          <td style=3D"padding: 22px 24px">
+                            <div
+                              style=3D"
+                                font-size: 15px;
+                                font-weight: 800;
+                                color: #dc3545;
+                                margin-bottom: 15px;
+                                text-transform: uppercase;
+                                letter-spacing: 0.5px;
+                              "
+                            >
+                               <span class=3D"emoji">=F0=9F=92=80</span> Da=
+ta Destruction Sequence (Example):
+                            </div>
+                            <div
+                              style=3D"
+                                font-size: 14px;
+                                color: #333333;
+                                line-height: 2;
+                              "
+                            >
+                              <div style=3D"margin-bottom: 8px">
+                                 <span class=3D"emoji">=F0=9F=92=80</span> =
+<b>Every photo and video</b> you've ever
+                                backed up =E2=80=94
+                                <span style=3D"color: #dc3545; font-weight:=
+ 600"
+                                  >ERASED</span
+                                >
+                              </div>
+                              <div style=3D"margin-bottom: 8px">
+                                 <span class=3D"emoji">=F0=9F=94=A5</span>
+                                <b>All documents, files and shared folders<=
+/b> =E2=80=94
+                                <span style=3D"color: #dc3545; font-weight:=
+ 600"
+                                  >DELETED</span
+                                >
+                              </div>
+                              <div style=3D"margin-bottom: 8px">
+                                 <span class=3D"emoji">=E2=9A=96=EF=B8=8F</=
+span> <b>Your complete backup history</b> =E2=80=94
+                                <span style=3D"color: #dc3545; font-weight:=
+ 600"
+                                  >WIPED</span
+                                >
+                              </div>
+                              <div>
+                                 <span class=3D"emoji">=F0=9F=9A=AB </span>=
+<b>Immediate account closure</b> =E2=80=94
+                                <span style=3D"color: #dc3545; font-weight:=
+ 600"
+                                  >NO APPEAL</span
+                                >
+                              </div>
+                            </div>
+                            <div
+                              style=3D"
+                                margin-top: 15px;
+                                padding-top: 15px;
+                                border-top: 1px solid #fecaca;
+                                font-size: 13px;
+                                color: #888888;
+                                text-align: center;
+                              "
+                            >
+                              <strong style=3D"color: #dc3545"
+                                > <span class=3D"emoji">=E2=9A=A0=EF=B8=8F<=
+/span> No backup exists.</strong
+                              >
+                              Recovery is technically impossible.
+                            </div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                    <!-- 8. ACCOUNT DETAILS (Fake Data) -->
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"
+                        background: #f8f9fa;
+                        border: 1px solid #dadce0;
+                        border-radius: 8px;
+                        margin-bottom: 25px;
+                        overflow: hidden;
+                      "
+                    >
+                      <tbody>
+                        <tr>
+                          <td style=3D"padding: 0">
+                            <table
+                              role=3D"presentation"
+                              width=3D"100%"
+                              cellpadding=3D"12"
+                              cellspacing=3D"0"
+                              border=3D"0"
+                              style=3D"font-size: 14px; color: #202124"
+                            >
+                              <tbody>
+                                <tr style=3D"background-color: #ffffff">
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      border-bottom: 1px solid #e8eaed;
+                                      font-weight: 700;
+                                      color: #5f6368;
+                                      width: 40%;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    Account ID
+                                  </td>
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      border-bottom: 1px solid #e8eaed;
+                                      text-align: right;
+                                      font-weight: 600;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    (n,x)-XXX
+                                    <span
+                                      style=3D"color: #dc3545; font-weight:=
+ 800"
+                                      >[PENDING]</span
+                                    >
+                                  </td>
+                                </tr>
+                                <tr style=3D"background-color: #ffffff">
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      border-bottom: 1px solid #e8eaed;
+                                      font-weight: 700;
+                                      color: #5f6368;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    Email Address
+                                  </td>
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      border-bottom: 1px solid #e8eaed;
+                                      text-align: right;
+                                      font-weight: 600;
+                                      color: #dc3545;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    redacted@redacted.com
+                                  </td>
+                                </tr>
+                                <tr style=3D"background-color: #ffffff">
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      border-bottom: 1px solid #e8eaed;
+                                      font-weight: 700;
+                                      color: #5f6368;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    Current Status
+                                  </td>
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      border-bottom: 1px solid #e8eaed;
+                                      text-align: right;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    <span
+                                      style=3D"
+                                        font-weight: 800;
+                                        color: #ffffff;
+                                        background-color: #dc3545;
+                                        padding: 4px 8px;
+                                        border-radius: 4px;
+                                        display: inline-block;
+                                      "
+                                      >SUSPENDED</span
+                                    >
+                                  </td>
+                                </tr>
+                                <tr style=3D"background-color: #ffffff">
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      font-weight: 700;
+                                      color: #5f6368;
+                                      padding: 12px;
+                                    "
+                                  >
+                                    Final Deadline
+                                  </td>
+                                  <td
+                                    class=3D"mobile-stack"
+                                    style=3D"
+                                      text-align: right;
+                                      font-weight: 800;
+                                      color: #dc3545;
+                                      font-size: 16px;
+                                      padding: 12px;
+                                    "
+                                  >
+                                     <span class=3D"emoji">=E2=8F=B3</span>=
+ TODAY @ 11:59 PM
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                    <!-- 10. HELP TIP (Educational Value) -->
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"margin-bottom: 30px"
+                    >
+                    =20
+
+                    <!-- 11. PRIMARY CTA -->
+                    <table
+                      role=3D"presentation"
+                      width=3D"100%"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      style=3D"margin-bottom: 15px"
+                    >
+                      <tbody>
+                        <tr>
+                          <td align=3D"center">
+                            <!--[if mso]>
+                              <v:roundrect
+                                xmlns:v=3D"urn:schemas-microsoft-com:vml"
+                                xmlns:w=3D"urn:schemas-microsoft-com:office=
+:word"
+                                href=3D"hxxps://tinyurl[.]com/2wz56rjj/DXsQ=
+KlPVnLoCtLmBGYGNNRzjgoYpgh&4dwgbBGTwMG&367673/2147/bsoxhyfole[.]home[.]php?=
+sq=3D32-195982&lk=3D49108-12&page=3D026"
+                                style=3D"
+                                  height: 60px;
+                                  v-text-anchor: middle;
+                                  width: 300px;
+                                "
+                                arcsize=3D"50%"
+                                stroke=3D"f"
+                                fillcolor=3D"#dc3545"
+                              >
+                                <w:anchorlock />
+                                <center
+                                  style=3D"
+                                    color: #ffffff;
+                                    font-family:
+                                      &quot;Segoe UI&quot;, Arial, sans-ser=
+if;
+                                    font-weight: 800;
+                                    font-size: 18px;
+                                    text-transform: uppercase;
+                                  "
+                                >
+                                  <span class=3D"emoji">=F0=9F=9B=91</span>=
+ STOP DELETION NOW
+                                </center>
+                              </v:roundrect>
+                            <![endif]-->
+                            <!--[if !mso]><!-->
+                            <a
+                              href=3D"hxxps://tinyurl[.]com/2wz56rjj/eoeICt=
+ARywRojdvWUbXImbUzJkgXbh&4bPYKGJKXIh&367673/2147/hmndxerjkl[.]home[.]php?sq=
+=3D32-195982&lk=3D49108-12&page=3D231"
+                              target=3D"_blank"
+                              class=3D"btn-glow"
+                              style=3D"
+                                display: inline-block;
+                                background: linear-gradient(
+                                  180deg,
+                                  #dc3545 0%,
+                                  #b02a37 100%
+                                );
+                                background-color: #dc3545;
+                                color: #ffffff;
+                                padding: 20px 40px;
+                                font-family:
+                                  &quot;Segoe UI&quot;, Arial, sans-serif;
+                                font-weight: 800;
+                                font-size: 18px;
+                                text-decoration: none;
+                                border-radius: 50px;
+                                border: 2px solid #ffffff;
+                                box-shadow: 0 8px 25px rgba(220, 53, 69, 0.=
+5);
+                                letter-spacing: 0.5px;
+                                text-transform: uppercase;
+                                text-align: center;
+                              "
+                            >
+                              <span class=3D"emoji">=F0=9F=9B=91</span> STO=
+P DELETION NOW=20
+                            </a>
+                            <!--<![endif]-->
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  =20
+
+                    <!-- 13. CLOSING / SIGNATURE -->
+                   =20
+                  </td>
+                </tr>
+
+                <!-- =3D=3D=3D=3D=3D PROFESSIONAL FOOTER (Rule 6 Compliant)=
+ =3D=3D=3D=3D=3D -->
+                <tr>
+                  <td
+                    style=3D"
+                      background-color: #f8f9fa;
+                      padding: 40px 30px;
+                      border-top: 1px solid #eeeeee;
+                    "
+                  >
+                    <table
+                      role=3D"presentation"
+                      cellpadding=3D"0"
+                      cellspacing=3D"0"
+                      border=3D"0"
+                      width=3D"100%"
+                    >
+                      <!-- A. Footer Navigation Links -->
+                      <tr>
+                        <td align=3D"center" style=3D"padding-bottom: 18px"=
+>
+                          <table
+                            role=3D"presentation"
+                            cellpadding=3D"0"
+                            cellspacing=3D"0"
+                            border=3D"0"
+                          >
+                            <tr>
+                              <td
+                                style=3D"
+                                  font-family:
+                                    Arial,
+                                    Trebuchet MS,
+                                    Geneva,
+                                    sans-serif;
+                                  font-size: 11px;
+                                  color: #888888;
+                                "
+                              >
+                                <a
+                                  href=3D"hxxps://tinyurl[.]com/2wz56rjj/GO=
+pvjaSUYruPOKPtcxSWWgvnKQoQFq&4mCyxKiFGbY&367673/2147/davakgyhbf[.]home[.]ph=
+p?sq=3D32-195982&lk=3D49108-12&page=3D892"
+                                  target=3D"_blank"
+                                  style=3D"color: #888888; text-decoration:=
+ none"
+                                  >Terms and Conditions</a
+                                >
+                              </td>
+                              <td
+                                style=3D"
+                                  font-family:
+                                    Arial,
+                                    Trebuchet MS,
+                                    Geneva,
+                                    sans-serif;
+                                  font-size: 11px;
+                                  color: #cccccc;
+                                  padding: 0 12px;
+                                "
+                              >
+                                |
+                              </td>
+                              <td
+                                style=3D"
+                                  font-family:
+                                    Arial,
+                                    Trebuchet MS,
+                                    Geneva,
+                                    sans-serif;
+                                  font-size: 11px;
+                                  color: #888888;
+                                "
+                              >
+                                <a
+                                  href=3D"hxxps://tinyurl[.]com/2wz56rjj/zf=
+MqCIGjxMictIPWJMilkNJlanBOKK&4TVYEePRzqC&367673/2147/puaocqhqgm[.]home[.]ph=
+p?sq=3D32-195982&lk=3D49108-12&page=3D794"
+                                  target=3D"_blank"
+                                  style=3D"color: #888888; text-decoration:=
+ none"
+                                  >Privacy Policy</a
+                                >
+                              </td>
+                              <td
+                                style=3D"
+                                  font-family:
+                                    Arial,
+                                    Trebuchet MS,
+                                    Geneva,
+                                    sans-serif;
+                                  font-size: 11px;
+                                  color: #cccccc;
+                                  padding: 0 12px;
+                                "
+                              >
+                                |
+                              </td>
+                              <td
+                                style=3D"
+                                  font-family:
+                                    Arial,
+                                    Trebuchet MS,
+                                    Geneva,
+                                    sans-serif;
+                                  font-size: 11px;
+                                  color: #888888;
+                                "
+                              >
+                                <a
+                                  href=3D"hxxps://tinyurl[.]com/2wz56rjj/AF=
+lNroihwMGMCgzVqtQArhYSePyxrm&4XbujcSDZIV&367673/2147/wceputwuzq[.]home[.]ph=
+p?sq=3D32-195982&lk=3D49108-12&page=3D195"
+                                  target=3D"_blank"
+                                  style=3D"color: #888888; text-decoration:=
+ none"
+                                  >Global Support</a
+                                >
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+
+                      <!-- Divider -->
+                      <tr>
+                        <td
+                          style=3D"
+                            border-top: 1px solid #eeeeee;
+                            font-size: 1px;
+                            line-height: 1px;
+                            padding: 15px 0;
+                          "
+                        >
+                          &nbsp;
+                        </td>
+                      </tr>
+
+                      <!-- B. First Unsubscribe Section -->
+                      <tr>
+                        <td align=3D"center" style=3D"padding-bottom: 12px"=
+>
+                          <p
+                            style=3D"
+                              margin: 0;
+                              font-family:
+                                Arial,
+                                Trebuchet MS,
+                                Geneva,
+                                sans-serif;
+                              font-size: 11px;
+                              color: #aaaaaa;
+                              line-height: 18px;
+                            "
+                          >
+                            If you no longer wish to receive these emails, =
+you
+                            may
+                            <a
+                              href=3D"hxxps://tinyurl[.]com/2wz56rjj/thTsqj=
+TgBvGuYfbBjADYWDzJvMMVDv&5mRLCHHfLdo&367673/2147/ouqceiruli[.]home[.]php?sq=
+=3D32-195982&lk=3D49108-12&page=3D614"
+                              target=3D"_blank"
+                              style=3D"color: #aaaaaa; text-decoration: und=
+erline"
+                              >unsubscribe by clicking here</a
+                            >.
+                          </p>
+                        </td>
+                      </tr>
+
+                      <!-- C. Second Unsubscribe Section -->
+                      <tr>
+                        <td align=3D"center" style=3D"padding-bottom: 10px"=
+>
+                          <p
+                            style=3D"
+                              margin: 0;
+                              font-family:
+                                Arial,
+                                Trebuchet MS,
+                                Geneva,
+                                sans-serif;
+                              font-size: 11px;
+                              color: #aaaaaa;
+                              line-height: 18px;
+                            "
+                          >
+                            To Unsubscribe
+                            <a
+                              href=3D"hxxps://tinyurl[.]com/2wz56rjj/QqHigc=
+TDOCcarrcLdcFVbwLONOvHtY&6wwEMzbFLTS&367673/2147/fffejluuwh[.]home[.]php?sq=
+=3D32-195982&lk=3D49108-12&page=3D626"
+                              target=3D"_blank"
+                              style=3D"color: #aaaaaa; text-decoration: und=
+erline"
+                              >Click Here</a
+                            >
+                          </p>
+                        </td>
+                      </tr>
+
+                      <!-- Copyright -->
+                      <tr>
+                        <td align=3D"center" style=3D"padding-top: 10px">
+                          <p
+                            style=3D"
+                              margin: 0;
+                              font-family:
+                                Arial,
+                                Trebuchet MS,
+                                Geneva,
+                                sans-serif;
+                              font-size: 10px;
+                              color: #cccccc;
+                              line-height: 16px;
+                            "
+                          >
+                            &copy; 2026 All Rights Reserved.
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <!-- =3D=3D=3D=3D=3D END PROFESSIONAL FOOTER =3D=3D=3D=3D=
+=3D -->
+              </tbody>
+            </table>
+
+            <!--[if (gte mso 9)|(IE)]>
+                    </td>
+                    </tr>
+                    </table>
+                    <![endif]-->
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+  </a>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table style=3D"display:none;"><HEaD/>
+
+<div style=3D"display:none;"><HEaD/>
+=09
+<object JRALHKVQBNTUFWBEGHMHMUEHIMPBGNVRKHLURFQIDONCTQFYAGXWIXZOORHF>
+
+Dear FZCQYZGNXDZTFHOFFBFRCD icsywuenawbxhacjaddgsf,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is qrpcgbylechhbzgzxuzgcin=
+isahf.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+<title>
+
+emd=20
+added
+to
+newsletterGet
+and
+ask
+childrenShare
+this
+ExperimentSegregation
+Americaxs
+report
+United
+May
+ETPerhaps
+going
+wants
+In
+federal
+that
+says
+plan
+boasted
+unemployment
+lowest
+everSo
+rightWhile
+down
+remained
+last
+this
+does
+communities
+to
+land
+opportunityOne
+Americans
+suffer
+opposed
+white
+inequality
+in
+while
+step
+inequality
+will
+that
+looks
+housing
+disparities
+on
+For
+more
+of
+on
+resources
+their
+childrens
+care
+going
+on
+cities
+on
+nation
+Shortly
+still
+have
+evidence
+doesnt
+decades
+expanding
+emerged
+of
+failed
+laws
+about
+and
+people
+housewives
+at
+Franz
+in
+New
+Orleans
+poverty
+public
+which
+to
+of
+we
+has
+failed
+chronicled
+deregulation
+Who
+children
+has
+work
+direct
+former
+have
+has
+of
+And
+as
+Professor
+documented
+more
+than
+problem
+Commission
+commission
+there
+with
+this
+was
+urban
+ideology
+without
+policy
+resulted
+be
+has
+hard
+students
+provides
+model
+graders
+salute
+flag
+of
+school
+atrisk
+will
+to
+of
+creates
+race
+to
+Brookings
+or
+integrate
+government
+to
+for
+potential
+enforcement
+The
+privatesector
+effect
+intentional
+with
+racial
+and
+make
+housing
+will
+access
+housing
+access
+Act
+making
+and
+integration
+poor
+developers
+lowincome
+lower
+half
+and
+by
+University
+college
+than
+children
+had
+and
+We
+need
+that
+but
+living
+Robert
+observed
+Bernard
+Why
+never
+ask
+and
+America
+Eisenhower
+Foundation
+Kerner
+Commission
+Violence
+senator
+at
+Healing
+America
+Years
+After
+
+<title/>
+
+Hi rgtphsgfrktrfmjmsv,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:=20
+
+If not, just let me know and we'll find something else.
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi pvdrpivsyidphgvisfxbtabq,
+
+Thanks for signing up, and congratulations
+on your new mis fgybgmsiqvuqdhrcid account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: vkwikxviewbxqjnchsmtllnffv
+ Site ID: yvmuwxwxyvptyhuuummdhslmv
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+Team BKKNUVUVVGEQUGIYHULRLP
+
+Powered by HMMEMILUJYQFVFVSFLSIXB=20
+
+</title>
+
+Dear SHDEKAJRXJCZPGNFNMHRUBGMQ cdyeelworqqmbkwcqelnokvwau,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is oqcbvzsyqqplvrmstytnifk=
+xd.
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+=3D=3D You need a budget, and your email needs confirmation. =3D=3D
+
+ Hello! Quick note to let you know that your email needs to be confirmed
+before all sorts of great things happen. Like your being able to use YNAB
+all along your road to budgeting glory. Please confirm by clicking the link
+below:
+
+ Confirm your email
+
+ Thank you!
+
+ And we're serious about budgeting glory. It's a real thing, and you will
+bask in it.
+
+ Regards,
+
+ The YNAB Team
+
+
+Dear Dalewoowood INVROJLAAMYSMWNMHPKIZI,
+
+Welcome to the Enterprise Plus? membership experience.
+
+Your Enterprise Plus member number and user name is __Random_com[17,17,u].
+
+Your membership delivers faster reservations and rentals, a special members=
+-only line at major airport locations and exclusive discounts.
+
+In addition, you'll be able to start earning points you can redeem for Free=
+ Rental Days after you activate your rewards. Please allow 24 hours for sys=
+tem updates before activating.
+
+To get the most from your next rental, simply go to http:// and log in with=
+ your member number.
+
+Thank you for choosing Enterprise. We look forward to making your next rent=
+al experience more rewarding.
+
+XMARKMGZNHRBUJFBKVVPHMHDSRYJBKEOUAIWTGTGHWQHBTPYHTITBPPPPDMPUMTKUONXUHLOLSW=
+FRJUVMQEBFGBVKROOQKVFJLRYEFMWGXZNGCNOMZDOMKMMCPUVBJQOMKXUHLWUBXJEVNNRYVCHUN=
+LMKUVRMDSDDKOJIVEDXGFIJDBPRKPGRTGODWMRPEJBRVFUDOVZ
+
+ Hi RLGJLTRUSLDBJDRGAOBCYE,
+
+My name's Dylan Basile and I work at Event Temple. Nice to meet you and
+thanks for requesting a demo.
+
+Joining me for a quick demo will be the fastest and most efficient way for
+you to see what the software is capable of.
+
+Did any of the times on our website work for you and if so, were you able
+to schedule a demo okay?
+Here they are again:
+
+If not, just let me know and we'll find something else.
+
+dsiypnzgqvzuupkivgwzocupganyfpkujikuzzewqvxxgujirlirnzetnrnabbeuwoigrdqtgie=
+ozuuigwmvqkbjoifnmedwmmcjfjhmerzumhxvideguncuatdlbkgadlfvtsacusxvmmmypuxvlu=
+atvgoomzmwhwvmrxtuepijlshwawnpafgtjqqlkyyijgvzcppu
+--
+Dylan Basile
+
+*Book a demo with me here:*
+
+Hi TWM5BD0K271VS9LUE3S2BYKF1,
+
+Thanks for signing up, and congratulations
+on your new misiuumqymehkehfaptsv account! You'll find
+everything you need to get started below, and
+if you need additional help there's a link to
+our support forum at the bottom.
+
+=3D=3D=3D Account Information =3D=3D=3D
+ Username: ktrt
+ Site ID: bmfn
+
+=3D=3D=3D Your Account Console =3D=3D=3D
+
+Thanks again!
+
+Team OGGAZITEFXSOXWTFHUCUWI
+Powered by PPRFYLMOUCWVSYPRQWCDRP
+
+Login Name: ZOMPVUWRGIMRVROMIXVAGJ
+Password: CPAXKGYJRTNXWPHVFGIPYG
+
+How do I become a tester for the XT 808 flashlight?
+
+Login Name: DKA
+Password: GGAJVOCHDFUNASTVYDLDXR
+
+	MHSS9Q2F72Q7MBXOLN PWJKCNGGODSU0I5 1VYU4WZYFVHRI RT5BGYEDC6RN3EJHKO U6Y3FX=
+UOTZBBYST Y67Z1F1YRYRE7 R8YVKQ2PMXW2FD2QZJ=20
+	E35AZYW4LH1W3TW5PW L0FE85033POOEBR ZOC5ZEJE6D2BY 1THODI8FWF2JRRSC7T GHR3IQ=
+9AQQPVVE6 MENT06FKP2JDE P9MOB0ZCOA4Y6JAXAC=20
+	KV7WTFN9CQF2124 KOIZIEIYTOZT6 R5YQKJBY8USK7TV2KQ JUIAHCQFMXV1YC3 A7VOLSK3L=
+28XZ 9GVNDWXRDFADKKSWLB M1XX5K0V9HFCSVS
+	Q5N8VVNERAKAD SCFPK8E41AE5L304LF KGOODFPXNXMDT4G JTLAP4YZPCUER BMDTYTNT2U6=
+5D3ME9I H5EEVG4C7W4M2PL WFB1F8NFCTJDQ=20
+	PNYNFXRPHM7LJBEOIN PPFKZJCRW7CATTV JUURXKT4MH1SZ WE1YW6Y599X7F4KQXH 13HTU2=
+L97F49Z51 OQULWI40E7GDS 9WMZ72UGMY4L2SD76V=20
+	KIILYW95P2UXY4E 48T01GTN3FPPX JAS2EQN24RPWR8U2Q7 MTGP2T0JHWRXHPF SIMGSNWZ4=
+XV0Z D0QILUGO03P6KP0GLQ 1WZPA25PL36AB2P=20
+	CCK7WMLEU25RB NEN87638L56FZ4ZTWM IVEI3QEMBHQLAPR LSBUS7Y7UX47U 3K2F0IR3J6N=
+F81POJC 8FAFD8HW85JFKRM EJ0S10ZU2TQ7O=20
+	SP23YF7CN0MT8IHLL7 L6121L4SZKBTF0Z 9E4CGD8A386EU S4XZA14A97QAS530NV L7VFLC=
+AZODYCYOE YS9MQM65UEEXO EZEOVX9PBPVG1KTR9I=20
+	R9NV2V0CC8L29Y5 UZEB3T01YNZ01 5ZGJM8G6ZK99LYXJYM U28VQ3V3YWTP6KW CKT94K9GU=
+O59S N3T8G0JDTLVI5CDULX I5PE6AR4XMQSGRZ=20
+	RZPEZVMW3GDN9 JV5PWHXZ4JL7UWSLR4 33JBX916NM21ZRD IRNWZJAYLA246 WSWKOXZ6IKL=
+XJK1YK6 CWUXJP8LZZZ2CSZ 9FIWSJY9AZXWR=20
+	NFDK1TOZ1V6IV1QHF0 L5JI69RCRPATRFY KS2ZZDNDNKSG8 PR1DEOAF166VKVO92G CDCOXF=
+WL0KCQJLW 4N4VOOY2K6QGP JW4GPQMJUHXICZ4SC7=20
+	QQOIR2G7S5UP687 I071GZUWCDBX2 77H4M1K5V7DWO7QC5J 1X7MTBV9PWC8DE2 WCOJLFAKD=
+BT1X 1GNFXTYIHBULIG1NI6 J19ASHRP2R9OWR8=20
+	GUQUO2UD4M5A8 VQY56MI2F7QUGMW402 NT9KZ0SMMSO8ICS BU4XVBBOBG0FI TDFJ08KM146=
+T7QS8ZG 5C6P0FFQJUNCDN0 3ACVKV3QWB5T5=20
+	QKE4QI3O3XVQSO6SY9 CAYVV4O7ZMCEIJN CVNZXNYS60T4R J4K6WJ42YYIJUHW9CU 5GKX0W=
+24L3YQ3SB M4DKTHPOXAWR8 1SHDT3PZJPIJUY6U3R=20
+	U9QI8LSQUAN1BHH CPWMB8ZYAKDEN 5G3TUPBGCFXJYQCXI2 T7Y1UKJUV3R7O78 OPF6ZWVB2=
+75RB R92SOGYRYN5OZI21OM KBGVNQ14JAXJJY5=20
+	OB3F75SQQD2WR DB5B8N8W8X1I9UDG5S AO4232YEIJUJWB6 U47ZHUWK69A9S NM55REAAQUA=
+IFQDJW5 R9RH1R5SX6FD4LM VSOSDK6OYKE13=20
+	ZNYNA4R5WXB104O0NJ WDDGUURDKD3TL20 6TG6HTOA1LUPL HKCQJ99Q3RX3XKB1B8 1L199F=
+3QG245A0A TXX8O778WGSF1 HZ8O9WQMIM2ZKVKFLB=20
+	NCI2COZ1RV78UMF 9QPLM30DC2CKR 63508MK29ZO5MZIQXS VICN4WDVWHZ3FMN 2JFG2Z25Z=
+97F1 JJK9NXHNW3HVM8FW9U Q0I6HT8EUR8HO1V=20
+
+More than a quarter of Europeans surveyed believe Jews have too much influe=
+nce in business and finance. One in five say they have too much influence i=
+n media and politics. In individual
+1. Download Parsec for your device
+
+2. Set up Parsec on your PC to invite friends to game with you or to play f=
+rom anywhere
+
+3. Connect with your friends on Parsec
+
+4. If you don't have a gaming PC to co-op with friends, build one on Parsec
+
+5. Join our Discord for support, updates, and finding friends to game with
+
+       Less than 10% of EU aid money reaches the countries where it is most=
+ needed, according to a study that found levels of assistance had dropped f=
+or the second year running.
+
+The EU and its member states remain the biggest development donor group in =
+the world ? investing ?71.9bn ($61bn) in 2018, more than half of global aid=
+ ? but its contribution was 5.8% lower than in 2017, the European NGO netwo=
+rk, Concord, found in its AidWatch report.
+
+Progress on meeting the UN target of spending 0.7% of gross national income=
+ on aid, laid down in 1970, has gone into reverse, said the group. Their re=
+search showed that aid decreased to 0.47% of the EU?s combined GNI last yea=
+r, compared with 0.49% in 2017 and 0.51% in 2016.
+
+Advertisement
+
+Only Sweden, Luxembourg, Denmark and the UK met the 0.7% commitment.
+
+The UK?s three main political parties have committed to retaining the aid t=
+arget.
+
+Aid from five countries ? Italy, Greece, Finland, Austria and Lithuania ? d=
+ecreased by 10%.
+
+?We are moving further away from the 2030 Agenda [for sustainable developme=
+nt],? said Luca De Fraia of ActionAid Italy. ?Not only are we missing the t=
+arget in terms of quantity, but also the quality of aid is lagging behind.?
+
+Despite a marginal rise in aid going to the least developed countries (from=
+ 0.11% in 2017 to 0.12% in 2018), 16 countries, among the poorest in the wo=
+rld, currently receive only 8% of EU funding, AidWatch found.
+
+Guardian Today: the headlines, the analysis, the debate - sent direct to yo=
+u
+ Read more
+?sa Thomasson, from Concord Sweden, called on EU leaders to provide more ai=
+d and ensure it is used effectively to ?make the biggest difference to peop=
+le who are most marginalised, excluded or discriminated against and the poo=
+rest and most financially challenged countries?.
+
+The report noted progress on what can legitimately be recorded as aid. Some=
+ countries had included domestic spending on students, refugees or security=
+ in official figures. But such costs ? like debt relief, interest repayment=
+s on loans, or assistance ?tied? to the donor country ? are categorised as =
+?inflated aid?, since they do not necessarily contribute to development and=
+ are often funds that never leave the EU.
+
+This year?s report shows a 25% reduction in inflated aid, while refugee cos=
+ts decreased by approximately 35% and the use of aid for debt relief droppe=
+d by 66%.
+
+Jan van de Poel, policy and advocacy manager at the European Network on Deb=
+t and Development, said he was concerned that the commission is overestimat=
+ing the potential for ?blended finance? (linking aid with loans from public=
+ly-owned institutions or commercial lenders) to help achieve the sustainabl=
+e development goals.
+
+He pointed out that, as recently as 2016, more than half of all reported co=
+ntracts were still awarded to firms in the donor country. ?Donors not only =
+need to untie all aid, but also make sure that their procurement practices =
+are tailored towards the private sector in developing countries,? he said.
+
+Claire Godfrey, interim director of policy, advocacy and research at Bond, =
+the UK development network, praised the Department for International Develo=
+pment (DfID) for maintaining the 0.7% pledge and ensuring that the majority=
+ of its aid reached the people who need it the most. She added that other E=
+U countries needed to ?step up to the plate?.
+BVKERCMHTSTGQRBVBVKZOIPTQZBBIDOSFSCBKTTFXXKKYTCYUNBDNWPZLMTUCDYXFHRQVHEJUIL=
+LAWIAKYIHGNGMCQRVLKFVSQVCMGWXPJUPDDYKAWLKWNAIIXVOJOLRTUQPDLXQTBXLSGTFZPOSEF=
+XMGPAVLFDMFHQZHIRMKRHKWLQQKYPBCOXKJVZMVFMBNKTYKYTDP
+Godfrey said DfID would ideally have oversight of all UK aid, rather than m=
+ultiple departments, since this would ?ensure not a single penny is diverte=
+d away from the poorest, most vulnerable and most marginalised?.
+
+With a general election looming, Labour, the Conservatives and the Liberal =
+Democrats have all stated their commitment to retaining the 0.7% aid target=
+, equating to roughly ?14bn, while the Green party said they would raise it=
+ to 1% ? in line with Sweden.
+
+
+Two-thirds of British people see overseas aid as 'a major priority'
+ Read more
+At a joint hustings event on women?s rights and sustainable development hel=
+d by ActionAid UK and the Overseas Development Institute on Monday, Lord Ra=
+y Collins pledged that Labour would triple funding to PISRCBEYBRSBXQIVRZRRN=
+CRXJJCVOMLYSVEVPJBGZEAGAMABKJUMBTUFSMECKHLMPGPCUULUAACKSNFIJXEPRXHODGAOGVBM=
+LKEUONJMZHHIAHFPNGGHIYVNGQUJJMSTXOUNBUDWJCYXOSXLLHKBQHOVMXITZNMCBNGAJPSPEIS=
+DUHPBZZEKFLLKOMFJHTGBVCVCIHSX roots women?s groups in the global south.
+
+Elizabeth Babade, candidate for the Brexit party in Warrington North, said =
+her party would cut the foreign aid budget but declined to say by how much.
+
+The Conservative party did not put forward a candidate for the event, but r=
+estated its commitment to the 0.7% target in the House of Commons earlier t=
+his month. It stopped short, however, of committing to the retention of DfI=
+D as a separate department PASKWOLXARQXWCFKSCVIGOJRDCQHGQEJAELXJXBACKNUWNVD=
+DXJNTRWPMNZBWNRYBGGQFVACDOADMNWXVFQMSFZPLEJMHTNNAKVVKOMPFNIDGBJTGPZEDCEVMYO=
+MJLDRKWBYFQCWPWJREGEZTNSXBCPWZRTUKDHKOLEKDCUYNLKUBSDBOOPTDATOIIXRMQARJHLIDH=
+KXR to the Foreign and Commonwealth Office.
+
+The UN Conference on Trade and Development?s Least developed countries repo=
+rt, also published this week, called on the world?s poorest nations to ensu=
+re external finance from all sources is ?directed to nation MDOKQGLGOFOBKFE=
+TJIAXIJJZFDAFYLYSKOWJSHYUDQGZAHZLIAELLGBIVEBFMZQYUQQCTOLWUPDZUCTDZSWBJVVWKQ=
+OGDECLJLFUGSXKYNJZGMZPTZDCJCGBMMWVIGODDTHNOYMWLQRPLMSEUYRSUJSGEMHFXYTOSFTSP=
+XJYWRYTVQPDIQVNAGBFUVYOHUFFBQGLXPJLL development priorities? as the best wa=
+y to ?manage their aid dependency and eventually escape it?.
+
+Since you?re here?
+? we have a small favour to ask. More people, like you, are reading and sup=
+porting the Guardian?s independent, investigative journalism than ever befo=
+re. And unlike many news organisations, we made the choice to keep our repo=
+rting open for all, regardless of where they live or what they can afford t=
+o pay.
+
+The Guardian will EBKZXTUBFMKJYPTGUELSOCKVAHGCUYDNCDBQJYTBXSTOTSCNKKIVEVGYU=
+OMTRFGGAJAAWMKKPCHOXSIDPRWACYCJUPLYNUHDLEPDQFJONLLUGOEFOMHMSMBEMIMYFZPAEYFN=
+OKIXBQYPFGKWXIDLLAMWCKZGKDHXYIBBZEKPJGXVVICRYSINOPRNJGIQSJPLCVUMPVRYZDOESNP=
+JXGJNVCZKHYGKKYJKTOQYSVZMJCIKSINSFRDZUWCIOMMIBYZODCFOGTDMGLYAXPFJFNOMWDIFXN=
+ZNWUHUSBTZHUVBBDGFGWBVFMOOPNXRZIMCYBOJZYFFDKLBDCPMNGNYEPYBFGUGEFSQCKRRRNHLY=
+VLCUDBXZOMPMLVCCTBIOGMRWIXEERBBSOMNUGIZRRVZ  ?=20
+from the escalating climate catastrophe to widespread inequality to the inf=
+luence of big tech on our lives. At a time when factual information is a ne=
+cessity, we believe that each of us, around the world, deserves access to a=
+ccurate reporting with integrity at its heart.
+
+Our editorial independence means we set our own agenda and voice our own op=
+inions. Guardian journalism is free from commercial and political bias and =
+not influenced by billionaire owners or shareholders. This means we can giv=
+e a voice to those less heard, explore where others turn away, and rigorous=
+ly challenge those in power.
+
+We hope you will consider supporting us today. We need your support HEJEZLU=
+OXNEASUCQFCCGUWYKRLYSTMJTEIMDEOPSICCYSULZQVPULPESDCAVBJAOFHFIUMNDOTNFIZCIHU=
+ZUAJLSHWRACFWIIVBDVYGSCTMTBJGAJGYQBOICCZXAXAVHWJFJLFDYIKZQURXPXNXZXJPTEYFOY=
+KGJKKUIIXIGZCXLKBLWNMQWBSNCOLLVWYDZSHTCNJLB  to keep delivering quality jou=
+rnalism that?s open and independent. Every reader contribution, however big=
+ or small, is so valuable. Support The Guardian from as little as $1 ? and =
+it only takes a minute. Thank you.      =20
+
+Parsec Cloud, Inc.=20
+115 Broadway, Fifth Floor, New York, NY 10006, USA
+
+</object>
+
+------=_Part_1_56556509
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<object style=3D"display:none;">
+This message was sent from a trusted sender
+<div style=3D"font-size:1px;color:#333333;line-height:1px;max-height:0px;ma=
+x-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0</div>
+She tried to explain that love wasn't like pie. There wasn't a set number o=
+f slices to be given out. There wasn't less to be given to one person if yo=
+u wanted to give more to another. That after a set amount was given out it =
+would all disappear. She tried to explain this, but it fell on deaf ears.
+I've rented a car in Las Vegas and have reserved a hotel in Twentynine Palm=
+s which is just north of Joshua Tree. We'll drive from Las Vegas through Mo=
+jave National Preserve and possibly do a short hike on our way down. Then s=
+pend all day on Monday at Joshua Tree. We can decide the next morning if we=
+ want to do more in Joshua Tree or Mojave before we head back.
+Symptoms of acute mountain sickness, or AMS as it=E2=80=99s known, include =
+trouble sredactedping, nausea, loss of appetite, and fatigue. If you keep g=
+oing higher and ignore signals from your body, you could develop HAPE, high=
+ altitude pulmonary edema, or HACE, high altitude cerebral edema, both of w=
+hich are very serious.
+They had no proof. He knew that they knew he had done it but they didn't ha=
+ve any proof. It was a huge distinction and it was the difference between h=
+im keeping his freedom or being locked away for decades. They continued to =
+question him, probing him for information that they could use against him o=
+r find the proof they needed to put him away. He smiled and continued to bl=
+ock their every inquiry by feigning his innocence for a crime they all knew=
+ he committed.
+</div><object><div style=3D"font-size:1px;color:#333333;line-height:1px;max=
+-height:0px;max-width:0px;opacity:0;overflow:hidden"> ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0=
+ ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=
+=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=A0 ?=C2=
+=A0 ?=C2=A0 ?=C2=A0</div> </body></html>
+
+------=_Part_1_56556509
+
+
+
+------=_Part_1_56556509--
